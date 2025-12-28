@@ -5,7 +5,17 @@
 一款用于心电图教学的网页应用工具，支持XML格式心电图数据的可视化展示、动态播放和详细分析。本工具专为医学院校、教学医院和临床培训设计，帮助学生和医护人员更直观地理解和学习心电图知识。
 
 ## 项目演示
-![3D向量](screenshots/vector3d.gif) 
+### 3D 向量系统
+![3D向量](screenshots/vector3d.gif)
+
+### 心动折返机制
+![重折返机制](screenshots/reentry.gif)
+
+### 数据加载与随机
+![XML选择](screenshots/XML-Select.gif)
+
+### WPW 定位工具
+![WPW工具](screenshots/Smart-WPW.gif)
 
 ## 功能特点
 
