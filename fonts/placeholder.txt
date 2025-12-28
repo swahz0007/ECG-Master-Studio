@@ -1,0 +1,12 @@
+请下载Inter字体文件并放置在此目录中：
+
+1. inter-400.woff2 (Inter Regular)
+2. inter-500.woff2 (Inter Medium)
+3. inter-600.woff2 (Inter SemiBold)
+4. inter-700.woff2 (Inter Bold)
+
+字体可以从以下网站获取：
+- https://fonts.google.com/specimen/Inter
+- https://rsms.me/inter/
+
+详细说明请参考README.md文件。 

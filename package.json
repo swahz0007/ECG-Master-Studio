@@ -1,0 +1,25 @@
+{
+  "name": "ecg-master-studio",
+  "version": "1.0.0",
+  "description": "心电图动画教学查看器",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "ecg",
+    "教学",
+    "心电图"
+  ],
+  "author": "六脉神剑真厉害",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^7.3.0"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "three": "^0.182.0"
+  }
+}

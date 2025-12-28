@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>18-Lead ECG Vector System</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: #f0f2f5;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        /* UI Overlay */
+        #ui-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 20px;
+            box-sizing: border-box;
+            z-index: 10;
+        }
+
+        /* Header Area */
+        .header-container {
+            pointer-events: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        header {
+            text-align: center;
+            color: #455a64;
+            text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8);
+            pointer-events: none;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 22px;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        p {
+            margin: 4px 0 0;
+            font-size: 12px;
+            color: #78909c;
+        }
+
+        /* Toggle Switch */
+        .switch-container {
+            display: flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 6px 14px;
+            border-radius: 20px;
+            border: 1px solid #cfd8dc;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            margin-top: 5px;
+            backdrop-filter: blur(4px);
+        }
+
+        .switch-label {
+            font-size: 13px;
+            color: #455a64;
+            margin-right: 10px;
+            font-weight: 600;
+        }
+
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 40px;
+            height: 20px;
+        }
+
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #cfd8dc;
+            transition: .4s;
+            border-radius: 34px;
+        }
+
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 14px;
+            width: 14px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+        }
+
+        input:checked+.slider {
+            background-color: #1976d2;
+        }
+
+        input:focus+.slider {
+            box-shadow: 0 0 1px #1976d2;
+        }
+
+        input:checked+.slider:before {
+            transform: translateX(20px);
+        }
+
+        /* Labels Base Style */
+        .label {
+            color: white;
+            border-radius: 3px;
+            font-weight: 600;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+            pointer-events: auto;
+            cursor: default;
+            text-align: center;
+            user-select: none;
+            line-height: 1.2;
+            /* No transition for instant opacity updates */
+        }
+
+        /* Compact Style for All Leads */
+        .label-lead {
+            padding: 3px 6px;
+            font-size: 11px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        /* Color Coding */
+        .limb {
+            background: #1976d2;
+        }
+
+        /* Blue */
+        .chest {
+            background: #00897b;
+        }
+
+        /* Teal */
+        .right {
+            background: #7b1fa2;
+        }
+
+        /* Purple */
+        .posterior {
+            background: #c62828;
+        }
+
+        /* Red */
+
+        /* Center Label */
+        .label-center {
+            color: #444;
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid #bbb;
+            font-size: 10px;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-weight: bold;
+        }
+
+        /* Directional Labels */
+        .label-direction {
+            color: #546e7a;
+            font-size: 11px;
+            font-weight: 600;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 2px 5px;
+            border-radius: 4px;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .label-desc {
+            font-size: 8px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: normal;
+            display: block;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            margin-top: 1px;
+            padding-top: 1px;
+        }
+
+        .label-hidden {
+            display: none !important;
+        }
+
+        /* Footer Legend */
+        .legend {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 10px 14px;
+            border-radius: 6px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            pointer-events: auto;
+            align-self: flex-start;
+            border: 1px solid #fff;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px 16px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            font-size: 11px;
+            color: #546e7a;
+            font-weight: 500;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        .extra-legend {
+            display: none;
+        }
+    </style>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+    <div id="ui-container">
+        <div class="header-container">
+            <header>
+                <h1>心电向量系统</h1>
+                <p>ECG Vector Axis System</p>
+            </header>
+
+            <div class="switch-container">
+                <span class="switch-label">开启18导联模式</span>
+                <label class="switch">
+                    <input type="checkbox" id="mode-switch">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <div class="legend" id="legend-box">
+            <div class="legend-item"><span class="dot" style="background:#1976d2"></span>肢体导联 (Limb)</div>
+            <div class="legend-item"><span class="dot" style="background:#00897b"></span>常规胸导联 (V1-V6)</div>
+            <div class="legend-item extra-legend"><span class="dot" style="background:#7b1fa2"></span>右胸导联 (Right)</div>
+            <div class="legend-item extra-legend"><span class="dot" style="background:#c62828"></span>后壁导联 (Posterior)
+            </div>
+        </div>
+    </div>
+
+    <script type="module">
+        import * as THREE from 'three';
+        import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+        import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+        // --- Configuration ---
+        const COLORS = {
+            limb: 0x1976d2,
+            chest: 0x00897b,
+            right: 0x7b1fa2,
+            post: 0xc62828,
+            bg: 0xf0f2f5,
+            grid: 0xd0d7de
+        };
+
+        const LIMB_LEADS = [
+            { name: 'I', angle: 0, desc: '高侧壁' },
+            { name: 'II', angle: 60, desc: '下壁' },
+            { name: 'III', angle: 120, desc: '下壁' },
+            { name: 'aVR', angle: -150, desc: '右室流出道' },
+            { name: 'aVL', angle: -30, desc: '高侧壁' },
+            { name: 'aVF', angle: 90, desc: '下壁' }
+        ];
+
+        const CHEST_LEADS = [
+            { name: 'V1', rad: THREE.MathUtils.degToRad(120), desc: '右室/间隔', type: 'chest' },
+            { name: 'V2', rad: THREE.MathUtils.degToRad(100), desc: '间隔', type: 'chest' },
+            { name: 'V3', rad: THREE.MathUtils.degToRad(80), desc: '前壁', type: 'chest' },
+            { name: 'V4', rad: THREE.MathUtils.degToRad(60), desc: '前壁/心尖', type: 'chest' },
+            { name: 'V5', rad: THREE.MathUtils.degToRad(30), desc: '侧壁', type: 'chest' },
+            { name: 'V6', rad: THREE.MathUtils.degToRad(0), desc: '侧壁', type: 'chest' }
+        ];
+
+        const RIGHT_LEADS = [
+            { name: 'V3R', rad: THREE.MathUtils.degToRad(135), desc: '右室', type: 'right' },
+            { name: 'V4R', rad: THREE.MathUtils.degToRad(150), desc: '右室', type: 'right' },
+            { name: 'V5R', rad: THREE.MathUtils.degToRad(170), desc: '右室', type: 'right' }
+        ];
+
+        const POSTERIOR_LEADS = [
+            { name: 'V7', rad: THREE.MathUtils.degToRad(-30), desc: '后壁', type: 'posterior' },
+            { name: 'V8', rad: THREE.MathUtils.degToRad(-60), desc: '后壁', type: 'posterior' },
+            { name: 'V9', rad: THREE.MathUtils.degToRad(-90), desc: '后壁', type: 'posterior' }
+        ];
+
+        let camera, scene, renderer, labelRenderer, controls;
+        let extraLeadsGroup; // Group for V3R-V5R, V7-V9
+        let standardChestGroup; // Group for V1-V6
+        let leadGroups = []; // Stores objects for opacity updates: { group: THREE.Group, isExtra: boolean }
+
+        init();
+        animate();
+
+        function init() {
+            const container = document.createElement('div');
+            document.body.appendChild(container);
+
+            // 1. Scene
+            scene = new THREE.Scene();
+            scene.background = new THREE.Color(COLORS.bg);
+            scene.fog = new THREE.Fog(COLORS.bg, 60, 200);
+
+            // 2. Camera
+            camera = new THREE.PerspectiveCamera(40, window.innerWidth / window.innerHeight, 0.1, 1000);
+            camera.position.set(30, 25, 40);
+
+            // 3. Lighting
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.7);
+            scene.add(ambientLight);
+
+            const dirLight = new THREE.DirectionalLight(0xffffff, 0.8);
+            dirLight.position.set(10, 40, 20);
+            dirLight.castShadow = true;
+            dirLight.shadow.mapSize.width = 2048;
+            dirLight.shadow.mapSize.height = 2048;
+            scene.add(dirLight);
+
+            // 4. Objects
+            createHumanBody();
+            createCenterMarker();
+            createLimbSystem();
+            createFullChestSystem();
+            createDirectionalLabels();
+            createEnvironment();
+
+            // 5. Renderers
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+            renderer.setPixelRatio(window.devicePixelRatio);
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.shadowMap.enabled = true;
+            renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+            container.appendChild(renderer.domElement);
+
+            labelRenderer = new CSS2DRenderer();
+            labelRenderer.setSize(window.innerWidth, window.innerHeight);
+            labelRenderer.domElement.style.position = 'absolute';
+            labelRenderer.domElement.style.top = '0px';
+            labelRenderer.domElement.style.pointerEvents = 'none';
+            container.appendChild(labelRenderer.domElement);
+
+            // 6. Controls
+            controls = new OrbitControls(camera, renderer.domElement);
+            controls.enableDamping = true;
+            controls.dampingFactor = 0.1;
+            controls.rotateSpeed = 0.6;
+            controls.minDistance = 10;
+            controls.maxDistance = 150;
+
+            // 7. UI Logic
+            setupUI();
+
+            window.addEventListener('resize', onWindowResize);
+        }
+
+        function setupUI() {
+            const switchEl = document.getElementById('mode-switch');
+            const legendItems = document.querySelectorAll('.extra-legend');
+
+            const updateVisibility = (is18Lead) => {
+                // Update internal array status
+                leadGroups.forEach(item => {
+                    if (item.isExtra) {
+                        item.group.visible = is18Lead;
+                    }
+                });
+
+                // Toggle Legend Items
+                legendItems.forEach(item => {
+                    item.style.display = is18Lead ? 'flex' : 'none';
+                });
+
+                // Toggle CSS Labels
+                const extraLabels = document.querySelectorAll('.label-extra');
+                extraLabels.forEach(el => {
+                    if (is18Lead) {
+                        el.classList.remove('label-hidden');
+                    } else {
+                        el.classList.add('label-hidden');
+                    }
+                });
+            };
+
+            // Initial State check
+            updateVisibility(false);
+
+            switchEl.addEventListener('change', (e) => {
+                updateVisibility(e.target.checked);
+            });
+        }
+
+        function createHumanBody() {
+            const bodyGroup = new THREE.Group();
+
+            const skinMat = new THREE.MeshPhysicalMaterial({
+                color: 0xe3eef5,
+                transparent: true,
+                opacity: 0.12,
+                roughness: 0.1,
+                metalness: 0.1,
+                clearcoat: 0.9,
+                clearcoatRoughness: 0.1,
+                side: THREE.FrontSide,
+                depthWrite: false
+            });
+
+            const chestGeo = new THREE.CylinderGeometry(15, 12, 26, 32);
+            const chest = new THREE.Mesh(chestGeo, skinMat);
+            chest.scale.z = 0.65;
+            chest.position.y = 8;
+            bodyGroup.add(chest);
+
+            const shoulderGeo = new THREE.CapsuleGeometry(4.5, 10, 4, 16);
+            const leftShoulder = new THREE.Mesh(shoulderGeo, skinMat);
+            leftShoulder.rotation.z = Math.PI / 5;
+            leftShoulder.position.set(15, 16, 0);
+            bodyGroup.add(leftShoulder);
+
+            const rightShoulder = new THREE.Mesh(shoulderGeo, skinMat);
+            rightShoulder.rotation.z = -Math.PI / 5;
+            rightShoulder.position.set(-15, 16, 0);
+            bodyGroup.add(rightShoulder);
+
+            const neckGeo = new THREE.CylinderGeometry(5.5, 6.5, 8, 32);
+            const neck = new THREE.Mesh(neckGeo, skinMat);
+            neck.position.set(0, 24, 0);
+            bodyGroup.add(neck);
+
+            const headGeo = new THREE.SphereGeometry(8, 32, 32);
+            const head = new THREE.Mesh(headGeo, skinMat);
+            head.position.set(0, 33, 1);
+            head.scale.set(0.9, 1.1, 1);
+            bodyGroup.add(head);
+
+            const waistGeo = new THREE.CylinderGeometry(12, 13, 15, 32);
+            const waist = new THREE.Mesh(waistGeo, skinMat);
+            waist.scale.z = 0.65;
+            waist.position.set(0, -12, 0);
+            bodyGroup.add(waist);
+
+            const clavicleGeo = new THREE.BoxGeometry(22, 0.8, 1);
+            const clavicleMat = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.15 });
+            const clavicle = new THREE.Mesh(clavicleGeo, clavicleMat);
+            clavicle.position.set(0, 20, 4);
+            clavicle.rotation.x = Math.PI / 12;
+            bodyGroup.add(clavicle);
+
+            bodyGroup.position.set(2.5, -4, 0);
+            scene.add(bodyGroup);
+        }
+
+        function createEnvironment() {
+            const planeGeo = new THREE.PlaneGeometry(200, 200);
+            const planeMat = new THREE.ShadowMaterial({ opacity: 0.05 });
+            const plane = new THREE.Mesh(planeGeo, planeMat);
+            plane.rotation.x = -Math.PI / 2;
+            plane.position.y = -35;
+            plane.receiveShadow = true;
+            scene.add(plane);
+
+            const grid = new THREE.GridHelper(80, 40, 0xb0bec5, 0xe0e0e0);
+            grid.position.y = -35;
+            scene.add(grid);
+        }
+
+        function createCenterMarker() {
+            const group = new THREE.Group();
+            const geo = new THREE.SphereGeometry(0.6, 32, 32);
+            const mat = new THREE.MeshLambertMaterial({ color: 0x333333 });
+            const node = new THREE.Mesh(geo, mat);
+            group.add(node);
+
+            const div = document.createElement('div');
+            div.className = 'label label-center';
+            div.innerHTML = 'E-Center';
+            const label = new CSS2DObject(div);
+            label.position.set(0, 0, 0);
+            group.add(label);
+
+            scene.add(group);
+        }
+
+        function createDirectionalLabels() {
+            const radius = 22;
+            const group = new THREE.Group();
+            const directions = [
+                { text: 'S (上)', x: 0, y: radius, z: 0 },
+                { text: 'I (下)', x: 0, y: -radius, z: 0 },
+                { text: 'L (左)', x: radius, y: 0, z: 0 },
+                { text: 'R (右)', x: -radius, y: 0, z: 0 },
+                { text: 'A (前)', x: 0, y: 0, z: radius * 0.8 },
+                { text: 'P (后)', x: 0, y: 0, z: -radius * 0.8 }
+            ];
+
+            directions.forEach(d => {
+                const div = document.createElement('div');
+                div.className = 'label label-direction';
+                div.innerHTML = d.text;
+                const label = new CSS2DObject(div);
+                label.position.set(d.x, d.y, d.z);
+                group.add(label);
+            });
+            scene.add(group);
+        }
+
+        function createDashedArrow(dir, length, colorHex, labelData, className, isExtra = false) {
+            const group = new THREE.Group();
+
+            const points = [];
+            points.push(new THREE.Vector3(0, 0, 0));
+            points.push(new THREE.Vector3(0, length, 0));
+
+            const lineGeo = new THREE.BufferGeometry().setFromPoints(points);
+            // Ensure transparent is TRUE and depthWrite is FALSE for smooth fading
+            const lineMat = new THREE.LineDashedMaterial({
+                color: colorHex,
+                linewidth: 2,
+                scale: 1,
+                dashSize: 0.5,
+                gapSize: 0.3,
+                transparent: true,
+                opacity: 1,
+                depthWrite: false
+            });
+
+            const line = new THREE.Line(lineGeo, lineMat);
+            line.computeLineDistances();
+            group.add(line);
+
+            const headGeo = new THREE.ConeGeometry(0.4, 1.5, 16);
+            headGeo.translate(0, length, 0);
+            // Ensure depthWrite is false for head to prevent sorting artifacts
+            const headMat = new THREE.MeshLambertMaterial({
+                color: colorHex,
+                transparent: true,
+                opacity: 1,
+                depthWrite: false
+            });
+            const head = new THREE.Mesh(headGeo, headMat);
+            group.add(head);
+
+            const div = document.createElement('div');
+            const extraClass = isExtra ? 'label-extra label-hidden' : '';
+            div.className = `label label-lead ${className} ${extraClass}`;
+            div.innerHTML = `<span>${labelData.name}</span><span class="label-desc">${labelData.desc}</span>`;
+            const label = new CSS2DObject(div);
+            label.position.set(0, length + 1.5, 0);
+            group.add(label);
+
+            const axis = new THREE.Vector3(0, 1, 0);
+            group.quaternion.setFromUnitVectors(axis, dir.clone().normalize());
+
+            // Add to tracking array
+            leadGroups.push({ group: group, line: line, head: head, label: div, isExtra: isExtra });
+
+            return group;
+        }
+
+        function createLimbSystem() {
+            const radius = 14;
+            const group = new THREE.Group();
+
+            const planeGeo = new THREE.CircleGeometry(radius + 1, 64);
+            const planeMat = new THREE.MeshBasicMaterial({
+                color: COLORS.limb,
+                transparent: true,
+                opacity: 0.05,
+                side: THREE.DoubleSide,
+                depthWrite: false
+            });
+            const plane = new THREE.Mesh(planeGeo, planeMat);
+            group.add(plane);
+
+            const ringGeo = new THREE.RingGeometry(radius, radius + 0.1, 64);
+            const ringMat = new THREE.MeshBasicMaterial({ color: COLORS.limb, opacity: 0.4, transparent: true, side: THREE.DoubleSide });
+            const ring = new THREE.Mesh(ringGeo, ringMat);
+            group.add(ring);
+
+            LIMB_LEADS.forEach(lead => {
+                const rad = THREE.MathUtils.degToRad(-lead.angle);
+                const dir = new THREE.Vector3(Math.cos(rad), Math.sin(rad), 0);
+                const arrow = createDashedArrow(dir, radius, COLORS.limb, lead, 'limb');
+                group.add(arrow);
+            });
+
+            scene.add(group);
+        }
+
+        function createFullChestSystem() {
+            const radius = 12;
+            standardChestGroup = new THREE.Group();
+            extraLeadsGroup = new THREE.Group();
+
+            const planeGeo = new THREE.CircleGeometry(radius + 1, 64);
+            const planeMat = new THREE.MeshBasicMaterial({
+                color: COLORS.chest,
+                transparent: true,
+                opacity: 0.05,
+                side: THREE.DoubleSide,
+                depthWrite: false
+            });
+            const plane = new THREE.Mesh(planeGeo, planeMat);
+            plane.rotation.x = Math.PI / 2;
+            standardChestGroup.add(plane);
+
+            CHEST_LEADS.forEach(lead => {
+                const x = Math.cos(lead.rad) * radius;
+                const z = Math.sin(lead.rad) * (radius * 0.85);
+                const dir = new THREE.Vector3(x, 0, z).normalize();
+
+                const arrow = createDashedArrow(dir, radius, COLORS.chest, lead, 'chest', false);
+                standardChestGroup.add(arrow);
+            });
+
+            const extraLeads = [...RIGHT_LEADS, ...POSTERIOR_LEADS];
+
+            extraLeads.forEach(lead => {
+                let color;
+                let cssClass;
+
+                if (lead.type === 'right') { color = COLORS.right; cssClass = 'right'; }
+                else { color = COLORS.post; cssClass = 'posterior'; }
+
+                const x = Math.cos(lead.rad) * radius;
+                const z = Math.sin(lead.rad) * (radius * 0.85);
+                const dir = new THREE.Vector3(x, 0, z).normalize();
+
+                const arrow = createDashedArrow(dir, radius, color, lead, cssClass, true);
+                extraLeadsGroup.add(arrow);
+            });
+
+            scene.add(standardChestGroup);
+            scene.add(extraLeadsGroup);
+
+            extraLeadsGroup.visible = false;
+        }
+
+        function onWindowResize() {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            labelRenderer.setSize(window.innerWidth, window.innerHeight);
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+            controls.update();
+
+            // --- Enhanced Threshold-based Opacity Algorithm ---
+            if (camera && leadGroups.length > 0) {
+                // Camera vector from center
+                const camVec = camera.position.clone().sub(new THREE.Vector3(0, 0, 0)).normalize();
+
+                leadGroups.forEach(obj => {
+                    if (!obj.group.visible) return;
+
+                    // Get lead vector direction (arrow tip)
+                    const headPos = new THREE.Vector3();
+                    obj.head.getWorldPosition(headPos);
+                    const leadDir = headPos.normalize();
+
+                    // Dot product: 1 = facing camera directly, -1 = facing directly away
+                    const dot = camVec.dot(leadDir);
+
+                    let opacity = 1.0;
+
+                    // Logic: Sharp cutoff for better "occlusion" feel
+                    // > -0.2: Visible
+                    // -0.5 to -0.2: Fade quickly
+                    // < -0.5: Invisible
+
+                    if (dot >= -0.2) {
+                        opacity = 1;
+                    } else if (dot > -0.5) {
+                        // Map [-0.5, -0.2] to [0, 1]
+                        // Range width = 0.3
+                        // Value = dot - (-0.5) = dot + 0.5
+                        opacity = (dot + 0.5) / 0.3;
+                    } else {
+                        opacity = 0;
+                    }
+
+                    // Apply opacity
+                    obj.line.material.opacity = opacity;
+                    obj.head.material.opacity = opacity;
+                    obj.label.style.opacity = opacity;
+
+                    // Critical: Hide label completely to prevent interaction
+                    if (opacity < 0.1) {
+                        obj.label.style.visibility = 'hidden';
+                    } else {
+                        obj.label.style.visibility = 'visible';
+                    }
+                });
+            }
+
+            renderer.render(scene, camera);
+            labelRenderer.render(scene, camera);
+        }
+    </script>
+</body>
+
+</html>
