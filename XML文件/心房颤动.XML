@@ -1,0 +1,2326 @@
+<?xml version="1.0" encoding="GB2312"?>
+<!DOCTYPE RestingECG SYSTEM "restecg.dtd">
+<RestingECG>
+   <MuseInfo>
+      <MuseVersion>9.0.9.18167</MuseVersion>
+   </MuseInfo>
+   <PatientDemographics>
+      <PatientID>0008900912</PatientID>
+      <PatientAge>63</PatientAge>
+      <AgeUnits>YEARS</AgeUnits>
+      <DateofBirth>06-10-1958</DateofBirth>
+      <Gender>MALE</Gender>
+      <Race>UNKNOWN</Race>
+      <HeightCM>0</HeightCM>
+      <WeightKG>0</WeightKG>
+      <PatientLastName>陈考忠</PatientLastName>
+   </PatientDemographics>
+   <TestDemographics>
+      <DataType>RESTING</DataType>
+      <Site>1</Site>
+      <SiteName>广西医科大学第一附属医院</SiteName>
+      <AcquisitionDevice>MAC P</AcquisitionDevice>
+      <Status>CONFIRMED</Status>
+      <EditListStatus>Confirmed</EditListStatus>
+      <Priority>NORMAL</Priority>
+      <Location>49</Location>
+      <LocationName>心脏外科病区</LocationName>
+      <RoomID>心脏外科病区25床</RoomID>
+      <AcquisitionTime>10:08:57</AcquisitionTime>
+      <AcquisitionDate>12-20-2021</AcquisitionDate>
+      <CartNumber>49</CartNumber>
+      <AcquisitionSoftwareVersion>v1.0</AcquisitionSoftwareVersion>
+      <AnalysisSoftwareVersion>v241</AnalysisSoftwareVersion>
+      <UserDefined>2182/2182</UserDefined>
+      <EditTime>10:24:17</EditTime>
+      <EditDate>12-20-2021</EditDate>
+      <OverreaderID>7891</OverreaderID>
+      <FellowID>15243</FellowID>
+      <EditorID>7891</EditorID>
+      <TestReason>1.二尖瓣狭窄(重度)</TestReason>
+      <OrderingMDLastName>蔡雄伟</OrderingMDLastName>
+      <OverreaderLastName>罗</OverreaderLastName>
+      <OverreaderFirstName>卿泉</OverreaderFirstName>
+      <FellowLastName>农</FellowLastName>
+      <FellowFirstName>建芳</FellowFirstName>
+      <EditorLastName>罗</EditorLastName>
+      <EditorFirstName>卿泉</EditorFirstName>
+      <HISStatus>255</HISStatus>
+   </TestDemographics>
+   <Order>
+      <RequisitionNumber>40209583_39</RequisitionNumber>
+      <HISTestType>310701001d</HISTestType>
+      <OrderingMDHISID>107849</OrderingMDHISID>
+      <HISOrderingMDLastName>蔡雄伟</HISOrderingMDLastName>
+      <OrderTime>22:57:00</OrderTime>
+      <HISLocation>心脏外科病区</HISLocation>
+      <bed>25床</bed>
+      <HISDisposition>INPAT</HISDisposition>
+      <AdmitSource>EO</AdmitSource>
+      <DischargeDisposition>UNK</DischargeDisposition>
+      <ServicingFacility>Fac</ServicingFacility>
+      <HospitalService>HON</HospitalService>
+      <AmbulatoryStatus>8</AmbulatoryStatus>
+      <AdmissionType>X</AdmissionType>
+      <DangerCode>Danger Code</DangerCode>
+      <OrderPlacementDate>2021-12-15</OrderPlacementDate>
+      <OrderPlacementTime>22:58:08</OrderPlacementTime>
+      <ReasonForTest>1.二尖瓣狭窄(重度)</ReasonForTest>
+   </Order>
+   <RestingECGMeasurements>
+      <SystolicBP>0</SystolicBP>
+      <DiastolicBP>0</DiastolicBP>
+      <VentricularRate>56</VentricularRate>
+      <AtrialRate>340</AtrialRate>
+      <QRSDuration>100</QRSDuration>
+      <QTInterval>414</QTInterval>
+      <QTCorrected>399</QTCorrected>
+      <RAxis>98</RAxis>
+      <TAxis>88</TAxis>
+      <QRSCount>9</QRSCount>
+      <QOnset>211</QOnset>
+      <QOffset>261</QOffset>
+      <TOffset>418</TOffset>
+      <ECGSampleBase>500</ECGSampleBase>
+      <ECGSampleExponent>0</ECGSampleExponent>
+      <QTcFrederica>405</QTcFrederica>
+   </RestingECGMeasurements>
+   <OriginalRestingECGMeasurements>
+      <SystolicBP>0</SystolicBP>
+      <DiastolicBP>0</DiastolicBP>
+      <VentricularRate>56</VentricularRate>
+      <AtrialRate>340</AtrialRate>
+      <QRSDuration>100</QRSDuration>
+      <QTInterval>414</QTInterval>
+      <QTCorrected>399</QTCorrected>
+      <RAxis>98</RAxis>
+      <TAxis>88</TAxis>
+      <QRSCount>9</QRSCount>
+      <QOnset>211</QOnset>
+      <QOffset>261</QOffset>
+      <TOffset>418</TOffset>
+      <ECGSampleBase>500</ECGSampleBase>
+      <ECGSampleExponent>0</ECGSampleExponent>
+      <QTcFrederica>405</QTcFrederica>
+   </OriginalRestingECGMeasurements>
+   <Diagnosis>
+      <Modality>RESTING</Modality>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtText>心房颤动</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtText>心电轴右偏</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtText> </StmtText>
+      </DiagnosisStatement>
+   </Diagnosis>
+   <OriginalDiagnosis>
+      <Modality>RESTING</Modality>
+      <DiagnosisStatement>
+         <StmtText>心房颤动</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtText>伴慢心室率</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtText>心电轴右偏</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtText> </StmtText>
+      </DiagnosisStatement>
+   </OriginalDiagnosis>
+   <ACITIPIAnalysis>
+      <ACITIPIAlgorithmVersion>1</ACITIPIAlgorithmVersion>
+      <TwelveSLVersion>241</TwelveSLVersion>
+      <TIPIScore>0</TIPIScore>
+      <TIPIStatementCodes>
+         <TIPIStatement>数据不全，TIPI概率未经计算</TIPIStatement>
+      </TIPIStatementCodes>
+   </ACITIPIAnalysis>
+   <MeasurementMatrix>
+JAAAAAAA0wAFAUgBogEJAGQAngGPAQAAOAA4BP///////3wCAAAAAAABAAAAAgAAAAMA
+AAAEAAAABQAAAAYAAAAHAAAACAAAAAkAAAAKAAAACwAAAAwAAAANjQAADioAAA+wAAAQ
+HAAAEVoBABI6AAAT5gEAFDQAABUAAAAWAAAAFwAAABgAAAAZAAAAGgAAABsAAAAcAAAA
+Hdj/AB72/wAf7P8AIPb/ACHY/wAiNQAAIzP/ACTnAQAljQAAJloBACc1AAAoZAAAKZ8A
+ACpQAAArAAAALAAAAC0AAAAuAAAAL+f/ADAAAAAxzv4AMl8AADM0AAA0AAABAAAAAQEA
+AAECAAABAwAAAQQAAAEFAAABBgAAAQcAAAEIAAABCTUAAQoMAAELFQABDAYAAQ2TBAEO
+WAABD4EIARAwAAERAAABEgAAARMAAAEUAAABFQAAARYAAAEXAAABGAAAARkAAAEaAAAB
+GwAAARwAAAEdVwABHkQAAR+DAAEggwABIUQAASI+AQEjXgQBJMgEASWTBAEmNQABJ8EB
+ASi0AAEpHwkBKlgAASsAAAEsAAABLQAAAS4AAAEvKwABMAAAATFjCAEyGwkBMzAAATQH
+AAIAAAACAQAAAgIAAAIDAAACBAAAAgUAAAIGAAACBwAAAggAAAIJbgECClUAAguIAgIM
+KAACDQAAAg4AAAIPAAACEAAAAhEAAAISAAACEwAAAhQAAAIVAAACFgAAAhcAAAIYAAAC
+GQAAAhoAAAIbAAACHAAAAh0TAAIeCQACHwAAAiATAAIhCQACIoL/AiOS/gIkbgECJQAA
+AiZuAQIngv8CKLQAAinW/QIqYgACKwAAAiwAAAItAAACLgAAAi/7/wIwAAACMYX9AjLc
+/QIzKAACNAYAAwAAAAMBAAADAgAAAwMAAAMEAAADBQAAAwYAAAMHAAADCAAAAwkAAAMK
+AAADCwAAAwwAAAMN+QADDhsAAw/TAAMQDAADEdYFAxI+AAMTpAgDFDIAAxUAAAMWAAAD
+FwAAAxgAAAMZAAADGgAAAxsAAAMcAAADHScAAx41AAMfKwADIDUAAyEnAAMixv8DIyP7
+AyTPBgMl+QADJtYFAydhAAMobAADKWcBAyoqAAMrxv8DLEgAAy2j/wMukgADL+z/AzAA
+AAMxPfgDMgwBAzMyAAM0BAEEAAAABAEAAAQCAAAEAwAABAQAAAQFAAAEBgAABAcAAAQI
+AAAECQAABAoAAAQLAAAEDAAABA3IAgQOHAAEDzoCBBAQAAQRFwoEEj4ABBO2DwQUNAAE
+FQAABBYAAAQXAAAEGAAABBkAAAQaAAAEGwAABBwAAAQdYQAEHu8ABB9kAQQgZAEEIWEA
+BCKLAQQjsfgEJN8MBCXIAgQmFwoEJ+8CBCi0AAQpXBIEKkoABCsAAAQsAAAELQAABC4A
+AAQvvgAEMAAABDGc8gQySBIEMzQABDSBAQUAAAAFAQAABQIAAAUDAAAFBAAABQUAAAUG
+AAAFBwAABQgAAAUJAAAFCgAABQsAAAUMAAAFDbMDBQ4gAAUPcwMFEBQABRFRCgUSOgAF
+EzsOBRQ0AAUVAAAFFgAABRcAAAUYAAAFGQAABRoAAAUbAAAFHAAABR16AAUe2wAFH3cB
+BSB3AQUhegAFIuQBBSNi+QUkBA4FJbMDBSZRCgUnWwMFKLQABSnwEwUqVAAFKwAABSwA
+AAUtAAAFLgAABS+mAAUwAAAFMVr1BTLfEwUzNAAFNIEBBgAAAAYBAAAGAgAABgMAAAYE
+AAAGBQAABgYAAAYHAAAGCAAABgkAAAYKAAAGCwAABgwAAAYNhggGDi8ABg8xCgYQJAAG
+EYAEBhIuAAYT7gQGFDYABhUAAAYWAAAGFwAABhgAAAYZAAAGGgAABhsAAAYcAAAGHTUA
+Bh6NAAYf+QAGIPkABiE1AAYi/gIGIwYEBiQGDQYlhggGJoAEBif3AwYotAAGKe4TBipa
+AAYrAAAGLAAABi0AAAYuAAAGL2sABjAAAAYxSwUGMuMTBjMkAAY0gQEHAAAABwEAAAcC
+AAAHAwAABwQAAAcFAAAHBgAABwcAAAcIAAAHCQAABwoAAAcLAAAHDAAABw18CAcOLwAH
+Dy4KBxAiAAcRhQQHEi8ABxPwBAcUNgAHFQAABxYAAAcXAAAHGAAABxkAAAcaAAAHGwAA
+BxwAAAcdMAAHHogABx/5AAcg+QAHITAAByL+Agcj9wMHJAENByV8CAcmhQQHJ/cDByi0
+AAcp4hMHKlgABysAAAcsAAAHLQAABy4AAAcvawAHMAAABzFEBQcy1xMHMyIABzSBAQgA
+AAAIAQAACAIAAAgDAAAIBAAACAUAAAgGAAAIBwAACAgAAAgJdQAICg4ACAsyAAgMCAAI
+DbMFCA5WAAgP1AkIEDAACBEAAAgSAAAIEwAACBQAAAgVAAAIFgAACBcAAAgYAAAIGQAA
+CBoAAAgbAAAIHAAACB1+AAgeTgAIH5cACCCXAAghTgAIIv4ACCM+BQgkKAYIJbMFCCZ1
+AAgnlQEIKLQACCnDCAgqVgAIKwAACCwAAAgtAAAILgAACC9EAAgwAAAIMZUJCDK8CAgz
+MAAINAcACQAAAAkBAAAJAgAACQMAAAkEAAAJBQAACQYAAAkHAAAJCAAACQkAAgkKZAAJ
+C6EDCQwmAAkNAAAJDgAACQ8AAAkQAAAJEQAACRIAAAkTAAAJFAAACRUAAAkWAAAJFwAA
+CRgAAAkZAAAJGgAACRsAAAkcAAAJHef/CR7i/wkfxf8JIOf/CSHi/wkiB/8JIwD+CSQA
+AgklAAAJJgACCScH/wkotAAJKTb7CSpYAAkrAAAJLAAACS0AAAkuAAAJL/b/CTAAAAkx
+Z/wJMkP7CTMmAAk0AgAKAAAACgEAAAoCAAAKAwAACgQAAAoFAAAKBgAACgcAAAoIAAAK
+CQAACgoAAAoLAAAKDAAACg1cAAoOEAAKDywAChAIAAoRfQMKElQAChORBQoUMgAKFQAA
+ChYAAAoXAAAKGAAAChkAAAoaAAAKGwAAChwAAAodrP8KHtT/Ch+s/wog1P8KIaz/CiJM
+/woj3/wKJNkDCiVcAAomfQMKJ0z/Cii0AAop1/sKKlYACisAAAosAAAKLQAACi4AAAov
+1P8KMAAACjGd+goy0vsKMzIACjQAAAsAAAALAQAACwIAAAsDAAALBAAACwUAAAsGAAAL
+BwAACwgAAAsJUwALCg0ACwshAAsMCAALDSYFCw5XAAsPMAkLEDAACxEAAAsSAAALEwAA
+CxQAAAsVAAALFgAACxcAAAsYAAALGQAACxoAAAsbAAALHAAACx1rAAseSQALH40ACyCN
+AAshSQALIiABCyPTBAskeQULJSYFCyZTAAsnrQELKLQACyn+CAsqWAALKwAACywAAAst
+AAALLgAACy86AAswAAALMfwICzLsCAszMAALNAcA
+   </MeasurementMatrix>
+   <QRSTimesTypes>
+      <QRS>
+         <Number>1</Number>
+         <Type>0</Type>
+         <Time>874</Time>
+      </QRS>
+      <QRS>
+         <Number>2</Number>
+         <Type>0</Type>
+         <Time>2154</Time>
+      </QRS>
+      <QRS>
+         <Number>3</Number>
+         <Type>0</Type>
+         <Time>3588</Time>
+      </QRS>
+      <QRS>
+         <Number>4</Number>
+         <Type>0</Type>
+         <Time>4678</Time>
+      </QRS>
+      <QRS>
+         <Number>5</Number>
+         <Type>0</Type>
+         <Time>5478</Time>
+      </QRS>
+      <QRS>
+         <Number>6</Number>
+         <Type>0</Type>
+         <Time>6298</Time>
+      </QRS>
+      <QRS>
+         <Number>7</Number>
+         <Type>0</Type>
+         <Time>7228</Time>
+      </QRS>
+      <QRS>
+         <Number>8</Number>
+         <Type>0</Type>
+         <Time>8290</Time>
+      </QRS>
+      <QRS>
+         <Number>9</Number>
+         <Type>0</Type>
+         <Time>9518</Time>
+      </QRS>
+      <GlobalRR>1080</GlobalRR>
+      <QTRGGR>248</QTRGGR>
+   </QRSTimesTypes>
+   <Waveform>
+      <WaveformType>Median</WaveformType>
+      <WaveformStartTime>0</WaveformStartTime>
+      <NumberofLeads>8</NumberofLeads>
+      <SampleType>CONTINUOUS_SAMPLES</SampleType>
+      <SampleBase>500</SampleBase>
+      <SampleExponent>0</SampleExponent>
+      <HighPassFilter>56</HighPassFilter>
+      <LowPassFilter>150</LowPassFilter>
+      <ACFilter>50</ACFilter>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>I</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>1565394885</LeadDataCRC32>
+         <WaveFormData>
+/f/+//7//v/+//7//P/8//3//f/9//3//v/+//7//v/+//7//v/+///////9//3//v/+
+///////9//3//v///////////////v/+//////////3//f/+//7//v///////f/9//7/
+/v/9//3//f/9//3//v/+//z//v/+//7//f/9//3//f/+//7//P/8//3//f/7//3//f/8
+//z//P/7//v/+//7//v/+//7//z//P/8//z//P/9//3//f/9//3//f/9//7/AAD+//7/
+/v/+/wAAAAAAAP///////wAAAAD//////////wAAAAD//////v/9//3//f/+////////
+/////v/+///////+//7//////////v/9//3//f/+//7/+//7//v//P/8//z//P/8//z/
++//7//v/+//7//v/+//7//v/+//7//3//f/8//z//P/9//3//f/6//r//P/8//3//f/9
+//3//v/+//7//f/9//3//f/9//v/+//9//7/AAD+//v//f/9//3//v/+///////+//7/
+/v/+//7//v/+//7///8AAAMABQAKAA0ADQANAA0ADQAPABMAFgAaABsAHQAdABwAGgAV
+ABEACgD9/+f/0v/F/7z/uf+5/73/xf/J/8v/zv/T/9j/3f/j/+f/6f/q/+3/8P/x//T/
+9f/1//b/+P/4//j/+P/4//j/+v/6//r/+v/6//r/+f/5//v/+//8//z//f/9//z//P/8
+//z//P/8//z//P/8//z//P/8//z//P/9//3//v/+//7//f/9//3//f/+//7/+//9//3/
+/f/8//z//f/9//3//f/9//z//P/8//r/+v/7//v/+//8//z//f/9//z//P/8//z//P/7
+//v/+//7//z//f/9//3//f/9//3//f/+//7//v//////AgACAAQAAgABAAEAAgAFAAUA
+BQAFAAUABQAGAAYABwAHAAcACAAJAAsACQAIAAgACQAJAAkACgAKAAkACAAIAAkACQAK
+AAoACQAJAAkACAAIAAYABgAFAAUABQAEAAIAAgABAP///v/+/wAA/f/9//3//f/9//3/
+/f/8//z//P/8//z//P/8//v/+//7//3//v/+//3//f/9//7//v/+//7//v/+//7//v/+
+//7//v/+//7//f/9//3//f/9//3//v/+//7//v/+//7//v/9//3//v/+//7//v/+//7/
+/v/9//r/+v/9//3//f/9//3//f/9//3//f/9//3//f/7//v/+//7//v/+//7//v/+//6
+//r/+//7//v/+//7//z//P/8//z//P/9//7//v/+//7//v/8//7///////////8AAAAA
+/v/8//7//v/+//7//////////f/9//3//P/8//7/AAD+//r/+v/6//////////7//v/+
+//z/+//7//v/+//9//v/+//8//z//P/8//z//v/+//3//P/8//z//P/8//z//P/8//z/
+/P/8//3//f/9//3//P/8//3//f/////////////////////////+//7//v/9//3//f/9
+//3//f/+//7//////////////////f/9//3/
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>II</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>4186231251</LeadDataCRC32>
+         <WaveFormData>
+DwAPAA8ADgAOAAwADAAMAAwADAAMAAwADAAMAAsACgAKAAoACwALAAoACgAJAAkACQAJ
+AAkACQAJAAgACAAHAAcACAAIAAgACAAIAAgACAAGAAYABgAGAAYABQAFAAMAAwADAAQA
+BAADAAMAAwACAAIAAgACAAMABAAEAAUABQAFAAUABgAHAAcABwAHAAgACAAIAAgACQAJ
+AAkACgAKAAoACgALAAsACwALAAsACwALAAoACgALAAsACwALAAsACwALAAsACwALAAsA
+CgAKAAoACwALAAoACAAIAAkACQAJAAkACQAJAAgACAAIAAgACAAIAAYABgAGAAYABgAG
+AAYABgAGAAYABQAEAAQABAAFAAUAAwADAAMAAwADAAQABAAEAAQABAAFAAYABgAGAAYA
+BwAJAAcABwAHAAgACAAIAAkACwALAAsACgAKAAoACgAKAAoACgAJAAkACQAJAAkACQAJ
+AAoACgAKAAoACQAJAAgACAAHAAYABgAHAAcABgAFAAUABgAGAAYABgAGAAYABQAFAAUA
+BgAGAAUABQAFAAQABAAAAPv/9//1//X/+v8BAAsAGwApADgASABZAGkAeQCIAJoAqwC6
+AMEAyADSAOAA7gDwAOYA3ADNAKsAiwB5AHAAagBbAEsAPwA0ACkAIAAZABQAEgARABEA
+EQARABIAEgASABIAEgASABIAEgARABEAEAAQABAAEAAQABAAEAAQABAADwAOAA4ADwAP
+AA8ADQANAA0ADQANAA4ADgAOAA4ADwAPAA8ADgAOAA8ADwAPAA8ADwAPAA4ADgAPAA8A
+EgASABIAEgAVABUAFQAVABQAEgASABMAFAAUABYAFgAXABgAGQAZABoAGgAbABsAHQAe
+AB4AHwAfACEAIwAkACYAKAAoACkAKwAsAC4AMAAyADUANgA5ADsAPAA9AD8APwBBAEQA
+RgBIAEoATABOAFEAUgBUAFQAVgBXAFgAWABZAFsAXABcAFwAXABcAFwAWQBXAFYAVABS
+AFEATQBIAEUAQgA9ADoANgAxAC4ALAAnACUAIgAgAB0AGwAaABcAFQATABIAEgARABEA
+DwAOAAwADAAMAAsACwAKAAoACQAJAAoACgAKAAoACgAKAAoADAAMAA4ADwAPAA4ADQAN
+AA0ADQANAA0ADQANAA0ADQANAAsACwALAAwADQAOAA4ADgANAA0ADAALAAsACwAKAAoA
+CgAIAAcABwAIAAkACgAKAAkACQAJAAkABwAHAAcACAAIAAgACAAIAAgACgAKAAoACgAK
+AAoADAAMAAwADAAOABAADgANAA0ADQALAA0ADQAOAA4ADAAKAAkACQAJAAgACAAKAAoA
+CgAKAAoACgAKAAoACQAIAAcABwAIAAgABwAHAAgACAAGAAYABgAEAAQABAAEAAIAAgAC
+AAIAAgABAAEAAQAAAP////8AAAAAAAAAAAAAAQABAAEAAQAAAAAAAgACAAIAAgACAAEA
+AQABAAMAAwACAAIAAQABAAIAAgADAAQABQAFAAcABwAHAAgACQAJAAkACQAIAAcABQAF
+AAUABgAHAAgACAAHAAcABgAGAAcACAAJAAoA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V1</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>2431796451</LeadDataCRC32>
+         <WaveFormData>
+BAACAAEAAQAAAAAA//////3//P/8//v/+v/6//n/+f/6//r/+v/6//v/+//6//r/+v/7
+//z//f/+/wAAAAAAAAAAAQADAAMAAwAEAAQABQAFAAcACAAJAAkACQAKAAoADAAMAA0A
+DQANAA0ADAALAAsADAAMAAsACwAJAAkABwAFAAUABAAEAAQABAAEAAQABQAFAAQABAAE
+AAQABAAEAAQABAAEAAQAAwADAAMAAwACAAEA///////////+//7//v/+//3//P/8//z/
++//7//n/+//7//v/+//7//v//P/8//z//P/+/wAAAAABAAEAAwADAAMABQAHAAkACQAI
+AAgACAAIAAYABgAGAAUABQAFAAUABQAFAAUABQAEAAQABQAFAAUABQAFAAQABAAEAAUA
+BQAFAAIAAgACAAIAAgADAAMABQAGAAYABgAHAAcABwAGAAYABgAGAAYABgAFAAQAAwAC
+AAEAAQABAAEAAAD+//7//////wAAAAAAAAEAAQABAAEAAQABAAIAAgACAAMAAwAEAAQA
+BQAFAAQABAAEAAQAAgAAAAAA/////wAAAwADAAMAAQD+//n/9P/u/+f/4P/X/83/wv+7
+/7f/tf+1/7f/u//A/8X/yP/N/9L/1P/U/9T/1v/a/9//4v/p/+7/9f/6//7//////wEA
+AgACAAIABAAEAAQABAAEAAUABQAEAAQABAAEAAQABAAEAAQABAAEAAMAAwACAAIAAQAB
+AAIAAgACAAIAAQABAAEAAQABAAIAAgACAAIAAgABAAEAAQAAAAAAAAABAAEAAQABAAAA
+AAD+//3//P/6//n/+f/6//r/+v/6//r/+//8//3//v//////AAACAAAAAAAAAAEAAgAC
+AAEAAQABAAEA///+//7//f/7//v/+//6//n/+f/3//f/9v/1//T/9P/z//P/8v/x//D/
+7//v/+7/7f/s/+z/7P/q/+r/6P/n/+f/5//n/+f/5//n/+f/5//n/+b/5v/m/+f/5//o
+/+j/6f/p/+r/6//s/+3/7//w//H/8v/0//X/9v/4//n/+f/5//r/+v/6//v/+//6//r/
++//8//3//v8AAAEAAQABAAAAAAD////////////////+//7//v/9//z//P/9//3//f/9
+//7//v/+////////////AAAAAAAAAAABAAEAAQACAAIABAAEAAUABQAFAAUABQAFAAUA
+BQAFAAUABQAEAAIAAgADAAUABQAFAAUABAAEAAQABAADAAMAAwACAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAABAAQABAAEAAMAAwADAAMAAwAFAAUABwAFAAUABQADAAUA
+BQAFAAUABgAHAAgACAAHAAYABgAHAAcABwAFAAMAAgABAAEAAQACAAIAAgACAAAAAAAA
+AAAAAgADAAMAAgACAAQABAADAAIAAgACAAMAAwAEAAQABAAGAAYABwAHAAgACAAHAAcA
+BgAFAAUABQAFAAUAAwACAAAAAAAAAAAAAAABAAEAAQACAAMABAAEAAcACAAIAAgACAAI
+AAoACgAKAAsACwALAAsACwAKAAoACwALAAsA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V2</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>2901517918</LeadDataCRC32>
+         <WaveFormData>
+/v/+//7//v////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD+//7///8AAAAAAAD/
+/////////wAAAAD/////AQABAAEAAQACAAIAAQABAAMAAwADAAQABAAEAAQABQAFAAUA
+BQAFAAUABQAFAAQABAADAAMAAgABAAEAAAD+//7//v/+//3/+//7//n/9//2//b/9v/2
+//f/9//5//n/+v/7//z//P/9//7///8AAAAA//////////////////////7//v8AAAEA
+AQABAAEAAgADAAMAAwADAAMAAwADAAMAAgACAAIAAgACAAIAAgABAAEAAAAAAAAA////
+////AAAAAAAA/////////v/+//7////////////////////+//3//P/8//r/+f/5//j/
++P/4//j/+P/4//j/+P/5//n/+v/6//r/+//8//3//f/9//3//f/9//3//f/+//7/AAAA
+AAAA/////////////////v/+//7//v/+//7//v/9//3//f/7//v//P/8//z//f/9//3/
+/f/9//3//f/+//////8AAAMACAAOABoAKQAzADMAMwAzADEAJwAaAA0A+//g/77/l/91
+/1r/Qv8i//7+4v7S/s7+zv7Y/u3+BP8d/zv/Vv9x/4X/mP+u/8T/2v/m/+//9f/1//n/
+/f8CAAUABgAHAAgACAAIAAgACQAKAAoACQAJAAkACAAIAAgABwAHAAkACgALAAwADAAL
+AAsACwAKAAoACwAMAAwADQANAA0ADQALAAsACwAMAA0ADgAOAA4ADwAQABAAEgASABEA
+DwAOAA4ADQALAAsACgAJAAkACQAJAAkACQAJAAkACQAJAAkACgALAAsACgAJAAkACAAH
+AAcABwAIAAkACgALAAsADAAMAAwADQANAA8AEAARABEAEgAUABQAFAAUABMAEwATABMA
+EwATABIAEQARABEAEQARABEAEAAQABAAEAAQAA4ADQALAAkABwAGAAUABQAFAAcAAgAA
+AP/////+//7///8AAAAA//////7//v/+//7//P/8//z/+v/4//T/9P/2//j/+P/4//j/
++P/4//f/9//5//n/+f/6//r/+v/8//z//f/9//7//v/+//7/AAABAAEAAAD////////+
+//7//////wEAAQABAAIAAwADAAMAAwAFAAYABwAIAAgACAAIAAgACAAJAAkACgAKAAkA
+CAAIAAcABgAGAAYABgAGAAYABQAEAAIAAAD//////v/+//7//v/9//3//P/8//v/+//8
+//z//f/9//7//v/+//3//f/9//7//v/+/wAAAQABAAAAAAACAAMAAwADAAQABgAGAAUA
+BAADAAMAAwADAAMAAwADAAMABAAEAAMAAwADAAMAAwADAAMABQAFAAQABAADAAMAAwAD
+AAMAAwACAAIAAgABAAEAAQAAAAAAAQABAAEAAgACAAIAAwADAAMAAwAEAAYABgAGAAYA
+BgAGAAYABwAIAAgABwAHAAUABAADAAIAAgACAAIAAgABAAEAAQACAAIAAgAEAAQABAAF
+AAcABwAHAAYABQAFAAYABgAGAAYABwAHAAcA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V3</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>1879876768</LeadDataCRC32>
+         <WaveFormData>
+GQAYABgAGAAXABcAGAAYABcAFgAWABUAFAASABIAEgASABEAEAAQAA8ADwAOAA4ADgAO
+AA4ADQANAA0ADQAMAAwADAAMAAwADAAMAAwACwALAAsACwALAAsADAAMAAsACgAKAAoA
+CgAJAAkACAAIAAgACAAIAAgACAAHAAYABgAGAAYABgAGAAUABAADAAIAAgABAAAAAAAA
+AAAAAQACAAIAAgAEAAQABAAHAAcABwAIAAgABwAHAAcABwAHAAcABwAHAAcABQAHAAcA
+BgAGAAUABQAGAAYABQAFAAUABQAFAAQABAAEAAQABAAEAAQAAwABAAEA////////AQAB
+AAEAAQABAAEAAQABAAEAAAAAAAAAAAD//////////////////////f/9//7/AAAAAP//
+/v/+//z//P/9//3//f/+////////////AAABAAMAAwADAAMAAwADAAMAAwADAAMAAwAD
+AAQABAAEAAQAAwACAAIAAgACAAIAAAAAAP///v/+//3//f/9//3//f/+//7/////////
+/v/+//3//f////////8AAAQADQAcADsAYwCBAI4AkgCSAIsAcgBPACkAAQDO/4z/Rf8F
+/9f+q/5y/jn+E/77/fH97/36/Rb+PP5n/pP+wP7r/hX/O/9h/4X/of+2/8f/1f/e/+r/
+9P///wUACgAOABMAFAAWABcAGgAcACAAIQAiACMAJAAkACcAJwAnACsALAAtAC8ALwAu
+AC4ALgAuADAAMQAyADQAMgAxADEAMQAwADAAMQAxADMANAA0ADIANAA0ADYANwA3ADkA
+OgA7ADwAPAA8AD0APQA+AEAAQABBAEEAQQBCAEIAQgBCAEMAQwBFAEcASQBJAEoASwBO
+AFEAUwBWAFoAXQBfAGMAZgBoAGsAbQBvAHMAdwB6AH0AfgCCAIUAhwCIAIkAigCMAI4A
+kACRAJIAkwCUAJYAlwCYAJoAmgCaAJgAmACWAJUAlQCTAJEAjwCPAI4AiwCHAIMAfwB7
+AHkAdQByAG8AagBoAGQAXwBcAFkAVgBSAE8ATABJAEYAQgA+ADoANwA1ADQAMwAwAC8A
+LwAvAC8ALAArACgAJwAnACcAJwAnACUAJQAlACUAJgAmACcAJwAnACcAJwAnACUAJQAm
+ACYAJgAmACYAJgAmACYAJgAnACcAKAAoACkAKQAoACgAKAAnACcAJwAnACcAJwAnACYA
+JQAlACMAIgAiACIAIQAhACEAIQAgAB4AHQAdABwAHAAcABwAHAAbABsAGwAZABkAGAAY
+ABkAGQAZABkAGQAYABYAEwAVABUAFQAVABUAFQAVABUAFQAVABUAFQAVABUAFQAVABUA
+FQAUABMAEwATABMAFAAUABMAEQARABAADwAPAA4ADQANAA0ADQAMAAsACgAKAAgABwAG
+AAUABAADAAEA/v/9//z//P/7//v/+f/7//z//f/+//7//v///////////wEA////////
+/v/+//7//v///////v/+//7//v/+//7//v/+////AAAAAAAAAAAAAAEAAQABAAEAAgAF
+AAUABQAFAAUABQAGAAYABgAGAAYABwAIAAkA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V4</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>3263118561</LeadDataCRC32>
+         <WaveFormData>
+FgAWABUAFQAUABQAEwATABEAEQARAA8ADwAOAA4ADgAOAA0ADAALAAsACwAKAAoACgAJ
+AAkACQAJAAkACQAJAAkACQAJAAkACQAIAAgABwAHAAcABwAHAAYABgAGAAYABgAGAAYA
+BgAGAAUABQAFAAUABQAFAAQABAAEAAUABQAEAAQABAAEAAQAAgABAAEAAQABAAAAAAAB
+AAEAAQABAAEAAQADAAMAAwAEAAQABAAEAAQABAAEAAQABAAEAAMAAwADAAMABAAEAAQA
+AgACAAIAAgACAAIAAgACAAIAAgACAAEAAQABAAEAAAAAAAAA/////////f/9//3//f/+
+/wAAAQACAAIAAgACAAIAAgABAAAAAAD+/wAAAAAAAAAAAAAAAAAA/v/9//3//f/9//3/
+/f/9//z//P/+//7//v/+//7///////7//v8AAAEAAQABAAIAAgACAAEAAQABAAEAAQAB
+AAAAAAAAAAAAAAAAAAAAAAAAAP///v/+//7//f/8//v/+//8//z//P/9//3//f/9//3/
+/f/9//3//f/9//7//v8AAAYAEQAmAEsAegChALEAtwC+AMIArQCVAHwAYwA7AAAAv/+F
+/1P/GP/D/m7+Lf4A/ur94/3r/Qz+OP5l/pL+vP7p/hL/O/9f/4L/n/+2/8f/1f/h/+3/
++P8BAAkADgAUABcAGQAaAB4AHgAhACMAJAAlACcAKAAoACgAKAAoACkAKwArACsAKwAs
+ACwALAAtAC0ALQAvAC8ALQAsACwALAAsACwALQAuADAAMAAxADEAMQAxADMANQA2ADYA
+OQA6ADsAOwA7ADsAPAA9AD0APQA/AEAAQQBCAEMARABFAEcARwBIAEsATABNAFAAUABQ
+AFEAVABXAFsAXQBhAGQAZQBpAGoAbQBvAHMAdgB5AH0AfwCDAIUAhwCKAI0AkACTAJcA
+mgCdAJ8AoQCiAKMApgCoAKoAqwCtAK8ArwCwALAAsACuAK0ArACsAKoAqAClAKAAnQCZ
+AJUAkQCLAIgAhQCAAHkAcQBrAGYAYABaAFYAUQBNAEgAQwA+ADoANgAzADEALwAuACsA
+KgAqACgAJgAkACMAIgAiACIAIgAiACEAIQAhACAAIAAhACEAIQAhACEAIAAgAB8AHQAd
+AB0AHgAeAB4AHgAeAB4AHQAdAB0AHQAdAB0AHQAdABwAHAAaABoAGgAaABoAGgAaABgA
+FwAXABYAFgAVABUAFQAVABUAFQAUABQAEgASABIAEwATABMAEwASABIAEgASABAAEAAQ
+ABEAEQARABIAEwAUABUAFQAWABYAFgAUABIAEgARABEAEAAQABAADwAPAA8AEAAQABEA
+EQAQAA4ADgANAA0ADQANAAwADAAMAAsACwAKAAkACQAJAAkACQAIAAgABwAGAAUABQAF
+AAUABQAFAAQAAwACAAEAAAD9//z//P/7//v/+//+//////8AAAAAAQABAAEAAQABAAEA
+AQD///////////////////////////7//v///wAAAAAAAAAA///+//7//v//////AQAE
+AAQABAAEAAQABAAEAAUABQAEAAQABQAFAAUA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V5</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>995244872</LeadDataCRC32>
+         <WaveFormData>
+EwATABAAEAAPAA8ADwANAA0ACwALAAsACgAKAAoACgAKAAoACAAIAAcABwAHAAcABwAH
+AAcABwAHAAcABwAHAAYABgAGAAcABwAGAAYABQAFAAYABgAGAAYABgAFAAUABQAFAAUA
+BgAGAAUABQAFAAQABAAEAAQAAwADAAMAAgACAAMAAwADAAIAAQABAAEAAQABAAAAAAAA
+AAAAAAAAAAAAAQABAAEAAQABAAEAAQABAAEAAAAAAAEAAQABAAEAAQABAAEAAQABAAEA
+AQABAAEAAAAAAAAAAAAAAAAAAAACAAIAAgACAAEAAAAAAAAAAAAAAAAA////////AAAA
+AAEAAQABAAEAAQACAAIAAQABAAAA///+//7//v/+//7//f/9//3//f/9//3//f/+//7/
+/v/+//7//v8AAAAA/////////////////////wEAAQAAAAAAAQABAAEAAQD/////AAAA
+AAAAAAAAAAAAAAAAAAAA/////////f/9//3//f/9//3//f/9//3//v/+//7//v8AAAAA
+AAAAAAAAAAABAAEAAAAAAAQACQATACUAOwBRAGUAgAClANIAAAEpAVYBggGjAbQBvQG/
+AbUBkgExAbAAOgDC/23/OP8U/xb/Jv80/0H/Tf9d/2//hP+Z/63/wP/O/9n/5P/q//H/
+9//7//3/AQAGAAgACwAMAA0ADQANAA0ADQAOABAAEQATABUAFQAVABQAFAATABMAFQAW
+ABgAGQAZABkAGQAZABgAGAAYABkAGwAdAB0AHQAdAB0AHAAcABwAHQAfACEAIgAiACIA
+IgAiACIAIwAjACYAJwAoACgAJwAnACcAKAApACwAMAAxADEAMQAyADIAMgAzADUANgA5
+ADwAPQBBAEEAQwBFAEkATABOAFIAVgBZAFwAYABjAGYAaQBuAHQAeQB/AIQAiQCMAJEA
+lACYAJ4AowCoAK0AsgC1ALoAvAC+AMAAxQDKAMwAzwDQANAAzwDOAMwAygDKAMcAwwC/
+ALkAsgCpAKAAmACQAIgAfwB2AG8AZwBfAFcATgBIAEIAPgA5ADQAMQAuACwAKAAlACAA
+HQAdABwAHAAcABwAGgAZABcAFgAWABYAFgAWABcAFwAVABUAFQATABMAEwASABIAEgAS
+ABIAEQARABEAEAAQABAAEAAQABAAEAAOAA4ADgAOAA0ADQANAA4ADgAOAA4ADQAMAAwA
+CwALAAsADAAMAAwADAALAAsACwALAAsACwANAA0ADQANAAwADAAMAAwADQAOAA4ADgAP
+AA8ADwAQABAAEAARABEAEQAQABAAEAAPAA8ADwAPAA8ADwAPAA8ADwAPAA8ADgAOAA4A
+DgAOAA4ADgAOAA0ADQAMAAwADAAMAAwADQANAA0ACwAKAAkACQAJAAkACQAJAAkACQAJ
+AAkACQAIAAcABwAGAAYABgAFAAQABAAEAAQABAAFAAUABQAFAAUABQAFAAUABQAEAAQA
+BQAFAAUABAAEAAQAAwADAAMAAwAFAAUABQAFAAYABgAEAAQABQAFAAYACAAIAAgABwAH
+AAcABwAHAAcABwAHAAcABgAGAAUABQAFAAYA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V6</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>2762600422</LeadDataCRC32>
+         <WaveFormData>
+EwASABAAEAAPAA4ADgANAAwADAALAAsACgAJAAkACQAJAAkACAAHAAcABgAGAAcABwAH
+AAYABgAGAAYABgAGAAYABgAHAAcABgAFAAUABQAFAAUABQAFAAUABQAFAAUABQAFAAUA
+BQAFAAUABQAFAAQABAAEAAMAAgACAAIAAgACAAIAAgACAAIAAQAAAAAAAQABAAAAAAAA
+AAAAAAAAAAAAAAABAAEAAQABAAEAAQAAAP////8BAAEAAQABAAEAAQABAAEAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAQADAAMAAgACAAIAAgABAAAA/////////v/+////////
+/wEAAgACAAIAAwADAAIAAQABAAAA///+//7//v/+//7//v/9//3//f/9//3//f/9//3/
+/f/9//3//v/+//7//f/9/////////////////wEAAQAAAAAAAAAAAAAAAAAAAAAAAQAB
+AP//////////AAAAAP////////7//v/9//3//f/9//3//f/8//z//f/+//7//v8AAAAA
+AAAAAAAAAAABAAEAAAAAAAQACQATACUAOgBQAGUAfgClANEAAAErAVYBgQGiAbUBvQG9
+AbUBkgExAbAAOgDC/2z/OP8T/xb/Jf81/0L/Tv9d/2//hP+Z/63/wP/N/9j/5P/q//D/
+9v/6//7/AAAEAAgACgAMAA0ADQANAA0ADQAOABAAEQASABQAFAAUABQAEwATABQAFAAW
+ABcAGQAZABkAGQAZABcAFwAYABkAGwAcABwAHAAcABwAHAAcABwAHQAfACEAIQAhACIA
+IgAiACIAIgAjACUAJgAnACcAJwAnACcAKAApACwAMAA0ADIAMQAxADIAMgAzADQANgA5
+ADsAPQA/AEEAQwBFAEgASwBOAFIAVgBZAFwAXwBiAGUAaABuAHMAegB/AIQAhwCMAJAA
+kwCXAJ4AowCoAK0AsQC2ALkAuwC9AMEAxQDJAMwA0ADQAM8AzwDOAMwAywDJAMYAwwC/
+ALkAsQCpAKEAmACQAIgAfgB2AG4AZwBfAFcATgBHAEIAPgA5ADQAMQAuACsAKQAlACAA
+HQAdABwAHAAcABsAGgAZABYAFgAWABYAFgAWABcAFwAVABUAEwATABIAEgASABIAEgAR
+ABEAEQARABAADwAPAA8AEQARABAADgAOAA0ADQANAAwADAANAA0ADQANAAwADAAMAAwA
+DAALAAsACwALAAsACwALAAsACwALAAsACwAMAA0ADQANAAwADAAMAAwADAAOAA4ADgAP
+AA8ADwAPABAAEQARABQAFAATABMAEgAQABAAEAAQABAAEQATABEAEQARABEAEAAQABAA
+EAAQABAAEAAPAA4ADQAMAAwADQAOAA4ADgAOAA4ADAAMAAsACwALAAsACwALAAsACgAK
+AAoACQAJAAgACAAIAAgABwAHAAcABgAGAAYABgAGAAYABwAHAAcABwAHAAcABwAHAAcA
+BgAGAAYABgAGAAYABAAEAAUABQAGAAYABgAGAAYABgAFAAUABQAFAAcACQAJAAkACQAJ
+AAkACgALAAsACwAMAAwACwALAAsACwALAAsA
+         </WaveFormData>
+      </LeadData>
+   </Waveform>
+   <Waveform>
+      <WaveformType>Rhythm</WaveformType>
+      <WaveformStartTime>0</WaveformStartTime>
+      <NumberofLeads>8</NumberofLeads>
+      <SampleType>CONTINUOUS_SAMPLES</SampleType>
+      <SampleBase>500</SampleBase>
+      <SampleExponent>0</SampleExponent>
+      <HighPassFilter>56</HighPassFilter>
+      <LowPassFilter>150</LowPassFilter>
+      <ACFilter>50</ACFilter>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>I</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>4200455208</LeadDataCRC32>
+         <WaveFormData>
++f8BAAMAAwAEAAQABQAGAAYA/f/7/wEAAwAGAAUA/v///wUACAAFAAQACgAJAAcABgAE
+AAYACAAMAAoABwADAAYACgAIAAYABQAEAAEAAwAIAAUAAAADAAIAAAD+/wIABQAHAAQA
+AQD+///////9/wAAAgAAAP//AQACAP7//f/9//3//v/9/wAAAgD///z//P8AAP7/+//9
+/wIABAAFAAIAAgAFAP//AQACAAMABwAHAAMAAwAFAAcACQAHAAcACAALABAAEQANAAsA
+DAAOAAoACAALABUAGwAWABEAFAAQABEAFgARABAAEQARABEAEQAPAA4ADAAOABAADgAN
+AAkABwAKAAsADAAHAAMABQAEAAMA///+/wEAAgAFAAUAAQABAAEA/v8AAAIA///5//7/
+AQABAP7//v8BAAAAAgAAAP3/AAABAP//AgAEAAQAAgD///7/AwAJAAkABAAAAAIABQAE
+AAQAAwADAAQABAABAAEAAQABAAUABQAHAAgABAAAAP//AAD//wAAAgAAAAAABwAHAAgA
+BQAEAAYABAAAAAIAAwD+//z///8BAP/////7//7///8CAAMAAQD8//z//f/+//z/AAD+
+//v//P8AAP3/AwADAP///f8AAAAAAQD///7////9////AwACAP3///8BAAIABAABAPv/
+/f8AAAIAAAD+/wAABAABAP7/AwACAAUACAAHAAUABQAEAAQABAACAAAA/v8DAAUAAwAB
+AAEAAwAFAAEAAwADAAMABwAFAAEA/v///wQABwAFAAAA///9/wEABQABAP//AAABAAAA
+///7//r/+f/7//7/AwAAAAAAAAABAP3/+P/6//z/+P/1//n//f/8//3//f/7//z//v/9
+//n/+//+////+//8////AgACAP3/AAABAAIABAADAAIAAAABAAUABgAEAAgABgAAAAAA
+AwAEAAUABAADAP////8DAAMA/f/+/wMA//////7///8BAAIAAgAFAAMA/v/9//3//v/9
+///////9//z//v8EAAUA///9/wAA/P/6//r//f/8/////v/+/wAAAgAEAAYACgALAA0A
+CwAJAA0AEgAVABMAFwAdACIAIAAeABUADQADAPH/3//R/8b/v/+7/73/w//K/83/0//Z
+/9z/4P/m/+z/8P/z//P/9f/4//r/+v/3//j//P/+//3////9//r//P/8//n/+P/7//v/
++f/4//n/+/8DAAIAAAD9//n/+f/9//7/+v/5//z//v/9//z/+P/4//z//f8AAAEA///7
+//v/+v/4//n//P/5//f/+f/4//r//P/9//z//P/9//7//P/8//n/+f/8//3////6//r/
+AQABAAAAAwAEAAMAAQAAAP7///8AAP7//v/+//z////9//z/AQACAP//AAABAAEA/f/+
+/wIAAgADAAcABwAEAAEAAAAHAAoABwAIAAoABwAFAAQABQALAAkABgAJAAwACQAIAAkA
+CgAHAAgACgAKAAQABwANAA8AEAANAAcABQAJAAwACQAJAAcACgAIAAQABAACAAEAAwAF
+AAAA//8AAAEAAAAAAAAAAAD//wIAAQAAAAIAAgD9//v//P/8//7//v///wAA/v/9//3/
+AQABAAAAAwABAAAAAAAAAP//AgAFAAIAAAAAAP7/AQADAP//AQAEAAEAAQD///7/AAD/
+//z//P///////v8CAAMAAAD//////P/9//v//P8AAP7//f8BAAQABQADAAIA///6//z/
+/f/7//f/+v/6//j/+v/3//b/+v/5//n//f/9//z/+P/7/////f/7//3/AgAAAP//AQAD
+AAAAAAABAAMAAwABAAMABgAGAP7//v/9/wAABAD//wEAAwAHAAQA/v8AAAQAAgAAAP7/
+AwAFAAQAAAABAAQAAgD9//z///8AAPv/+//5//v//v/+//n/+f/3//f/+P/3//n//P/9
+//3/+f/2//f/+f/+//r/+//9//z/9//7/wEAAAAAAP3/+v/7//z/+//7//3////8//7/
+/v/+/wEAAAAAAAEA///7//z//v/9/wAA/f///wIABgAEAAMABQAHAAUAAgAAAP7/AAAD
+AP////8AAAUABQAEAAQAAwAAAP///f/9//v//P/6//r/+/8AAAQAAAD///7////7//X/
++f///wAAAQD//wIAAAD9//z/AgAFAAQAAQABAAAA//8BAAEAAgACAAAABgACAPz///8C
+AAAAAwAEAAQAAQD9////AwAAAAEABQAHAAIAAQD9//r//v8CAAMA///+/wEAAQAEAAgA
+CAAEAAAA//8CAAYABAAAAAAABQADAAQABAABAP7//v/8//v/+f/7/////v/+//z/////
+//v//P8AAAAA+f/4/wAAAQD9//z/AAACAP////8BAAAA//8AAAAA//8BAAEAAAD+//3/
+///+//7/AQADAAIA/f/9//r//v8CAAAA///8/////P/9/wMABgAFAP7//f///wEABwAK
+AAYACAAJAAkACAABAP/////+//z/AQADAAYAAgD+////AgACAP///f///wAAAAAEAAQA
+AAD//wEAAwACAAEA//8AAAAA//8BAAUAAgD8//v///8DAAQABQABAP3//f///wQAAAAA
+AAAAAQD//wEAAgD///7//f/+/wEAAgAEAAEA/P/5////AgD+//v//f/+/wAA+v/6//3/
+AAAAAPf/9f/6//3//P///wMAAAD9//v/+v/9//z//P//////+//+/wEAAgAFAAkADAAO
+AA8ADgAMABAAFwAaAB0AHwAdABsAGwAbABgAEAAIAPr/6//Y/8n/wf+//7z/wf/G/8v/
+0f/V/9f/2v/g/+T/6v/u/+7/7v/u//H/8v/v/+//9//4//X/+P/5//n/+v/5//X/8//x
+//D/8//0//X/+//6//j/9//5//r/+f/4//n/+f/4//b/9v/7///////6//j/+v/8//7/
+/f/9//v/+v/6//r/9//5//7/AAD+//3//P/7//7/AQABAAMA/P/6//3/+//5//r/+//5
+//3/AAD8//n/+f/8/////P/7/wAA/P/5//n/+f/2//b/+f/9//7////7//f/9P/4//r/
+/f/8//b/+/8BAAEA///7//3/AAD//wIABQAAAP//AAAEAAYABgAHAAgABwAFAAYABQAB
+AAAABQALAAsACwAMAAwABwACAAYABwAGAAgADAAIAAUACgANAA0ACAAGAAYABQAEAAQA
+AgD//////v/8//3/AQABAPz//f/9//r/9//0//T/9f/5//7///8BAP///P/4//b//f//
+/////v/9//3/AAAAAP7//f/9/wEABQACAAAA/f/+////AAD+//7////9//7/AAAAAP//
+/f/+/wIAAgAAAP7/+//9/wEAAgACAAEA///9//7/AAABAAAAAgD///r/9v/8//r/+f/6
+//3//v/+//3//f/7//r/+v/5//3//f/4//f//P/9//r/+f/6//v//v8BAP///v/8//7/
+AAAAAP7//f8BAP//AgADAAAAAAAAAP7/+v/+/////v/7//7//P/9/////P/8//7//P/6
+//r///8BAP7//f8BAP3//v/+//7//v8BAAIA/v///wIA/v/8//z//v8AAAEAAAD+//3/
+///7//v//f8BAP//+P/4//v//P/8//3//v/+/wAAAQD///z/+//5////AQAAAP////8B
+AAIAAQABAAAA/f/7//3////+//3///8BAAUABgADAPz//v8AAAMABAABAAAAAwACAAQA
+BQACAAMAAwD+////AAACAAIAAQADAAEA/v8BAAQABAABAAMAAwD9/wIAAwAAAAEABAAG
+AAQAAQABAP////8CAAYACAD///7///8EAAcAAAD8/wEAAwABAP7//v/6//f/+v8BAAUA
+BQD//wEABAAFAAMABAAEAAQAAAD7//3/AAD+//3//P/9//7//P/8//z/AAABAAMABQAF
+AAMA/P/5//3/AAD+/wEAAAD+//z/AQADAAIAAQADAP//AQADAAQAAQD//wIABQABAP7/
++v/9/wMABwAEAAIAAwAEAAEAAAADAAMAAgAEAAQAAQABAAMABQAEAAMABgAEAAMAAgAC
+AAIAAgAFAAoABwAEAAAAAAABAAEAAQAAAP//AwABAAEAAQADAAEABAAGAAQAAwABAAEA
+BAAEAAQABgAKAAcABAADAAEAAwAFAAYABAACAAQABgAHAAYABwAFAAQAAgACAAQAAwAA
+AAIACwANAAcABwACAAIAAwACAAAA/f/8//3/AQACAAEAAQAAAP///v/7//v//P////v/
++f///wQABgABAAEAAwAEAAQAAgD+//z//P/8//r/+v///wMAAwADAAQAAgACAP//AAD/
+//7/AAD+//3//v8CAAEA//8BAAUAAwAAAAAAAAD//wAABgAJAAkABwACAAQACAAFAAQA
+CAABAAMABQAHAAcABAABAAAAAAAGAAYAAwAEAAIABQAFAAQAAgABAP3//f8AAAMAAAD9
+/wAABgAHAAUAAwAGAAgADAANAAMA//8KAA4ABgAFAAQAAgD//wEABQAEAAAAAQADAAMA
+AwACAAQABAAFAAMAAwAEAAUABwAGAAIAAwAGAAUACQAHAAMAAwADAAMABAAFAAcACgAN
+AAwADwARABAAEgATABQAFgAbAB4AJgAoACkAJAAhAB0AGAAOAAAA7P/V/8f/wf/B/8L/
+x//N/8//0v/U/9b/4f/s/+v/6//u//P/9f/1//f/+v///wAA/f8BAP///v8DAAMA///9
+/wAAAwAEAAIABAAGAAMAAgAEAAQAAAD//wEAAgAGAAIA/v8CAAYABQACAAUABAACAAQA
+BAAGAAQAAgAFAAUABQAFAAUABAACAAIABgAFAAgABwAAAAAA/v8DAAYABQAIAAgACQAE
+AAIA/////wEAAgAEAAMAAAADAAUABgABAAEAAAACAAYACAAEAAYACAAIAAcABQAJAAsA
+CwANAAsADAALAA4ADQAKAAoADwASABIADwAPABEAEQARABMAEAARABQAEAALABEAFgAW
+ABcAFwAZABsAFgAVABUAFQAZABoAFwAVABQAGAAXABAADgARABAADgALAAoADAAOAA8A
+DAAJAAcABgAJAAcABgABAAIABgADAAIABgAKAAsACwAMAAkABwAFAAUABgAHAAYABAAD
+AAAABgAIAAYABAADAAkADgAKAAgACwAKAAcACAAKAA4ACQAEAAQABgAHAAgADgANAAoA
+BQAHAAwADgAPAAwACwAKAAgACgAKAAoAAwADAAUABwALAAcAAQD///3//v8BAAIAAgAB
+AAQAAgAAAP7/+/8AAAMAAwADAAEAAAABAAIAAAAEAAQAAwAEAAMAAwADAAQADgAOAA4A
+CgAHAAcACgALAAcABgAFAAUABwAIAAUAAwAGAAYACAAKAAoACgAHAAUAAQAFAAoABQAG
+AAQABQAHAA0ADAAGAP7//v8DAAYACAALAAkABwAJAAwACwALAA0ACAAFAAUAAgABAAcA
+AgAAAAEAAwAHAAQAAAD8//z/AgAFAAMABAADAAEA/v///wEABQAGAAYABgADAAEAAQAF
+AAgABwAGAAYACAAHAAgACgANAAcAAQAAAAUABgABAP7//f8EAAoACAAEAAIAAwACAAQA
+AwABAP3/AgADAAQAAwD///7///8DAAEA/v8AAP//AwAKAAUAAgADAAYABwACAP7//f/9
+/wAAAAD9////AAD+//3/AAAAAAMAAAD6//r/AAAHAAYABgAEAAEAAgADAAYABgAFAAAA
+AAABAAQAAwADAAgACQAIAAYAAwACAAkADAAHAAEABAAEAP////8BAAQAAwABAAIAAwAD
+AAgACgAGAAIABQAIAAIAAAD//wYABwAAAP7/AQABAAMABQAEAAEA//8AAAEAAQAAAP//
+///7//3//P/6//r//f/+//z//v8AAAQABAD///r///8BAAAA/f/6////AAD+/wIAAwAA
+AAMABgAAAP//AAADAAUABgAEAAEA//8CAAUABwADAAAAAAD+/wQABwAFAAQABQAGAAYA
+BQADAAQABAAEAAQABQAEAAQABQANABQAFAAVABEADwANABMAGgAdAB0AIwAgABwAHQAf
+ABoAEwAHAPX/3v/R/8T/vP+4/7r/wP/G/8n/zP/P/9n/5v/o/+r/7f/v//L/9v/2//n/
+/P/8//v/AAAAAP7///8AAP7/AAAFAAcABAAFAAQABQACAAAAAgAFAAQABAABAP3/AAAD
+AAgABwAEAAUABAACAAQABQACAP7//v/9//3/AgACAAQABAAAAP////////3/9//4//3/
+///7//r/+//5//j/+//8//n/+f/8//v/9//5//j/9f/6//z/+v/7//z/AAAAAP7///8D
+AAIAAQAFAAcABAAGAAcABwAHAAgACQAIAAgABwAKAA4ADgALAAoACwAJAAgACgAOABIA
+DQAMAAoADwAUABEADAAMABIAEwARABMAFAAOAA4ADwAPAAwACgAQABAACQAFAAgACAAF
+AA0ADwAPAA4ADAAHAAcABwAMABIAEAAMAAgABAAIAAkABgAEAAIAAAAEAAUAAwACAAIA
+AwADAAYABQAEAAMAAwAGAAIA//8BAAkADQAKAAkABgAFAAcABAAEAAIAAwADAAEAAwAD
+AAEAAwAEAAQAAQD/////+//5//n//v8CAAcAAwD6//z///8BAAEAAgD///3//P/8//7/
+///9//j/8//5////AAD+//7///8BAPz//P///wEAAAAAAAAA/f/8//7/+v/+/////f//
+/wIAAgAAAAAABQAFAAIAAQACAAIAAwAFAAgACAAGAAUABAACAAIABwALAAQA//8DAAgA
+CQAEAP//AwAGAAgABwAFAAUABQAEAAEA//8CAAcABgD+//r//v////7//////wEAAAAB
+AAMAAQD+//3//P/8//b/+f/7//f/9f/7/wIA///8//v////8//v//f8AAP7//P/7//z/
+/P/8//v//f/9//3///8AAAAA/v////////////z/AAAEAAIAAwAKAAoABgAFAAIAAwAE
+AAEAAAAGAAsABwAGAAcABgAHAAcAAgACAAMACAAJAAQAAAACAAMAAgADAAYABQADAAIA
+BgALABEAGgAcABUAEgATABEAEwAYAB0AHgAhACMAIQAcABsAFQAPAAMA8v/Y/8b/wf++
+/7j/vP/F/8n/z//S/9n/3//h/+b/7//t/+r/8P/0//b/9v/5//j//f////3//P/+//7/
+AQAAAP3///8CAP///f8BAAYABAAHAAUAAQAGAAYABAAFAAMAAQD+//z/AAAEAAQAAgAE
+AAMA/v8AAAEA/v8BAAMA/f/9/wEAAQAAAP3/+//8//v///8EAAIA/P/8//v//P8BAAYA
+AgD///3//P/9//z/+//7/wEAAwAFAAcABQAEAAgABwABAP///P///wIAAwAFAAEA//8H
+AAsACAAJAAoACAAIAAsACwAQABIAEQAMAAoADAAOABMAEgAOAAwADgASAA8AFQAVABAA
+DgAPABAAFAASABIAEAAOAA4ADQANAA8ADgAJAAUABgAKAA4ADAALAAsADAAIAAIABAAL
+AAwABQABAAAAAQAAAP7/AAADAAMAAwAAAP7//f8AAAEAAwAFAAMA//8AAPv//f/+/wAA
+/v/6//3//v/+/wIAAgD+////AwAAAAEAAQABAAEA///8////BQAHAAUABAADAAIAAAAA
+AAQABAAGAAQAAgADAAMAAwAEAAEA+////wIAAQACAAQA///9/////v///wIAAgD+//n/
+/f/+/wIAAgAAAAIAAQD///3//v/9//7//f/8//v/+f/4//v//P/9//3/+//6//r/+//7
+//z/+v/5/wIAAwD8//v////6//j/+P/6//r/+v/8/wAA///7//z/AAABAP7/AQABAP3/
+//8BAAEAAgAEAAQABAAEAAMA/////wUADAAKAAQAAAADAAUAAwABAAIAAgABAAQAAwAA
+AAAAAwAEAAEA/v///////P/6/////f/8/////P/1//z/AgD9//7////9//v/+v/4//n/
++f/3//f/9//2//j/9P/2//n/+P/2//j/9v/1//T/9P/w//L/9v/5//n/+v/4//f/9v/5
+//n/+//5//b/9//5//n/+v/8/wAA/v/6/wAAAQD9//3//f/+//7/AQACAAEAAQAFAAMA
+AAAEAAUACAAOABQAEgASABgAGAAYABkAHQAhACQAJQAoACcAIgAYABMADwADAPD/2v/I
+/77/uv+9/8H/x//N/8v/zP/U/9z/3v/j/+n/6v/s/+7/8f/x//b/9v/z//T/9f/1//L/
+8f/z//T/9v/6//3/+//8//v/+P/1//b/9//3//n//v/+/wMABAABAP3//v8BAP3/+v/7
+////BAACAAAAAQAAAAEAAQAAAPv/AAAEAAYAAwACAAMAAgACAAUABAACAAgABwAFAAUA
+BgAHAAcABQADAAEAAQD///z/+//5//j/+f/1//T/+P/6//n/9//1//r/AgAAAPz/////
+//z//v/9//n/+f/6////AgAAAP7/AQABAAIAAAD//wAAAQAEAAYABgAGAAgABwAFAAYA
+CQAIAAwAEQAOAA8ADQALAA0AEAASABUAEgASABEAEgAUABEADwATABcAFAAPABEAEQAQ
+AA8ADAALAA8AEQARAAwACQAFAAQABQADAP3/+P/+/wMA//8CAAMAAQD///r/+P/7//3/
+/f/5//3////9//7////+//3//f/9//7/+//6//f//f8AAAIABgAIAAIA/v/+/wAA/f/5
+//7/BAABAAIA/f/8//z//v8EAAQAAwD9//7/BgAHAAQAAwACAAIABAAEAAQAAwACAPz/
+/v8GAAYA///+/wAA/v8CAAQABQAHAAQABAACAAQAAgACAAQABAADAP//+//4//b/+v//
+/wIA/f/6//v//P/6//v/+//6//z//f/7//7/AQD+//v//f8DAAEA+//4////AAD9//7/
+/////wEAAQADAAEA///8//z/AQAAAPv/+v///wEAAgAFAAQABQACAAYABAAAAAMABAAC
+AAMABAADAAYACAAGAAQABgAFAAQAAgADAAQABQACAAIAAQADAAYABAD///3///8CAAQA
+AwACAAQAAwABAP7/AQABAAAA/f/9//z/+f/4//3//v/6//z/AQAAAPz/AAACAP/////+
+//7////+//3/AAACAP3/AwAEAAEAAgACAP7//v8GAAYA///9/wAAAQACAP7/AAAGAAcA
+CQAJAAYAAQABAAYACAAGAAQAAwAFAAgAAwAAAAAABAAHAAYAAwAEAAEAAQADAAUAAwAA
+AAEAAQADAAIA/f/+/wAAAgAAAP7//f///wAAAgD+//b/9//9//v//f/8//3/+v//////
+AQD//////////wAAAgACAAQACQAPABIAEQAOAA0ADwAVABoAHwAdACAAIgAhAB4AGwAU
+ABIADgD5/+D/zP/E/7//uv/B/8j/zv/U/9f/2P/d/9//5P/q/+7/7//w//H/8//y//T/
++P/9//r/+f/5//v//P/5//j/+f/4//n/+v/5//j/9v/z//X/9v/3//n/+f/5//n/9//3
+//f/9//4//n/9v/v//P//////wAAAQADAAIA//8BAAYABwACAAIABAAEAAEA//8FAAIA
+AAAEAAEAAwADAAMABAADAPz//P///wIAAAADAAQAAAD//wIACQAGAAIAAQD/////AQAC
+AAIAAwD+//z/AgD///z/+v/6//r/+v/8//r/9//4////AwACAP//+//6//z/AAABAAIA
+AgAAAP//AAABAAQABgADAAEABAAFAAUABAAIAAwACgAEAAYACAAMAAsACwALAAoACwAM
+AA0ADQAMABAADgALAAwACgAHAAcACgAOAAwADgAJAAYABwAIAAoACgAIAAgABwAHAAcA
+CwAOAAoABQAMAA8ADAAIAAUABgAHAAYABwAFAAMABAD+//v////8//7//v8BAAMAAAD/
+/wEAAAAAAP/////8//v//P/+/wIA//////3////+//7/AAD///r//P///wYAAwD8/wIA
+BQABAP//+v/6/wQACAAGAAIAAAACAAcACwAJAAcABgAGAAUAAgAFAAYABQAEAAIAAgAD
+AAMABQAHAAcABwADAAAABgAIAAYAAwAAAP7////+/////f/6/wIABgAEAAEA//8AAAMA
+BQABAPr/+//8/wAA/v/8//3//P/9//7/+//2//b//P8BAPz/9f/0//b/+/8BAAAA/v/9
+//j/9//7//z//f/8//n/+f/9//7//f/+////AQACAAEAAgD/////AQAAAAAAAQAAAP7/
+//8DAAYABQAFAAIAAQABAAUABQAFAAYABwAJAAcABQAFAAUABQAGAAYACAAKAAkACgAH
+AAUABQAAAP7/AwADAP//AgAEAAIAAQAAAP7//P/+//r/+f/+/////P/7//z/+f/4//f/
+9v/5//3//P/9//z/+f/6//r/+//9//v/+///////AAACAAMABgAIAAgAAgD+/wUABgAG
+AAMAAAACAAMAAwAIAAcABQAIAAkABwAHAAoACQAIAAQABgAHAAYACgAKAAgABgAGAAgA
+CgALAAoACAAFAAUABgAGAAUACAAHAAAA/f/9//v//v8AAP7//f/9//r/+v/8//r/+v/8
+/wAA/v/5//b/+P///wMAAgAAAAMAAQD9//v/+v/4//z/AAD///3//v/+/wEABQADAAIA
+/v////7///8AAP//+f/9/wgACAADAP7//v8AAP7///8BAP//AAABAAMAAgACAAMAAwAC
+AAQAAwACAAkADgAOAA0ACgAMAA0AEQASABkAHAAaABwAIwAkAB8AGwAWABMADgACAOr/
+0f/D/7z/tP+z/7r/xf/H/8j/zP/O/9L/2f/d/+T/7//w/+7/8f/0//f/9f/3//n//P/7
+//v//P/8//r//v////3/+f/8//7/AAD/////AwAEAAUABgAGAAUAAwD///////8CAAMA
+AgABAP//AAAGAAQAAwAFAAkABwAGAAMA/v8BAAIAAgAFAAcABgAGAAcAAwD+//v//v//
+/wEAAgACAAEAAQAAAAEAAQAAAP//AAD///z//f/7//3/AgAAAP3/+//8//3//P/9//7/
+///9//7//P/5//z//P/7//3//v////3/AAAFAAQAAgADAAQAAgD9//3/AgADAAQABAAA
+AAMABwAEAAYABgAIAAkACwAHAAYABwAJAAsACgAJAAgACQALAAsACgALAAoABwAIAAYA
+BwAIAAgABgAFAAIABQAEAAMAAgD+//v/+f/7//7/AAD///n/+//7//z/+f/2//z/AAD/
+//n/9v/5/////v/8//7//f/8//7//P/6//3//////////f/8//z/+f/5////AQD///v/
++//7////AAD8//n/+//9//3//P/+//7//v8BAAAA/f/9//3/+//8//7//P/9//7//v8C
+AAIA//8AAAAA/v///wAAAwAAAP///f/8//7/AAABAP//AAABAAEA/v/8//n/+//8/wEA
+AAD6//r//P/3//f//P/+//n/9//5//z//P/4//b/9f/2//n/9v/1//T/8//z//n//P/2
+//b/+v/7//r/9v/2//j/9//4//r//P/9//v/9v/y//r///8DAAUABgABAPz//P//////
+//8CAAAAAQAEAAIA//8DAAcAAgD+/wIABAABAAIAAgAEAAQABQAIAAgAAwABAAMABgAI
+AAUAAQABAP3//v8IAAkABgAGAAIA/v8BAAQABgAGAAAA/P///////P/8/wAAAQD+/wEA
+BAAAAPz/+//8//7/AAAAAP3/+v/7//3//f/8//z//P///wAA/f/+//7/+v/6//z//v/+
+//7////8//r/AAACAAAA/v8AAP//AAAAAP////8CAAMAAQAAAAAA/////wAAAQAEAAcA
+BwAHAAcABQAEAAYABgAHAAIA/v/+/wQACAAJAAYAAgABAAMABAACAP//AAABAAIA/f/+
+/wcACAAFAP//AAD//wEAAgACAAIAAAD+//7///8CAAAA/f/+/////f/8//v//P/8//z/
+/f8BAP7/+f/7/wAA/v/7/wAABQAEAAIAAgAEAAMAAAD+/wIAAwADAAUABAADAAQACAAG
+AAQABQAFAAMABQAIAAcABgAAAAIACAAIAAYABwAJAAcABwAHAAQAAgAFAAYACAAFAAMA
+AwAHAAcAAwAEAAYABQAGAAMAAAABAAUABwAHAAYAAwAEAAQAAwACAAAA+//4//v//v8D
+AAMAAwADAAIAAgAEAAQAAAAAAAIAAwABAP7/AQADAAUAAgABAAAABgAJAAYAAQADAAcA
+CQAHAAgACAAGAAQAAQABAAUACgAKAAkACwAMAAgACAAPAA4ACgAKAAoACwALAAcABgAM
+AAsABwAIAAsADQAOABEAFgAYABYAFAAWABUAGwAgACEAIwAiAB4AHQAgACAAFgAOAAUA
+8f/a/8v/w/+6/7v/xP/K/9L/0v/S/9r/4P/i/+j/7v/u/+3/7v/v//X//f////7/+v/8
+/wIABQAAAP7///8CAAIAAwAAAAEABwAFAP////8HAAkACgALAAgACAAHAAUABgAIAAkA
+CQAKAAoABwAFAAQABwAHAAUAAwAGAA4AEgAKAAcABQAHAAkACQAHAAUACAAJAAoABAAA
+AAMACAAJAAUAAQAEAAkABwADAAEAAQADAAAAAAACAAMAAAABAAEA///+/wAAAAD+//7/
+/v///wMAAwACAAUABwAFAAQABQAGAAcACQAGAAQABgALAAoACQAJAA8AEAAOAA4ADwAO
+AAoACQANABAAEgANAA0AFAAWABQAEgAQABIAEQANAA8ADwARABAADAANABIAFwAWABIA
+DwALAAsADwANAAoABwALAAsACAAHAAkACQAFAAUAAAD9//7/AAACAP7/+f/2//j/+v/6
+//n/9v/3//n/9v/1//b/9//3//n/+//+//7//P/9//3//v////7////8//r/+////wMA
+BAAIAAgAAwACAAMAAgADAAQAAwAEAAYABQAGAAUAAwAHAAkABAADAAUABQAFAAcABgD9
+//v/BAAIAAIAAQAFAAYABQACAP///v/+//r/+P/7//3/+/////7/+v/+////+v/3//r/
++/8AAA==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>II</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>2684416064</LeadDataCRC32>
+         <WaveFormData>
+9v/4//v//f/9//3//P/7//v/+v/6//z//v8AAAEA/v/8//3/AAD+//3/AgAEAAQAAgAA
+AAIAAQADAAMABAAFAAMAAQD///z//P/9//7///////3//P/7//j/9//3//j/9v/3//f/
+9v/2//j/9//0//n/+//7//v/+//8//z/+//4//f/+P/8/wEAAgABAAEAAgAEAAQABgAK
+AAwADwARABMAEgAUABUAFwAWABkAHgAfAB8AIAAiACQAKQArACoALAAwADQANgA4ADoA
+OQA6ADoAPwBBAEMARQBCAEEARABDAEYASABFAEYARQBDAEAAPQA7ADgANgA0AC4AKgAl
+ACIAHQAXABYAFgAQAA0ACwAHAAYABAACAAEAAAAAAP//+//3//f/+f/4//f/9//1//X/
+9v/4//f/9f/2//T/9f/2//b/9//1//L/9P/3//n/+P/2//j/+f/4//f/9f/y//T/9//2
+//X/8v/y//X/9v/0//T/9P/0//b/+P/4//n/9//2//X/9f/2//j/9f/0//X/9//2//f/
+9P/0//P/8v/v//H/8v/w/+//8P/x/+//8P/v//H/8//y//L/8P/v/+//8P/u//D/8f/w
+//D/8f/w/+7/7f/t/+r/6//v/+7/8v/w/+3/7v/u/+3/7v/v/+7/7//v/+//7v/s/+n/
+6v/p/+n/6v/n/+j/7P/r/+j/6P/p/+3/8v/z//P/9P/y//P/8//z//L/8//2//b/9f/2
+//j/9//3//j/+f/2//L/9P/2//b/8v/x//L/9P/2//P/8f/w//D/7//s/+r/7P/s/+v/
+6f/k/+P/4v/l/+X/5v/n/+j/5v/n/+X/4v/j/+X/5P/k/+X/5v/p/+v/6v/p/+r/6f/t
+/+3/7f/v/+7/6v/t/+//8v/x/+z/7//y//P/9v/2//f/8//y//L/9//3//X/8P/t//D/
+8//y//L/8//0//T/8//x//D/8P/x//L/8f/x//D/8f/y//H/7//t/+z/6f/o/+f/5v/l
+/+T/4//i/+H/4//m/+b/5P/h/+D/4P/h/+H/4v/h/+H/4v/h/9//3f/Z/9f/2//h/+j/
+9P8DABMAIgA0AEMAVABlAHoAiwCaAKUArAC3AMIA0QDcANoA0gDJALIAiwByAGQAYwBY
+AEcAOQAsAB8AEgAKAAUAAgD+//z/+//6//r/+P/6//f/9//1//X/9v/2//L/8f/0//b/
+9f/1//P/8//1//T/8//1//T/9P/0//X/8v/z//X/9f/z//L/8v/1//T/9P/y//L/8f/w
+//D/8f/x/+//8f/y//P/9//1//L/8//1//b/+P/5//r/+v/6//j/+f/5//r/+v/5//v/
+AwAEAAIAAgAEAAMABQAEAAQABAAGAAcABgAGAAcACAAJAAoADwARABQAGQAbABsAHQAh
+ACcAJgAoACkALAAtAC0ALAAuADAAMQA0ADkAOQA5ADkAPABDAEEAQQBGAEgASQBJAEkA
+SABJAEkASABIAEUAQgBAAD0AOgA4ADYAMgAuACwAJwAjACAAHQAYABQAEQAKAAcABwAG
+AAEA+v/7//v/+P/3//P/8f/u//D/7//w//D/8P/u/+v/6v/r/+3/7v/u/+3/7v/w//P/
+9P/y//L/9v/3//f/+v/6//v//v/8//v/+////////P/4//n/+//8//v/+f/4//j/+P/7
+//r/+f/5//j/+P/6//v/+v/3//f/9v/2//b/9v/2//b/9//3//j/9//1//T/8f/v//D/
+7f/s/+z/7v/v/+3/7//u/+7/7f/u/+7/8//0//X/9f/5//r/+P/2//b/9f/z//X/9//2
+//T/8v/z//H/8f/w//L/9P/z//D/9P/y//P/9v/2//j//P/9//z/+P/7//v/+v/6//r/
++P/3//n/+f/1//X/9f/1//b/9f/0//L/8//0//L/7//t/+7/7v/t/+3/7P/q/+v/7f/w
+//D/7v/s/+v/6//v/+7/8v/y//L/8P/w//L/8//z//L/7//u/+7/7//v//P/9P/y//b/
+9v/0//b/9f/4//r/9//1//j/+P/1//T/8//1//j/9v/2//b/9v/2//X/9f/0//P/9//5
+//j/+P/2//b/9f/0//P/8f/v/+//7f/t/+r/6//t/+3/6//r/+z/7f/u/+3/7P/q/+r/
+7f/z//P/7//r/+z/7P/t/+v/7P/x//L/7f/t/+//7//x//L/8//x//H/9v/1//X/+P/3
+//b/+P/4//r/+//5//n/+v/4//j/+v/7//j/+f/5//f/+P/4//j/9//3//f/+f/5//r/
++f/3//b/9f/2//f/9P/0//X/9P/w//H/8//y/+//7f/p/+n/6//t/+7/7f/v//H/8f/x
+//D/8P/y//T/8v/x//P/9P/0//X/9P/1//X/9f/3//b/8//2//f/9v/4//f/+P/2//X/
+9v/z//L/8//3//j/8//1//b/9//4//X/9//2//j/9//3//r/+f/5//f/+P/5//j/+f/5
+//n/+v/5//j/9f/z//H/7//u/+3/8P/v//H/7//w//H/8P/w//H/8v/x//D/7//y//P/
+9P/z//P/9f/0//X/9v/3//b/9P/0//j/9f/z//P/9P/1//b/9f/0//L/8//2//j/9f/y
+//L/8v/v//H/9P/z//H/7//w/+//8P/0//b/8f/u//H/8v/0//P/8f/x//T/8//z//P/
+9f/0/+//6//v//L/8v/w//H/7v/t/+//7//z//P/9P/1//T/9P/2//T/7f/r/+j/5f/p
+//D/+v8IABgAJwA1AEYAVQBiAHAAhACYAKcArQC1AMEA0QDeAN8A1wDPAMMAnwB6AGgA
+XgBUAEQAMQAlABoADgAFAP//+f/1//P/8v/w/+//8f/x//P/8//x//D/8f/z//L/8f/x
+//H/8//y//P/9v/2//X/9f/1//b/+f/4//v//f/7//v//f/9//3////+////AAD///7/
+/v/9//z/+f/9/////v///wAA/v/7//v/+v/8/wAA/f/8//3/+//8/wAA/f/6//n/+P/5
+//v/9//2//P/9P/2//f/9f/1//b/9P/0//b/9v/2//b/9P/2//r//v8BAP7//P8CAAUA
+BgAIAAgADAANABEAFgAYABsAHQAcACIAJwAoACwALQAwADQANQA4ADsAPQA/AEIAQgBD
+AEUASgBLAEsARwBHAEcARQBGAEwASgBFAEQAQgA+ADgANAAzADEAKgAkAB8AGgATABAA
+DAAIAAcAAwACAAEA///7//T/9P/0//T/8//z//P/8f/u/+7/8P/x/+//7P/r/+r/7//w
+//H/8P/x//P/8v/x//D/8//2//n/+//5//z/+v/4//n/+v/7//v//P/8//z//P/7//n/
++//6//v/+v/5//j/+P/5//r/+f/5//j/+v/4//T/8//0//T/9v/z/+//7P/s/+v/6//r
+/+r/6f/s/+r/6//r/+r/7P/u//D/7//t/+3/8v/0//L/8v/y//L/8//0//H/8v/y/+//
+8f/x//H/8P/x//L/9v/1//L/8//0//P/8P/0//T/8v/z//T/9P/2//b/9f/1//j/+f/4
+//f/+f/5//n/+v/8//j/9//3//X/9f/1//X/8//0//L/8v/x//L/9P/0//T/9P/y//L/
+9P/z//H/8P/w/+7/7P/r/+n/6f/p/+n/5//l/+b/5//k/+H/4f/h/+X/5//n/+j/6//u
+/+//8P/x//H/7//u//D/9P/0//P/8//x//L/8//0//T/9f/z//P/8v/w//D/8f/1//r/
++v/3//j/+f/5//n/+//8//r/+P/4//r/+f/5//f/9//3//b/+f/3//f/9//3//f/+f/5
+//f/9//3//f/9v/0//X/+f/2//P/8//1//P/8P/w//H/8f/u/+z/6//p/+r/7f/u/+7/
+7f/s/+//7v/u/+7/7f/t/+z/7P/u//H/8f/v//D/8f/w/+//8P/x//D/9P/z//P/8v/x
+//D/8P/y//T/8//x//D/8P/w//D/8P/y//L/9f/0//P/9P/0//P/9f/1//X/9//3//X/
+9P/z//L/9P/3//X/9f/3//f/9v/0//H/8v/x//X/9v/3//b/9//2//j/+f/4//j/9//3
+//f/9v/2//b/9P/0//P/8v/1//X/9v/0//X/9//4//f/+f/1//H/8//3//X/8//y//b/
+9//4//T/9f/2//X/9P/0//T/9f/0//X/9v/2//b/9v/1//X/9P/1//P/8//z//L/8P/w
+/+//9f/1//H/8//1//X/9f/0//T/8//x//P/9f/2//T/8//z//P/8//1//X/9f/3//f/
+9//5//v/+//2//f/+f/2//f/9f/z//T/9f/0//T/9v/1//j/9v/3//f/9//1//T/9v/0
+//L/8//z//D/8P/0//X/9P/2//X/9f/2//f/9P/0//T/9v/2//b/9P/0//X/9v/1//X/
+9f/w//H/9//6//f/9P/0//L/8f/y//P/8f/y//L/8v/w//H/7//u/+v/7f/s//H/7//v
+//H/8v/0//T/8//1//T/9v/1//L/8f/2//r/9//3//b/9P/x//L/9v/3//P/8v/y//H/
+8P/t/+//8v/z//H/8v/z//P/8//x/+//8v/0//T/9P/1//X/8f/y//X/9f/1//H/7f/p
+/+T/5f/u//b/AgAQAB4AKgA6AEoAXgBtAH0AjgCdAKwAswC7AMgA1ADcANkA0QDJALUA
+jABvAGAAWQBSAEMANgApAB4AEAAIAAIA/v/8//v//f////3/+//9//r/+v///wAA/f/8
+//v/+//7//n/+v/8//v/+v/6//r/9//0//P/9P/4//r/+P/4//j/9//4//v/+v/4//v/
++v/8//z//P/8//z///8CAAEA//8AAP////8CAAQABQAFAAcABwAIAAgACAAHAAgACwAH
+AAcABQAFAAgACwALAAgABwAJAAoACgALAAwACwAMAA4ACwAKAAsADAAQABIAEgATAA8A
+EAATABUAFwAYABkAGgAaABwAHQAhACQAIwAlACgALAAtAC8ALgAwADgAOgA3ADkANwA6
+AD8AQABAAEQARABGAEkASgBLAE4ATwBNAEwATwBOAEgARgBIAEQAPgA6ADcANgA1ADEA
+LgAqACYAIgAhAB0AGQAWABUAEQANAAoACwAPAA4ADAAMAAkACAAEAAEA//8AAP7//P/6
+//n//P/9//z//P/6//r/+v/4//b/9//3//f/9//1//P/8v/w//H/8P/z//T/+P/4//P/
+7v/w//X/9v/1//T/9f/4//b/8//y//H/8P/0//T/9P/2//X/9P/0//P/9P/4//z//f/8
+//v/+v/5//j/9v/5//z//f/9//z//f/+/wAA/v/9//z/+//8//7//P/8//z/AgAEAAIA
+/v/8//r/+P/6//z//P/7//f/+P/7//n/9f/2//j/+f/4//n/9//2//j/9v/2//f/8//y
+//H/8v/w//P/8P/u/+j/6P/t/+//7v/w/+//6//p/+v/6//t/+z/6//t//D/7//t//D/
+7//s/+7/8P/y//L/8v/w//H/8v/1//j/+P/1//T/8v/x//P/+f/6//r/+f/5//f/+P/6
+//n/9//3//n/+//4//T/9//7//j/9v/0//T/8f/u//D/8f/z//T/8//x//D/8f/u/+7/
+7v/s/+z/7//t/+7/6//p/+j/5//p/+r/6v/r/+r/6//u/+v/6f/p/+r/7f/o/+j/5//o
+/+r/6f/n/+n/6v/q/+r/7f/t/+//7//v/+7/8f/3//n/+f/4//b/9v/4//v/+//9//z/
++//7//3//v/8//v//f/+//3//P/8//7/AAD+//v//f/8//v//P/8//r/+P/3//T/9v/5
+//j/9//1//L/8f/x/+v/6P/o/+z/6v/k/+L/5f/m/+f/6P/o/+f/4//h/+L/4//j/+L/
+4//i/+L/4//k/+P/4P/j/+X/6v/q/+v/6//p/+n/7f/s/+z/7f/s/+z/7P/t//L/8//w
+//H/8//y//P/8//0//b/9v/z//b/9//0//L/9f/3//j/+f/5//n/+P/5//j/+f/5//j/
+9//2//X/9//4//f/9f/w/+3/5v/l/+X/5f/p/+//+f8EABQAJgAyAD8ATwBdAG0AfwCQ
+AJkAngCjAK4AwgDQAM0AxgC8AKMAfwBlAFYAUwBHADoAMAAjABYACgACAP///P/7//z/
++//7//3//v8DAAQABQAEAAEAAQAEAAcABQAFAAQAAgABAAIAAwABAP///v/+//z/AQAC
+AAMAAQABAAEAAgAEAAQAAgAAAP7/AQAAAAAAAAD//////v/6//r/+v/6//n/9v/0//X/
+9v/1//T/8v/w//H/8//x/+//8v/2//T/8P/0//b/9f/3//n/+f/5//n/+f/5//r//v8B
+AAIAAQADAAUABQAGAAYACQANABAAEQARABIAFAAZABwAHwAiACUAJAAlACgAKgAuADEA
+LwA1ADgAOgA+AEEAQQA+AEIARABFAEgASABHAEoASgBLAEgASQBPAFAASgBHAEgARQBA
+AEIAQAA+ADgANAAwACwAKQAlACMAIAAaABUAEQARABAACwAKAAgABgAEAAMAAgD///7/
+/P/5//b/9v/3//T/8f/z//L/8P/v//H/8f/x//D/7//w//D/7v/v//H/8f/v/+7/8f/x
+/+7/7//u/+7/7//v/+//7f/r/+v/7P/q/+z/7f/q/+n/6v/r/+z/6//q/+v/6//u//D/
+8f/w/+//7f/y//X/9v/0//b/+P/5//f/9f/0//b/9v/2//f/+P/3//X/8//3//b/9P/z
+//L/8v/x/+//7//x//D/8f/w/+7/7v/v//D/7f/r/+v/7P/q/+n/6//t/+v/6P/l/+n/
+7P/p/+f/6P/o/+j/6v/o/+j/6v/p/+j/5v/o/+r/6//m/+b/6P/r/+r/7P/s/+v/7f/r
+/+3/7f/u/+z/6v/r/+n/6//q/+n/6v/u//P/9v/2//b/9//3//j/+//6//n/+f/5//f/
+9v/3//f/9//0//P/9P/1//P/8f/w//D/8P/w/+3/7P/r/+r/7P/t/+z/7f/t/+r/6f/p
+/+j/5P/n/+z/6//o/+b/5v/m/+j/5//m/+X/5v/k/+X/5f/k/+b/4//l/+j/5//k/+H/
+4P/c/9r/3P/f/+P/7f/9/w4AHgAtADsATABbAGwAgACQAKAApwCrALMAvwDQANIAzQDI
+ALwAnAB4AF8AWgBWAEkAOwAuACIAGQANAAUAAwD///z/+v/6//v//v/9//r/+v/6//j/
++v/5//X/9f/0//L/8//0//f/9f/w//D/7v/w//L/8f/x//H/8P/t/+v/6//r/+z/7//w
+/+//7P/u/+7/7P/q/+n/6P/p/+z/7P/s/+r/7f/z//T/9P/4//r/+//6//r/+v/8/wAA
+AAAAAAEABAAFAAcACAAKAAwADgAQABIAFAATABYAFwAYABkAFQAUABUAGAAbABsAGQAe
+ACEAHwAhACUAJQAlACYAJgAoAC4AMAAtACsALgAvADAAMQAzADQAOAA7ADoAPwBBAD8A
+PgA/AD4APwA/AEEAQABAAEAAPgA9AD0AOwA2ADIAMAAxAC8AKgAlACEAIQAdABUAEwAU
+ABIADgAJAAgABwAEAAMABAACAP/////+//7//v8AAAAAAQABAAAA/f/9//n/+v/6//r/
++f/5//j/+v/6//r/+v/5//r/9//1//b/9//3//X/8//v/+//8//0//T/9f/z//P/8f/w
+//D/8P/w/+//7//w//D/7//t/+v/6f/o/+n/6P/q/+r/5f/k/+P/5P/l/+T/4v/g/93/
+4P/h/+X/5P/g/+H/4//h/+T/5P/l/+f/6P/p/+z/7P/s/+//8P/y//X/8//0//P/9f/z
+//L/8f/y//L/9f/x//D/8v/u/+r/7P/u/+3/7P/v//H/8v/v/+z/7//v/+z/7v/u/+v/
+6v/r/+z/7f/r/+v/7P/q/+r/6f/p/+n/6v/p/+j/5//o/+v/6f/n/+X/5P/l/+T/4v/f
+/9//4v/l/+T/3v/e/+H/4P/e/+D/4P/h/+P/3v/b/+H/4//h/+D/5P/k/+L/4v/j/+X/
+5//p/+3/8f/x//D/7//u/+//8f/v/+3/7P/r/+j/6f/o/+b/6f/s/+v/7P/r/+z/6//o
+/+f/6v/p/+j/6P/n/+P/5f/n/+f/5P/h/+P/5P/k/+X/5P/l/+X/5//o/+b/5v/q/+n/
+5f/g/9r/1v/V/9T/2f/j//L//v8NABsAKgA5AEkAWABpAHwAkACcAKIAqQCwAL4AzQDO
+AMAAtQCrAIMAXwBPAEkAPwA0ACoAIQAXAAwAAwD8//b/9P/0//n/+P/1//T/8//0//P/
+9P/1//b/9f/1//f/9v/0//P/8P/u/+//7//u/+7/8P/t/+3/7v/t/+z/7P/u/+v/6v/u
+/+7/7f/t/+v/6//s/+3/7P/u/+//8f/t/+7/7//w//D/7//v//H/9P/0//T/9v/4//r/
++v/7//r/+P/4//z//v/7//z//v8AAAAAAAAAAAEAAgACAAMAAQABAAQABgAFAAUACwAM
+AAoACwAMAAoACwAMAAwADgAQABMAFAAXABoAGgAcAB8AHgAhACYAJwAoACwALgAtACwA
+LwAxADEAMgAyADQANAA1ADYAOQA6ADoAOQA5ADkAOAA2ADUAMQAzADQALQAnACYAIwAe
+ABoAFgAUABMADgALAAcABQAHAAQAAgD+//v/+P/5//v/+P/8//z/+f/2//T/8v/1//n/
++//3//X/8//0//T/8v/w/+//7f/t/+7/7f/p/+f/7f/u/+3/6//q/+v/6v/r/+3/7v/s
+/+3/7f/t/+3/6v/p/+r/7//y//D/7//v//H/8v/w//D/8f/y//H/8v/w//L/8f/v/+3/
+6//u//H/7//s/+v/7P/y//D/8f/x/+//8P/u/+7/7//v//L/8f/y//L/8//z//D/7f/z
+//X/8v/w//D/8f/w//D/8v/0//P/8f/w/+//8P/u/+7/7f/t/+3/6v/o/+n/6v/s/+r/
+6f/o/+j/6P/p/+j/5v/j/+T/6f/o/+X/4//l/+f/5//m/+T/5P/l/+f/5f/i/+X/5//l
+/+f/6f/p/+v/7P/r/+z/7f/u/+z/6f/q/+r/6//r/+z/7f/t/+7/7v/w/+//8f/y//P/
+8v/y//P/8v/z//L/8P/x//X/9f/0//P/8//y//P/9f/z//P/9f/4//j/9v/1//P/8f/v
+//H/8f/v//D/8P/w/+7/8f/w/+//7v/v/+3/7v/w/+//7P/o/+r/6//r/+r/6P/r/+v/
+7f/u/+v/5//o/+r/6//p/+n/6v/r/+v/6P/q/+z/7f/q/+r/6v/q/+f/5//p/+r/6//p
+/+n/6//v/+z/6P/p/+3/8f/x/+//7//t/+//8v/x//H/8v/x//D/8P/y//T/8v/x//D/
+8f/x//H/7v/s/+3/6//n/+H/3f/d/97/4v/q//f/BAARACEANQBDAFQAZAB4AIoAmQCj
+AK4AuQDAAMkAzQDIALsAswCfAHMAWQBQAEgAPAAuACAAFQAJAAAA9v/x/+7/6//o/+z/
+8f/z//H/8v/3//j/+//6//n/+P/5//j/+P/4//r/+v/7//v//P/9//3//f/8//z//P/7
+//r/+f/5//n/9//y//b//P/+//7//P/8//v/+f/3//b/9//3//f/9v/z//H/8f/v/+3/
+8P/z//P/8v/y//T/9f/0/+//7//w//D/8f/x//D/8P/z//L/8f/w//D/8v/z//X/9//5
+//r//P/+/wEAAgADAAcABwAKAA0ADQAPABIAFQAXABwAIQAkACQAIQAiACUAKAArADAA
+MwAyADQAMwA2ADoAOwA8AD0APwA/AEAAQABBAEMARABEAEUARABEAEEAPwA7ADgANgA0
+ADIALwAqACUAIAAbABYADgAIAAcABwAHAAQAAQD9//n/+P/4//f/9P/w/+//8P/r/+7/
+7v/u/+z/6//y//b/9v/4//T/9P/1//f/+P/2//P/8//x//P/+P/5//n/+v/7//v/+v/3
+//j/+P/2//X/9v/2//f/9f/2//b/8//1//X/9v/3//X/9f/3//b/9//5//n/9//2//j/
++f/1//P/7//x//X/9//0//L/9P/z//T/8//z//L/8f/x//D/7//w//D/8f/x//D/7v/u
+/+z/6f/q/+z/6//s/+r/7P/s/+n/5//k/+T/5v/l/+f/6P/n/+f/6P/o/+n/6f/r/+7/
+8//y/+//8f/0//n/+f/4//f/9//4//f/+f/5//n/+f/6//n/+P/5//j/9v/4//f/9v/0
+//D/7//z//L/8v/x/+//7v/v//D/8P/v/+3/7v/u/+z/7//t/+z/7P/s/+r/6P/m/+f/
+5//n/+b/5//p/+b/5P/i/+P/4v/g/+L/4//j/+X/4//j/+P/5P/j/+T/5v/m/+X/6P/p
+/+v/7v/q/+z/8v/x/+//8f/z//T/9P/2//f/9v/4//j/+f/4//n/+//6//r/+v/7//z/
+/P/+/////v/+//7/+//6//j/+P/3//f/+v/9//7//P/7//r/+f/5//f/8P/r/+//7f/q
+/+n/6P/r/+3/7P/u/+z/6v/p/+n/5//q/+v/6//o/+P/4f/k/+T/6P/n/+f/5//l/+P/
+4v/k/+T/5f/k/+X/5P/l/+b/6P/p/+n/7f/u/+7/8v/y//H/9P/3//b/9//4//f/9//5
+//v/+//7//z//P/9//3//f/7/wAAAAD8//v//v/+//z//P/9//z//f/7//3/AAD9//n/
+9//3//b/9P/0//H/8P/v//D/7v/s/+z/6v/o/+f/6P/p/+f/5//m/+v/6v/m/+P/4//k
+/+X/4v/f/9z/2f/W/9X/2f/h/+3//v8MAB4ALAA6AEgAWQBrAHkAiwCbAKgAtADDANIA
+4wDmAN8A1QDKAKwAiwB2AG0AaQBbAEcAOwAuACIAGwAUAA8ACgAHAAYABgAIAAgACQAH
+AAcACAAIAAUABwAFAAIA/v8AAP///v/9//r/+f/3//X/8//x//H/8v/w/+7/7P/u/+z/
+6P/p/+r/6f/r/+7/7//u/+z/6//q/+v/6v/m/+P/6P/u/+7/7P/u//D/7v/t/+//7//w
+//P/9P/2//f/+P/7//z////+/wEAAgACAAUABwAIAAkACwAQABIAFQAXABgAGQAcAB0A
+HwAeACIAIwAkACcAJgAmACgALAAvADAAMQA1ADcAOAA4ADoAOQA4ADcAOQA8AD0APQA8
+AD0AQwBGAEcARgBGAEYARwBIAEoASwBKAEoARwBFAEQAQwBAAD0AOwA5ADUAMAAsACkA
+JwAiAB8AGwAVABEAEAAMAAkABQAAAP3/+//6//r/+f/3//H/7//u/+3/7f/t//H/8f/w
+/+7/7P/o/+r/7f/s/+3/8f/x//H/8v/z//f/+f/5//r/+P/3//j/9//1//b/9v/2//b/
+9f/0//f/9//0//H/8v/z//X/9v/4//n/+f/4//X/9P/3//f/9P/0//X/8//y//H/8//1
+//b/8//z//P/9P/1//X/9P/0//b/9f/0//b/+f/6//j/+P/6//v/+v/4//j/+v/6//3/
+/v/9//v/+v/7//v/+//7//7//v///wAA/v/8//v/+v/2//b/9v/3//j/+P/5//3//f/3
+//f/+v/7//r/+P/2//n/9//4//X/8v/v/+z/7P/t/+7/7v/s/+r/7P/o/+f/5//o/+X/
+4//k/+P/4//j/+D/4v/h/+P/4P/e/+D/4v/h/+T/5P/o/+j/5v/m/+f/5//n/+v/7f/t
+/+3/6//s/+v/7v/y//P/8//1//T/9P/0//j/+f/3//P/9P/2//n/+v/5//j/+f/5//z/
+AAD+//3////+////AQAEAAIAAQAAAAEAAQACAAEA///+////AQABAP7/+//9/////P/6
+//n/+P/4//f/9//3//b/9v/2//X/9f/x//D/8f/v/+7/7P/r/+v/6P/p/+f/5v/l/+X/
+5//n/+b/4f/h/+L/4//l/+T/4//j/+T/5v/n/+j/5//p/+n/6f/p/+j/6v/q/+v/6v/r
+/+r/6//r/+n/7P/s/+z/7v/x//H/8f/x//L/9//4//f/9v/3//j/9//1//X/9v/1//f/
+9f/1//b/9f/2//X/9f/1//T/9f/1//T/9//4//P/8//x//b/+P/z//H/7//u/+//8f/w
+/+7/8f/y//H/7//u/+3/7v/t/+7/7//u/+z/7f/s/+3/8P/v/+3/6//t/+7/7v/v/+3/
+7v/v/+7/6f/s/+r/7f/s/+3/7v/u//H/8f/w//H/7//x//X/+f/5//f/9v/4//v//P/8
+//z//P8AAPz/+//9//z/+P/5//z/+//6//v/+//6//z//P/4//f/+//9//v/+f/5//r/
++//4//n/+//6//f/9P/3//n/+//6//n/9//4//j/9//5//j/9v/2//X/9f/0//L/8f/1
+//T/8f/v/+3/5//h/+H/4v/n//D/+f8IABUAJQA2AEIATwBfAG0AfQCQAJ8ApgCtALYA
+wADQANQAzQDCALcAlwB1AGMAWwBSAEcANQAlABwADwADAPv/+v/3//b/9f/2//j/+P/7
+//z//P/8//3//P/7//v/+v/4//j//v/8//f/9//6//r/+//9//r/+f/7//z//v8AAP//
+/P/+//7///////////8AAAIAAgACAAQABAAAAAEAAAACAAIAAAD//wEAAwACAAUAAQAB
+AAMABwAHAAQABAAEAAMAAwAEAAQABAACAAIABAAGAAgACwANAAsABgAIAAwADQANAA4A
+DgAQABEAEQASABMAFAAWABYAFgAXABoAHQAcABsAHgAiACIAIgAiACUAJgAnACkALAAu
+AC0AMAA0ADQAOAA6ADwAPgA+AEEAQgBCAEMAQgBBAEMAQwBGAEIAPAA+AEAAPgA7ADcA
+MQArACkAKQAlAB8AGQAZABcAFAAQAAwACgAHAAoABwACAP////8AAP///v/+//z/+v/4
+//f/8//x//D/7v/u/+//7//v/+//7v/t/+3/6//s/+z/7f/v/+7/7//s/+j/6P/s/+7/
+7P/x//L/7P/s/+3/6//s/+//7//u/+3/7f/u/+7/7P/t/+z/6v/q/+z/7v/w//H/8P/r
+/+v/7f/t/+3/7v/v/+//8P/w/+7/7v/x/+//8P/z//L/8f/1//b/9f/0//P/8v/z//X/
+9f/3/w==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V1</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>1591037776</LeadDataCRC32>
+         <WaveFormData>
+CQAJAAkACgAKAAkACQAIAAkACgAKAAoADAANAA4ADwANAAsACwAIAAYABQAFAAQAAwD+
+/////f/8//3/AAADAAMABAAGAAcACAAJAAoADAALAA0ADgAMAAsACwAKAAkABgAEAAUA
+BgAHAAkABgAGAAUABgAFAAQAAgACAAMAAgD//wAA//8CAAQABQAFAAgACQALAAwADQAN
+AAoACAAHAAYABQADAAQAAQD+//3/+//8//v/+//7//v/+//8//v/+f/4//b/8v/w//D/
+7P/o/+j/6P/o/+T/4//j/+X/5v/o/+f/5f/m/+f/5//n/+b/5//p/+n/6f/s/+v/6//s
+/+3/7//t/+//8//2//n//P/8//3/AQADAAEAAwAFAAgACAAGAAcACwAMAAsADQAPAA4A
+DwAPAA8ADAAKAAkABwAFAAUABAABAAEA///+////AAD9////AAD//wAAAgAFAAYABwAK
+AAoACAAJAAsAEAAQABEADwAMAAwACQAFAAIAAgACAAMAAwAEAAUAAwADAAMAAgAFAAYA
+BwAHAAcACAAIAAoACgALAAwADAAMAA4ADgAPABAAEQASABAAEgAUABQAFAATABIAEwAU
+ABUAFAASABIADwANAAsACgAFAAQABQACAAEA/v/8//r//P/+/wAAAAAAAAIAAQAAAAIA
+AgD///7//v/8//z//P/7//n/9//2//X/9f/z//L/8//z//X/9v/2//j/+v/7//z//f/+
+/wAAAgAEAAUACAAIAAYABwAMAA4ADgAOAA4AEAATABUAFQAWABcAGAAZABkAGwAdAB8A
+IQAjACUAJwAnACcAJwAnACcAJgAmACcAJgAoACgAKAAmACIAIAAgACAAHgAcABgAFAAQ
+AAsABQD///r/9v/0//D/7f/p/+b/5v/l/+L/4f/i/+L/4f/h/+P/6P/r/+r/7P/v//D/
+8v/0//X/9f/4//r/+//7//z//v8AAAAAAgADAAUABgAIAAoACwAKAAwADwARABEAEgAT
+ABEAEgAUABMAFgAXABcAFgAWABUAGAAbABwAGgAZABkAGQAYABYAFQATABQAFgAXABQA
+EgAPAAwAAwD9//r/8f/o/9z/0P/C/7f/sf+r/6n/p/+p/7D/sv+1/7z/wv/H/8X/wP/C
+/8b/y//P/9X/3P/h/+f/6//u//H/9P/6//3//v///wIAAwAEAAYABwAIAAgABwAGAAgA
+CQALAAoADAAMAAwADAAMAAwACgAKAAwADQAPABIAEgARABIAEwAUABUAFAASABQAFgAV
+ABQAFQAUABIAEQAQABAAEgAQAA0ADAAKAAoACQAFAAEA/v/6//f/9P/w/+7/6v/p/+n/
+7f/u/+7/7v/u/+7/8P/w//L/8//z//b/9//4//f/+P/4//j/9//2//b/9v/1//P/8//z
+//D/7v/t/+z/6//t/+//8P/u/+z/6//s/+3/7f/s/+z/7v/t/+3/7v/u/+7/7//w/+7/
+7//x//H/8f/x//H/8P/v//H/8f/y//X/9f/z//T/9P/2//j/+P/6//z//P/7//r/+f/4
+//X/8f/t/+//7f/t/+z/6//r/+v/7f/v/+//8f/z//L/8P/w/+//7f/s/+z/7P/u/+7/
+7f/r/+v/7v/w//L/8//z//X/9f/0//T/9//6//3//P/7//z/AAACAAMABQAIAAgACQAL
+AA4ADwAPABAADwARABIAEgAQAA4ADQAMAA4ADgANAAwADAALAAwADQANAA8ADwAOAA4A
+DAAMAA0ADQALAAwACAAHAAUAAAD+//z/+f/5//X/8v/w/+v/6P/n/+T/5P/k/+T/5f/m
+/+b/5//p/+r/7P/u/+//7//w//P/9f/2//b/9//5//v//P/8//z//f/9/wAAAgADAAUA
+BQAGAAkACwALAAkACgANAA8AEgATABQAFQAYABkAFwAXABkAGAAXABYAEgAOAA4ADgAM
+AAoACgAKAAcABAADAAIAAAD9//7//v/9//3//v////z/+v/4//b/8//y//L/8v/y//X/
+9f/1//f/9//4//r/+//8//3//v/9//7///8CAAQABQAFAAYABQAGAAgACQAJAAoACgAM
+AA0ADAALAAsADAANAA4AEgAUABUAFQAUABUAFgAXABUAEQAPAAwACwAJAAgABgAFAAUA
+BAAEAAIA///+//7//v//////////////+//7//n/+P/1//T/8f/w/+7/7P/u/+//8P/t
+/+3/7f/v//H/9P/4//j/+//6//3//v8BAAIAAwAFAAcABwAGAAYACQAJAAoACwALAAsA
+DAAMAAwADQAPAA4ADQARABMAEgATABYAGQAbABoAGQAYABUAEwAQAAwACwAJAAYAAwAA
+AP7//f/8//3//P/6//n/9//4//f/9v/0//X/9P/z//L/8P/w//L/8f/z//P/8//1//X/
+9f/2//X/9//8//3//f/+/wAA//8AAP7/AAABAAIAAwADAAQABAAFAAgACQAMAA0ADAAL
+AAwADgAOAA0ADgAQABIAEwAUABYAGQAYABYAFQATABAADAAJAAcABQADAAAA/P/7//v/
++//4//n/+f/7//z//v////7//f/9//3////+/wAA/f/7//v/+P/3//n/+//9//v/+//7
+//3//f////7/AAABAAEAAAABAAAAAAABAAQAAwAEAAQABQAIAAoACQAIAAoADQAPABEA
+EgAVABMAEgAQAA4ADAAFAAQAAAD9//7//P/7//r/+f/3//X/9v/1//P/8f/x//H/8f/0
+//T/9f/1//L/6//l/+H/3P/V/87/xv+9/7b/sf+x/7H/s/+3/7n/wv/F/8r/0P/T/9D/
+0P/U/9j/3v/j/+f/7v/2//z/AQAEAAUACAALAAsADAANABAAEAAOAA4AEAASABMAEwAS
+ABAADwANAAwACgAJAAYAAQD+//z/+v/5//n/+P/2//f/9f/0//H/8f/w//T/9//4//r/
++//8//v/+//9/wAAAQAAAAIAAwADAAQABQAFAAUABQADAAMABQAIAAoACgAJAAgABwAI
+AAkABwAHAAoACgALAAwADAALAAwADAALAA4ADQAMAAwACgAHAAYABwAIAAUAAwAEAAEA
+/v/+//z/+//4//X/9P/y//D/7f/r/+r/6f/o/+b/4//h/+H/4P/f/+D/4P/f/97/3f/f
+/9//4P/h/+D/3f/d/97/3v/h/+b/5//n/+r/6//v//D/8P/x//X/9v/2//b/9f/1//j/
++f/8//7///8AAAIAAgADAAQABQAGAAcACQAIAAcABQADAAEAAgADAAQAAQD//////f/8
+//////8BAAMA//8AAP3//v/+/////v/+/wAAAAD//wAA/v/+//7//P/9////////////
+AgABAAIAAgACAAMABQAGAAYABwAJAAgACQAKAAoACwANABEAEwAUABYAGQAZABkAGgAa
+ABcAFgAVABIADwAMAAgAAwABAP3/+P/3//b/+P/5//r/+v/6//r/+//5//j/+P/4//b/
+9//2//f/+P/3//v/+//8//v//f/+//7///8AAAIAAwAEAAUABQAGAAcABQAGAAcACAAJ
+AAkACAAJAAsACwAKAAsADAALAAwADQANAA0ADwAPAA4ADgAQABEAEwAUABQAFAATABMA
+FAAWABYAFQAWABgAHAAdAB4AHwAgAB8AHQAZABYAFQASAA4ADAAJAAIA+//z/+7/6//r
+/+3/7//w//P/7//x//L/9f/2//f/9v/0//P/8//1//f/+P/4//j/+P/4//n/+v/9////
+//8AAAEAAgADAAIAAgACAAAA/////wEAAwADAAEAAwAFAAYABQAIAAYABwAIAAkACwAK
+AAsADQAMAA0ADgAOAA8AEgASABMAFAAWABQAFQAYABoAGwAZABgAEwAPAA4ACQADAP3/
+9//y/+7/6f/n/+j/6P/o/+n/7//z//j/+v/8//z//v////7//v8AAAAAAgADAAMAAwAE
+AAUABQAIAAoACgAJAAoACwAMAA4ADQALAA0ADwAPAA4ADgAPAA8AEgATABAAEAAQABEA
+EQARABAAEQAUABUAFAAVABcAGQAYABYAFgAUABYAGAAXABUAEgAQAA4ADAAHAAQAAgD/
+//v/9f/w/+7/7v/y//T/9P/2//b/9//2//b/+P/4//j/+f/3//b/9v/6//r/+//6//3/
+/v////7//v8BAAAAAAACAAIAAgABAAEAAwAEAAYABwAGAAUABgAHAAYABwAIAAkACAAK
+AAwADgAOAA4AEQASABQAFAAVABYAFgAZABsAHgAeAB8AIgAiACQAJgAmACYAJAAgAB0A
+GgAUAA4ACgACAP7//P/6//j/+v/5//n/+v/4//n/+f/3//f/9v/3//j/9//4//j/+P/4
+//n/+P/5//n/+f/6//v//f/9//v/+//9/////v///////v8AAAAAAgAEAAYABgAGAAgA
+CAAJAAgACgANAAwADQAOABAAEgATABYAGAAYABoAGQAYABoAGgAcAB8AIQAiACUAJwAq
+ACoAIwAeABcAEAAIAAAA/P/6//v//P/9//7//f/+/wAA/v/8//v/+//7//v/+v/4//v/
++//5//j/+v/6//r/+v/7//r/+v/6//v/+//9//7//P/9/////////wIAAgACAAEAAQAB
+AAEABAAIAAoACgAKAAYAAAD6//X/7P/n/97/1P/I/8D/wP+//77/v//D/8r/1P/X/9n/
+3P/b/9n/2v/f/+f/6//t//L/9//+/wEAAwADAAIAAgABAAIAAgABAAAA//8BAAEABAAD
+AAEAAQAAAP//AgADAAIAAgACAAIAAwADAAIAAwAFAAYABwAGAAUABQAIAAkACAAJAAkA
+CAAKAAwADQANAA4ADgAQABAADwASABIAEgAUABQAEwAUABEAEQAOAAoACAAHAAcACQAK
+AAoACgAMAA8AEAARABMAFQAVABUAEwASABIAEAANAAsABwAHAAYABQACAAEAAAD9//n/
++P/7//z//f/9//v/+//7//z/+v/4//f/9//1//T/9P/z//H/8f/x//L/8//y/+//6//q
+/+r/5//m/+X/4//j/+P/4P/f/9z/3P/b/9v/3v/f/+L/5f/r/+7/7//y//X/+f/8////
+AgAEAAUACQAKAAsADQAPAA4ADQANAAkACAAHAAUABAACAAEA/////wAAAQABAAEA////
+////AAABAAIAAgADAAIABAAEAAMAAwAFAAQABAAEAAIAAgAEAAMAAwADAAQABQAHAAUA
+AwAEAAYABQAEAAMABAAGAAQAAgAAAAAAAwAHAAYABwAKAA0AEAATABMAEwAWABgAFwAX
+ABUAFAAVABUAFgAVABQAFQAUABIAEQARABAADgAMAAsACQAHAAcAAwD///3//P/6//n/
++P/2//X/9P/1//b/9//3//X/9v/3//b/9v/3//j/+v/7//v/+//8////AQABAAEAAwAC
+AAIAAwAEAAUABgAJAAoADQAQABEAEQASABAACgAEAAIAAgAEAAgACwAQABMAFQAUABQA
+EgAQABAAEQASABIAEwATABIAEAAQABEAFAATABQAFAARABAADwAPAA0ADAAMAAsACQAH
+AAcABAAEAAMAAgABAP//AAACAAMABAAFAAQABAAEAAUABwAIAAQABgAIAAoADgAPAA0A
+DwAQABEAEwAUABUAFwAYABkAGAAYABcAEwAOAAkABQACAAIAAgADAAYACwAOAA4ADgAN
+AAsACgALAAkACQAJAAgACAAHAAYABgAHAAUAAwADAAQAAwACAAIA/////wAAAAD///3/
++v/4//j/+//5//f/9//5//j/+P/5//n/+P/7//z//f/9//////8AAAAAAQAAAAIABQAH
+AAcABwAHAAkACQAKAAsADgAOABAAEgARABIAEwAVABUAEwAVABcAFQARAA8ADQANAA0A
+DQAMAAwADwAQAA8ADAAKAAoACAAHAAQAAwADAAEAAAD+//z//f/9//r/9//4//j/9//2
+//T/8//z//P/8v/w//D/8P/w//X/9v/z//P/9P/2//f/9//5//f/9v/1//j/+v/8//z/
+/P/9//3///8DAAQAAwADAAQABQAEAAcACgANABAAEAAOAAwABwABAPv/8f/q/+D/1P/J
+/8H/vv+8/7z/v//E/8n/zf/Q/9X/3f/d/9f/0f/R/9T/2P/d/+L/6v/v//L/8v/z//P/
+8f/w//D/8f/z//T/8v/w//D/7//v//D/8f/w//H/8f/x//b/+P/4//n/+v/7//z///8A
+AAAAAQADAAQABQAHAAgABwAIAAsADwASABQAFQAWABgAGAAXABgAGwAfACEAIgAfAB0A
+GwAZABQAEQARABEAEAAOAA4ACwAIAAYAAwACAAIAAQAAAP3/AAD///3//P/6//n/+v/7
+//n/9//1//D/7//s/+r/6v/q/+r/6//r/+z/6//s/+v/7P/t/+//7v/v/+7/8P/u/+3/
+7P/v/+//7v/u/+//8P/y//D/8P/x//P/8//2//f/+P/4//v//P/+///////+/wIAAgD/
+//7//P/5//b/8v/w/+v/5//k/+P/4//k/+X/5v/o/+v/6//s/+3/7f/s/+z/7P/t/+3/
+7f/q/+r/7P/s/+3/7f/s/+7/7P/t/+r/7f/w//L/8//1//j/+P/6//3//f/9//7/AQAD
+AAEAAgAEAAUACAALAA0AEAATABcAGQAYABkAHgAjACQAJAAkACYAJwAmACUAJAAjACEA
+HwAcABkAFgATAA4ADAAKAAwADgAMAAsACgAIAAgACAAHAAkACQAKAAYABgAGAAUAAwAD
+AAEAAgACAP///v/8//3//P/6//n/9//4//j/9//3//j/+v/7//v/+//7//z//P/6//r/
+/P/9////AAD//wAAAAD//wIABQAHAAkADQAPABIAEgASABAACwAJAAcAAwAAAP3/+//4
+//n//v////7///8AAAMAAgADAAMABAAEAAYABwAJAAgABwAJAAsADAANAAwADQAPAA4A
+DQAOAA0ADgANAAsADAAMAAwACwAKAAkACgALAAgABwAEAAQABAAEAAQABAAEAAQABAAF
+AAQAAwADAAQABQAFAAMAAwAFAAUACQALAAoACQAJAAoADQAMAAsACgAIAAgABgABAP3/
++//3//X/9P/z//P/8f/v//D/7v/n/+H/3P/U/8z/xP+9/7X/sP+u/7D/sP+1/7z/wf/H
+/8v/0v/a/9z/2f/X/9r/3//i/+n/8P/4//3/AQABAAQABgAHAAkACgAKAAsACwALAAsA
+DQAOAA4ADgAPABAAEAARABMAEwASABEAEgASABMAEwATABQAFgAXABcAFgAUABYAGAAY
+ABcAGQAZABgAFwAVABEADgALAAkACAAHAAcABQAEAAEA/P/5//j/+P/2//T/9P/z//P/
+9P/z//P/9P/z//H/8//2//X/9//3//n/+f/6//v//P/+/////v/9//3//f/9//z/+v/5
+//f/9f/z//X/9P/y//H/8P/v//H/8//y//L/8v/x/+//7f/u/+3/7P/t/+z/7P/t/+//
+8P/w//D/8f/w//H/8P/v//D/8P/x/+//7v/s/+z/6//q/+r/6f/o/+r/6//q/+r/6//t
+/+//8f/y//P/9P/z//T/9f/1//b/+P/5//r//P///wAAAgADAAUABgAHAAkACQAKAAsA
+CwANAA0ADAANAA8AEAARABEADwANAAwACwAIAAcABQADAAEAAQADAAMABQAHAAkACQAJ
+AAkACQAJAAgACAAIAAkACAAJAAkACgALAAsACwAMAAwACwAJAAkACAAHAAUABAAEAAUA
+BQAFAAIAAQAAAAAAAAD+//z/+//6//z//f8AAAIABAAFAAYABgAHAAgACgANAA0ADgAQ
+ABAAEQASAA8AEQATABQAFAAVABQAFAAXABYAFAAUABQAEQAOAA0ADAAKAAUAAwABAP//
+/v/9//v/+f/2//X/9P/z//L/8//0//P/8f/y//T/9P/2//f/9//3//n/+v/8//7///8A
+AAAAAgAEAAQAAwACAAQABgAHAAkACQALAAwACwANAA0ADwAQABEAEAAQAA8AEAAQABEA
+EAATABYAGgAbAB0AHAAeAB8AIQAkACMAIwAjACUAJwAnACUAJQAmACcAJgAmACUAJAAg
+AB0AHAAcABoAGAAVABIAEAANAAsACgAGAAMAAQAAAP3/+v/2//P/8//0//L/8//z//P/
+8//z//H/8v/x//H/9P/1//T/8f/t/+n/5P/a/9D/x/+7/7L/qP+h/57/nP+c/5//rP+0
+/7r/v//E/8z/0//T/9T/2P/d/+T/6v/x//r/AAAGAAkADgASABYAGgAaABkAGwAcAB0A
+HgAgACAAIAAeAB8AHQAdABwAGwAbABwAGQAYABUAEwANAAkABgAFAAYABwAEAAMAAgAF
+AAIA///+//////8AAP///v////7//P/4//j/+f/5//n/9//1//L/8P/v/+z/7f/v//H/
+8v/0//T/8//0//n//P8AAAEABwANAA8AEAARABIAEgARABEAEAASABMAFAAUABUAFQAW
+ABQAFQAXABcAGQAYABYAFgAVABYAEwASABIAEgAQABEADgALAAoABgADAAIA///9//n/
+9P/v/+r/5v/l/+T/4//j/+T/5P/j/+D/4P/e/97/3f/d/9v/2v/b/9n/2P/Y/9v/2//d
+/93/3//f/+D/4P/i/+b/6//w//X/9f/3//v///8CAAMABQAFAAUABQAGAAYABwAGAAoA
+CwANAAkACgALAAsACwANAA0ADQANAA4ADwAPAA4ADwAQABAADQALAA0ADgAMAA4ADgAN
+AAkABwAIAAYABAADAAAA///9//z/+//+//7//v///wAAAQACAAIAAgADAAMABgAHAAgA
+BwAHAAoADAAKAAkACAAHAAQAAQD9//n/9//0//X/+P/7////AAACAAcACgAKAAsACwAN
+ABAADwAPABAAEAARABAAEQATABIAEQAUABIAFAAUABUAFQAUABYAFwAWABYAFwAYABYA
+FQAUABIAEAAQAA4ADgANAAwADAALAAkABgAFAAQAAAD///7/+//8//r/+P/3//T/9P/y
+//P/9f/2//f/9v/5//z//f8AAAMABQAGAAcABwAHAAgACAAIAAgACAAJAAoACgAJAAcA
+BgAFAAMABAAFAAUABgAIAAsADQAQABIAFAAVABQAFAAVABQAFAAWABgAFwAWABYAFwAV
+ABUAFQAUABIAEgARABAAEAARAA8ADgAOAA4ACwALAAkACAAGAAIAAAD//wAA/P/4//b/
+9//3//b/9f/z//T/9f/2//b/+P/5//n//f8BAAMABAADAAMABQAFAAcABgAEAAYABwAG
+AAUABgAHAAcABwAGAAkADAANAA0ADAAKAAoADQAPABMAFAAVABYAFQAYABcAFQATABIA
+EAAQABAADwANAA0ADgAOAA4ADAANABAAEAAQAA8ACwAFAP//+P/w/+j/3//U/8f/u/+1
+/7L/rv+s/6//tf+5/77/wf/G/87/zf/O/9L/2f/f/+P/6v/y//n///8EAAcABwAHAAkA
+CgAIAAgACQAJAAoACwAMAAwADQAOAA0ADQAPAA8AEgAUABQAFAAUABUAFAAVABUAFAAU
+ABYAFgAXABcAFQASABEADQAMAAoABgACAP//+//2//L/8v/0//T/8//x//H/9f/0//P/
++P/4//j/9f/0//j/+P/5//r/+//7//v//f/+/wAAAgAFAAQAAgABAAEAAAD//////f/9
+//z//f/9//////8AAAIAAgAEAAYABgAGAAgACAAIAAgABgAHAAgABgAEAAIAAQACAAMA
+BAACAAAA///+/////v/9//7/+//8//v/+v/5//b/9v/3//X/8//y//L/9P/0//P/8//z
+//T/9P/z//D/8v/0//P/8f/x//P/9v/5//z/+//8//z//v/+/wEAAgACAAUABgACAAEA
+/f/4//f/9f/y//P/8//0//T/9P/z//b/+P/4//r/+//8////AgACAAIAAgAEAAQABQAF
+AAQABQAEAAUABgAHAAgACAAIAAcACAAKAAkACAAJAAkACAAJAAkACgAJAAUABgAFAAQA
+AgAAAP////8AAP///f/9//3////9//v/+f/5//j/+f/5//j/+v/5//v//f/7//3//v/+
+////AQACAAUACQANABAAEAAVABgAHAAeAB8AHwAbABYAFAAQAAoABgABAP3//P/7//r/
+/f8AAP//AgAFAAgACgALAAsACgALAAsADQAOAA4ADAAMAA0ADwARABMAEQAQABEAEQAR
+AA8ADQAOAA8ACwAKAAkABwAHAAYABAADAAEAAAD+//3//f/8//v/+f/5//r/+P/5//z/
+/f/4//f/+P/6//n/+v/5//v//f/+/wAAAQAAAAEAAgABAAEAAAABAAMABQAGAAYABAAF
+AAYACAAHAAoACwAMAA0ADQANAA4ADgAOAA0ADgAOAA8AEQARABAAEwAUABMAFAAXABcA
+FgAYABcAFQAVABQAFAATABMAEgAPAA0ACwAKAAoACAAFAAIAAQAAAP3/+v/4//f/9v/1
+//b/9v/1//L/8P/w/+//7f/t/+z/7f/u/+//8P/x//H/8f/z//X/9f/3//f/+P/5//f/
+9v/4//v/+//6//r/+v/7//3//P///wIABgAJAAkACwAKAAsADQAOAA4ADQAOAA4AEAAP
+AA8AEAAQABAAEAAMAAkACgAKAA0ADgALAAsADQANAAoABwAFAAQAAQD///z//P/6//f/
+9v/2//j/+f/5//j/+f/4//b/9//3//j/+P/2//f/+f/6//v/+//8////AgACAAEAAQAB
+AAMAAwAEAAQAAwADAAcACAAJAAgABAACAP3/9//x/+r/5f/f/9b/zP/E/8D/wP/E/8j/
+zP/T/9n/3P/h/+j/6//r/+n/6v/v//L/9v/8/wIACQAPABIAFAAVABYAGAAXABcAFwAX
+ABUAFAASABAAEAAOAAwACgAJAAkABgADAAMAAAD9//v/+P/2//X/9f/z//P/9f/1//T/
+8f/v/+//7//u/+7/7//v/+v/6//r/+v/7v/s/+n/6f/p/+r/6v/r/+3/7f/t/+7/7//w
+//L/9P/0//P/9P/0//L/8v/z//b/9f/2//b/+P/4//j/9v/5//3//v//////AAACAAIA
+AgABAAEAAwADAAMAAgABAAAAAAACAAEA///+///////+//3//f/+//3/+//6//j/9P/x
+//D/8v/y//L/8P/u/+z/6v/r/+v/6//q/+j/5//n/+j/6P/m/+f/6P/q/+v/6f/r/+7/
+8f/z//T/9//4//v//P/+////AgADAAYABwAHAAoADQAOABEAEAASABIAFAAYABkAGQAa
+ABwAHQAbABoAGwAaABoAGgAWABIADgAJAAkABgADAAAA///7//r/+f/5//n/+P/5//v/
++f/5//n/+v/4//f/9//4//n/9//3//j/9//1//b/9//4//j/+P/3//j/9v/1//T/9v/2
+//X/9f/z//P/9f/1//P/8//0//b/9v/3//n/+f/6//v/+f/6//3//f/9//////8BAAMA
+BQAGAAgACgAMAA8AEAARABUAFwAYABkAHAAfACMAJQAnACoAKwAqACgAJAAgAB4AGwAZ
+ABcAGAAWABcAGAAXABcAFQATABAADwAMAAoACgAKAAYAAQD6//j/9//0//H/8P/s/+j/
+5//n/+f/6f/p/+r/6v/q/+j/6f/r/+z/6//u/+7/8P/x//L/8v/y//T/9v/4//n/+f/5
+//r/+//7////AAAAAAAAAgADAAcABwAHAAkADAALAA0ADwAQABIAFAAWABUAFgAWABUA
+FAARABAADwALAAkACgAMAAsACwAMAAwADAALAAsABwAEAAIAAQABAP///v8BAP7//P/6
+//n/+P/3//b/9P/x//P/8v/x//D/8P/u/+3/7f/t/+v/6//p/+n/6//s/+z/6//q/+v/
+7//y//L/8v/1//j/+v/9//7/AQACAAMABQAGAAgACwAOAA8AEQAUABUAFgAZABwAHwAf
+AB4AHgAfACIAJAAkACEAHAAYABYAFQAUABUAFwAaABsAHAAdAB8AHgAaABgAFgAVABMA
+DwAMAAsACwAJAAUABAACAP//+//5//j/+f/2//L/8P/w/+//7v/s/+n/6f/q/+n/6v/q
+/+v/6//s/+3/7f/q/+v/7f/w//L/9P/z//X/9v/2//j/+v/7//z///8AAAIAAgAFAAYA
+CAAIAAkACQAKAA0ADgAOAA8AEgAQAA0ACAAGAAQAAwAFAAkADgAPABAAEAASABIAEAAM
+AAoACAAHAAMABAAFAAMABAAEAAQABAAFAAUABAADAAQAAwACAAAAAAD+/////v/8//r/
++P/2//f/9v/2//P/8f/y//L/8//z//L/8//z//T/9f/1//T/9//5//r//P/+////AgAF
+AAUABgAJAAkACwALAA4AEAAVABkAGAAUABMAEQANAAcAAAD7//T/7P/i/9v/2v/d/9//
+4P/m/+n/7P/r/+j/6//r/+b/4//n/+r/7f/w//X/+v/+/wIABQAFAAQAAQD+//7//f/8
+//n/9//2//X/9f/z//L/8f/w/+7/8P/u/+3/7f/t/+7/7//w/+//7f/v//D/8f/x//H/
+8v/y//L/9P/2//X/9v/5//z//v/+//7//f///wAAAgACAAMAAgAEAAYABwAHAAgACQAK
+AAwADwATABUAGQAaABkAHQAfACMAJQAmACkAKQAoACgAKAAnACMAIgAhACIAHwAeABsA
+GQAWAA8ACgAGAP//+v/2//T/8P/t/+r/6f/l/+T/4//j/+L/4v/h/9//3f/c/9z/3P/b
+/9r/2f/Z/9r/2v/b/9r/2P/X/9n/2f/Z/9n/2//b/93/3f/e/97/3v/h/+T/5P/m/+n/
+6v/t/+//8f/1//j/+v/+/wIABQAGAAcACQALAA8AEAARABMAFgAbAB4AIgAlACUAJgAn
+ACkAJwAmACMAIQAdABoAEgALAAcAAgD///3/+v/2//T/9P/z//D/7//u/+3/7v/x//H/
+7//z//T/8v/z//X/9f/1//f/9//1//X/9v/3//j/+v/7//r//P/9//3//v8AAAIABAAE
+AAQAAgAAAAAAAQABAAIABQAIAAsAEAATABQAFAAVABMAEwAUABcAFwAUABMAEwATABMA
+EgAQAA==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V2</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>1954698877</LeadDataCRC32>
+         <WaveFormData>
+FgAXABcAFgAWABUAFgAWABkAGwAbABsAHAAcAB4AHgAeACAAIwAlACYAJQAoACkAKgAp
+ACsAKgArACwALQAuACwAKwAqACsALAAuADAAMQAwADAAMAAsACkAJQAfABoAFQASABQA
+FQAUABQAEQANAAsACgAIAAYABQADAAMAAQD9//v/+//9/wIAAwADAAYABwAIAAoADgAP
+ABAAEQAVABgAGgAaABsAGwAdAB4AIQAlACcAJwApACkAKgAqACsALAAsAC0ALQAtADAA
+LwAsACsALQAsACcAJgAkACMAIQAhABwAGQAXABIADgALAAkABwAGAAUAAwAEAAIAAQAC
+AAUABQAAAP7/AAAAAAAAAgADAAMABgAFAAEAAAD///z/+v/4//n//P/9//3//v////3/
+/f///wEAAgADAAYACAAKAAwADQALAA0ADgAQABEAFAATABQAFQATABQAFgAZAB0AHwAh
+AB4AGAASAAsACQAHAAsACwAMAA0ADAAKAAgABQAEAAMAAwADAAUABAADAAIAAAAEAAQA
+BwAIAAgACQAKAAwADAAOAA0ADQANAA0ACgAMAAsACwALAAkACQAIAAcABQACAAAAAAAB
+AAIAAQAAAAAA/////wAAAAAAAAEAAgABAAEAAQABAP7//f/6//v/+v/5//j/9v/2//b/
++f/6//n/+v/7//v/+//7//n/+f/7//z//f8AAAAAAwAEAAYABgAHAAgACgALAAsACwAM
+AA0ADgAOAA8AEgASAA8AEAAVABgAGQAYABcAGAAaABoAGgAaABoAGQAZABgAGAAYABgA
+FwAWABEACwAFAAIAAAD///v/+v/5//r/+f/6//r/9//0/+//7f/v/+//8P/y//H/8f/x
+//T/9f/0//P/8//z//X/9//3//b/+f/6//v//P/+//7/AAABAAMABQAHAAcABwAIAAoA
+DAANAA0ADQAPABEAEQAQABEAFAAVABYAFwAZABkAGQAZABcAFAAQAA8ADwAOAA8ADgAO
+AAsADAALAAkACwALAAoACgAIAAUABQAFAAMAAgD/////AQADAAQABgAHAAwAFwAkACgA
+JgAmACcAIgAbABMACAD2/9z/u/+X/3z/af9V/zb/Ff/8/vH+6/7v/v/+Fv8r/0H/Wv93
+/5L/pP+z/8j/3f/u//n/AgAHAAgACQAKAAoACQAEAAQAAQD+//z//P/8//z/+//8////
+AAD///7////+////AQACAAMAAQABAAAAAAAAAAEAAQADAAMAAwADAAEA/v/7//v//P/9
+//3//f/+//7//f/9////AAD///3//f/+/wAAAgADAAIAAwACAAIAAgADAAMAAwAEAAUA
+CAAJAAkACQAKAAsADQAOAA4ADAAHAAIA+//6//v/+//8//3//f/7//z//v/9//z//f//
+/wAAAAABAAAAAAACAAQABwAHAAcACQALAA4ADwAPAA4ADgAOAA0ADgAOAA8ADwAPAAsA
+CQAIAAYAAwABAAEA///9//3//v/+/wEAAQAAAAEAAAABAAEA//8AAAAA///+//3//P/8
+//v/9v/0//b/9v/3//b/8//x//D/7v/s/+n/7P/u/+v/5v/l/+f/5//o/+j/6v/t/+7/
+7v/w//L/9P/4//z//v8AAAMAAgACAAIABQAHAAoACwAKAAwAEAARABEAEQATABUAFgAX
+ABkAGQAYABcAFgAYABkAGQAYABcAFQATABIAEAAOAA4AEAANAA4ADAAJAAYABAABAP3/
+9v/y//H/8P/u//D/7f/s/+v/5//o/+r/6f/r/+v/7P/s/+z/6v/r/+v/7//x//b/+P/7
+//v//f8AAAEAAwAGAAcACQAJAA0ADwAQABAAEQAUABYAGAAYABoAGgAbAB0AHQAfACAA
+HwAeACAAIgAgAB4AHgAcABsAGQAWABQAEwARAAwABgACAAEA/v/6//b/8//x//H/8P/v
+/+3/7f/s/+z/7P/s/+7/7//u/+//8P/v/+7/8P/y//D/8f/z//P/8//z//X/9f/3//r/
++//7//7//v8AAAIAAgAEAAcABwAHAAcACQAMAA4ADwARABIAEwAUABYAGQAbABwAHAAe
+AB4AHQAeABwAGgAZABsAGgAXABQADwAJAAkABwAEAAEA/f/7//n/+P/3//X/9v/2//b/
+8//y//D/7f/s/+z/7v/v//D/8f/z//X/9f/1//b/9v/2//f/9f/3//j/+f/8//7////+
+//7/AAACAAMABQAHAAYABwAHAAgACAALAAsADQAPABAAEAAPAA0ADwAQABAAEwAUABQA
+FQAVABQAFgAVABYAFgAYABYAEwAQABAADwALAAcABQADAP///f/7//n/9//1//P/8v/y
+//L/8f/x//P/8//y//L/8P/v/+v/6P/n/+j/5//n/+j/5v/o/+v/6//u/+//8v/0//T/
+9f/2//f/+f/9//////8AAAMABAAGAAYACAAIAAkACQAKAAwADgAPABEAFQAVABYAFQAU
+ABQAFgAXABUAFAAUABIAEAAMAAgABwAGAAMAAwAEAAIA/////wAA///+//3//P/+/wAA
+AQD//wEAAQACAAIAAwAGAAcABgAFAAcACAAHAAgABwAFAAQAAAD/////AAADAAIAAgAC
+AAMABQAGAAYACQAJAAoACwANAAwADgAQABMAEQAQABAAEQARABMAEQAOAA4ADwANAAwA
+CgAHAAMAAAD6//f/9f/x//D/7//u//D/8f/x//H/8v/0//X/+P/5//z/AgAJABEAHgAy
+ADwAPgA9AD0ANwAtACAADwD9/+P/wP+a/3b/XP9G/yH/+v7e/s3+zf7R/tj+7v4H/yL/
+RP9i/3n/jP+e/7P/zf/i/+3/9v/8//z/AAAFAAgACgAKAAwACwAIAAUABAAEAAUABgAE
+AAEA///9//z/+//9//3//P/+//7//v///wEAAAABAAMABAAEAAYACAAIAAwADQANAA8A
+EAARABMAFQAXABkAGgAaABsAHAAcAB8AIAAjACUAJQAlACQAJgAnACgAKQAoACgAJAAk
+ACMAIQAfAB0AGwAYABUAFAAOAAwACAAKAAwACwAKAAoACAAGAAYACgAMAAwACwAOAA0A
+DwARABMAFAAUABQAFQAVABYAFQAVABYAFgAYABgAFgAVABQAFQATABUAFgAXABcAFQAV
+ABUAFQAVABIAEgAPAA4ADAAPABIAEQAPAA8ADQAMAAoACQAJAAwACgAGAAcABQAEAAIA
+///+//7/AAD+//v/9//z//D/8v/z//X/9P/1//P/8P/t/+n/6f/r/+z/7f/u//L/8//z
+//b/9//6//7//v8AAAIABAAGAAgACAAIAAkACwAMAAwADgAOAA4ADgAQABAAEQASABQA
+FQAWABYAFgAWABcAGAAYABkAGgAYABgAGAAXABcAFwAYABkAGQAZABkAGQAWAA8ACwAI
+AAMABAADAAEAAQD+//3/+v/6//j/9f/2//f/+//8//z//f/7//z/+//6//v/+f/2//X/
+9f/2//f/+f/5//z//P/9//z//f/+//////8AAAIAAgAFAAQABQAFAAQABgAHAAYABwAH
+AAcABgAHAAkACgALAAoACgAJAAoACwAKAAwADQAOAA4ADwAPAA4ADwAQAA8AEAAQABAA
+EQATABEADgANAAwADAANAAwACwAMAAwADQAMAA0ADQAMAA0ADgAMAAgABQADAAEAAQD/
+//v/+v/4//f/8v/w//D/8v/y//T/8//x//L/8v/1//f/+P/2//b/9v/2//f/+P/8//7/
+///9//7///8AAAAAAAABAAEAAQAAAAMABgAFAAMABQAHAAYABwAIAAcABgAGAAYACQAJ
+AAkACQALAAwADQANAA0AEAARABIAEgAUABEAEwAXABYAFQATABMAEQASABUAFAASABEA
+EQARAA8ADAAJAAcAAgD8//P/7v/r/+v/5//n/+f/6v/s/+v/6v/s/+7/7//x//H/8v/y
+//X/9v/5//n/+f/4//r/+f/8//z//v/+/wAAAAACAAEAAQADAAMABQAHAAYABgAGAAgA
+CAAIAAcACQAMAA4ADgAQABEAFAATABMAFAATABQAGAAXABYAFgAVABUAFgAXABcAFwAW
+ABQAEQAOAAoABAAEAAMA///6//j/+P/3//j/+P/2//T/9f/y/+//8P/y//H/8v/y//X/
+9f/2//X/9v/5//n/+//8//z//f/+//3/AAADAAUABwAHAAYACAAJAAsACwANAA4ADQAN
+AA4AEAAPAAwAEAASABIAEQARABAADgAQABIAEgATABMAFgAWABYAFwAYABgAGAAVABUA
+FQATABEADwALAAoACAABAPv/+f/4//j/+f/4//n/+P/3//j/9//4//j/9//1//X/8v/x
+/+//7f/t/+7/7v/w//H/8//z//P/8v/0//b/+P/5//v/+v/8//3//////wIAAQAEAAUA
+BQAGAAYACQAMAAsADgANAA4ADwAQABIAEgARABIAEgARABEAEQASABQAFAAVABkAGgAb
+ABwAGgAcAB0AHgAeABsAGQAWABEADAAHAAQAAwAEAAYABQAEAAQABAAEAAMAAgABAAMA
+AgABAP///v/8//v/+f/6//j/+f/5//r/+v/7//z/+v/6//3//P/9/wAAAQABAAMABwAN
+ABUAJQA4AEIAQwBFAEcAQQA2ACgAGAADAOX/wP+W/3X/Yf9O/yf///7l/tr+3v7g/uv+
+Af8X/zT/WP92/4//n/+s/77/z//b/+L/6f/t/+3/8//4//7/BAAHAAkACQAMAAsADQAM
+AAsADQALAAsADAAOAAsADAAKAAsACgAKAAgACAAIAAgACAAIAAcACAAMAA0ADAAOAA4A
+DgAPABEAEgAUABUAGAAbABoAGwAfAB8AHwAhACMAJAAmACMAIQAcABYAEgAOAA4ADQAM
+AAsACgAIAAcACAAHAAgACgAMAA4AEAARABEAEwAUABUAFAAXABsAHQAeACIAJAAiACEA
+IwAnACkALQAwAC8AMwA0ADYANgA2ADUANgA2ADYANgA2ADIAMQAwADEAMQAuACwAKwAr
+AC0ALQAsACwAKgAoACQAHwAZABIACwAFAP7//P/3//X/9P/0//L/7//u/+//7//v/+7/
+7v/u/+//8P/x//L/8//z//P/8v/w//D/8//1//b/9//4//n/+v/8//z//v8BAAMABAAF
+AAYABwAIAAoACgALAAwADgAPAA8AEgAUABQAFgAWABYAFwAZABkAGgAbABoAHAAhACEA
+IQAjACYAJwAmACYAJgAoACUAIgAdABoAGQAWABAACgAGAAIA+//3//T/8//1//j/+f/6
+//n/+f/7//z//f/9//3//v8AAAAAAAABAAIAAQACAAMAAwAFAAcABgAGAAcACAAJAAkA
+CgAKAAsACwANAA8AEQAQAA8AEAARABEAEQASABMAFQAXABgAGAAZABoAGwAZABgAGAAY
+ABcAFwAXABgAGAAZABoAHAAeAB4AHgAdABsAGAAWABcAGAAXABUAEgAMAAUA///7//n/
++P/5//r//P/8//7///8AAAAAAAABAAMABAAEAAQABQADAAQABQAHAAcACQAJAAoACwAK
+AAoACAAKAAsACwAMAAoACwAOAA8AEAAQAA8ADwAPABEAEwATABEAEQASABIAFQAVABMA
+FQAYABkAGgAaABsAHAAdAB8AHgAeAB0AGwAYABUAEwAQAA4ACwAGAAAA+f/y/+7/7f/r
+/+z/7P/t/+//7//x//H/9P/0//T/9f/2//j/+f/7//3//v8AAAEA//8AAAMABQAFAAQA
+BAAEAAQABwAGAAUABgAJAAgACQAKAAoACQAKAAoACwAKAAwACwANAA0ADgANAA8AEQAS
+ABIAEAAQABEAEQASABQAFAAUABYAGAAXABcAFwAXABQAEQAQAA8ADQAKAAcABAD///3/
+/P/5//f/9f/w/+v/5v/m/+j/6f/q/+j/6P/p/+j/6f/p/+r/7P/t/+z/6f/s/+3/7v/u
+/+7/7f/u//D/8f/w//D/8P/w//T/9v/z//L/9P/2//X/9//3//b/9f/2//j/+f/6//r/
++v/7//r/+//8//3//P/9/wEAAwAFAA0AGwApAC8ALgAtAC8AKwAiABcACQD2/9n/s/+N
+/2//W/9F/yP///7n/tn+1f7Z/ub++/4L/xz/Nf9U/27/gf+W/6n/wf/W/+D/5//u/+//
+7//0//r///8FAAoACwAJAAgACQAKAAwADgAPAA8ADwAQABMAEwATABMAFAAUABYAFgAV
+ABMAEgARABEAEAAQAA8ADQAKAAsADAANAAwADAAMAAwADAAMAAsACwALAAkABwADAP//
+/P/8//3/+//7//z//P/7//r/+v/7//n/+v/6//z/+//6//j/+//8//z/+v/7//v///8C
+AAQABQAHAAgADAAOAA8AEwAWABgAGgAZABwAHQAfACEAIwAmACcAJgAlACQAJQAkACMA
+IwAkACMAIQAfAB8AHgAdABsAGgAaABoAGAAXABQAEAALAAkABwAFAAQAAwABAAIA///9
+//3//v/+//7//v8CAAEAAQAAAAAA/v/+//z/+v/4//v//P/9//3//f/+/wAAAQABAAIA
+AgD9//z/+//9//3//v///wIAAAACAAAAAQADAAUABAAHAAgABwAJAAoACAAHAAYACQAH
+AAYABQAEAAUABQAFAAYABQAFAAUABQACAAIABQAGAAUABAAEAAUABAAFAAYABwAJAAwA
+CwALAAoACwAMAAsACwALAA0ADgANAA0ACwAIAAkACAAJAAsADQAPAA4ADwAPAA4ADgAO
+AA4AEAASABIAEQAQABEAEAAOAAsACQAJAAkACQAKAAsADAAMAA4ADQANAA8ADgAMAAwA
+DQAMAA0ADAAKAAkACAAHAAcABwAIAAcABwAGAAUAAwACAAEA/////////f/6//b/9P/w
+/+7/8P/x//L/8f/y//T/8//z//P/9v/3//j/+f/6//r/+v/7//7/AAADAAQABgAIAAcA
+BwAJAAgACAAHAAcACQAKAAoACwAMAAwADgAPAA4ADAAJAAgACAAJAAgACgAKAAsACwAM
+AAsADAANAA8ADwAOAA0ADQAMAA0ADwAQAA0ACgAJAAkACgAHAAUABAACAAQAAwACAAMA
+BgAJAA4AFwAkAC8AMAAqACoAKQAhABgADgACAOr/zv+r/4f/av9U/zr/Ev/z/t/+1v7Y
+/uD+9v4Q/yn/Q/9i/33/lf+o/77/1v/s//v/BQAKAA0ADgARABcAHAAdAB4AHQAcABkA
+GQAaABsAHAAdAB4AHwAfACAAHwAdABsAHAAdAB4AHgAdABsAGgAYABYAEwASABIAEwAS
+AA8ADQAMAAsACQAIAAYABgAGAAYABQADAAEA///9//z/+//7//3//f/7//j/9f/z//L/
+9v/4//v///8AAAIABQAIAAgACgANABEAEwAXABgAGgAdAB4AHgAdAB8AIAAjACUAJQAm
+ACYAJQAkACYAJgAmACUAJQAlACgAKQAnACgAJwAnACYAJQAmACUAJAAiACAAHQAdABsA
+GQAXABYAFgAVABMAEQANAAoABAADAP//+//4//T/7//t/+v/6v/p/+z/7f/t/+z/6v/s
+/+3/7P/s/+3/7//y//T/9//4//n/+v/5//r//f8AAAIABQAIAAkACwAMAA0ADwAQABEA
+EgAVABUAEwAVABQAFAAWABYAFgAUABUAFgAUABIADwAMAAsACwAMAAwADwAQABAAEQAQ
+ABAADwAQABAAEAARABIAEAAQAA0ADgANAAwADAAMAAsACgAKAAkACAAHAAUABAADAAEA
+/v/8//j/9//1//P/9P/z//H/8f/x//P/8//z//X/9//3//n/+//8//7/AQACAAQABAAG
+AAcACQAKAAgACQAMAA0ADgAOAAwACwAOAA4ADAAOAA8ADwANAAwADAALAAkABwAHAAcA
+BwAIAAcABwAIAAgACQALAAsADAANAA0ACgALAA0ADQAMAA0ADQAMAAsACgAKAAsACAAH
+AAcACAAJAAgABAAAAP7////+//3/+f/5//j/9P/1//X/9P/0//T/8//1//P/9P/y//L/
+8v/z//T/9//3//j/+//9/wAAAwAFAAUABQAFAAgACAAJAAcACAAKAAoACAAJAAoACgAH
+AAcABwAIAAYABAACAAEAAgADAAMAAwAEAAQABwAIAAgACQAJAAgACgAKAAgACwANAA4A
+DQAPABEAFQAcACkAOgBHAEkARgBHAEYAPAAtAB0ACQDq/8T/mP9y/1b/O/8T/+n+0f7A
+/rz+vv7I/tz+9f4Q/zH/T/9p/33/lP+u/8f/2//n/+7/8//2//3/BAAIAAsADQAQABIA
+EgASABMAFAAUABYAFQAWABcAFgAUABQAEwASABIAFAAUABMAFAAWABgAGgAZABoAHQAg
+ACEAHgAdAB8AHwAhACIAIQAjACMAIwAgAB4AHAAcABsAGwAbABwAHwAgAB4AHQAdABwA
+GAAWABMAEgAQABAADgAKAAYABQAEAAIAAgAEAAUABgAGAAUABAAGAAcACAALAAwADwAR
+ABEAEQATABUAFgAWABcAFwAYABoAGgAZABoAGwAZABoAGgAWABcAFwAXABkAGAAYABgA
+FwAZABgAFgAZABoAGgAcAB0AHgAdAB0AHQAeAB8AHwAgACAAIAAgAB8AHwAdAB8AIAAg
+AB4AHAAbABcAEQANAAwACAADAAAA+P/1//P/8f/w/+//8f/x//P/8//y//P/8//y//b/
+9//5//j/+f/6//v//P/+/wAAAQABAAMABwAHAAkACwAMAAoABwAGAAoADAAKAAsACwAK
+AAcABAAFAAYABwAJAAkADAANAAwADAAPAA8ADwARABQAFgAZABoAGgAbABwAHgAeAB8A
+HgAeACEAIwAgAB8AHgAfAB8AHwAeAB4AHgAbABYAFAAQAA0ACQAGAAUAAwD9//r/+P/4
+//v/+v/5//r//P/9//3///8AAP///v8BAAAAAwAFAAYACAAIAAoACwAJAAkACwAMAAsA
+CgAMAAoACAAKAAgACQAHAAUABgAFAAMAAQABAAIAAgACAAIAAAADAAMAAwAFAAMABQAE
+AAUACAAJAAkACQALAA0ADgAOAA4ADgAPABAADQAPABEAEQAPAA4ADQAMAAoADAAKAAkA
+CAAJAAcAAwADAAEAAQD///7//P/6//n/+//7//z//f8AAAAAAQAEAAgACAAHAAgACgAK
+AAwADQANAA4ADgAOAA4ADwAQABAADgAQABAAEAAQAA4ADQALAAgABgAFAAQABAADAAIA
+AwAEAAEAAgAAAAAAAAABAAIAAwADAAMABgAIAAkACgAJAAkACwAKAAkABgACAAAAAQD/
+///////+//3/+v/4//n/+v/6//r/+P/2//b/9//4//r/+v/6//v//P8BAAIAAgACAAUA
+BgAHAAkACgALAAwADwATABcAHAAnADkASABQAE8ATwBPAEcAOgAqABcA/P/c/6//gf9h
+/0v/KP/6/tf+wv65/rv+vf7N/uj+A/8m/0n/ZP97/4//pf+//9j/5v/w//b/9v/2//3/
+AwAIAAoACwAKAAoACQAIAAcABgAFAAIA///8//r/+//6//3//f///wAAAQACAAMABAAE
+AAYABwAJAAsADQANAA8ADwASABQAFQAVABkAGgAbAB0AHQAgACMAJQAkACQAJwAlACUA
+KAApACgAJAAjACMAHwAdABoAGAAWABUAFwAXABgAGQAbAB4AHQAdAB8AIQAgACAAHwAg
+AB4AHgAdABsAGQAVABEADQANAAwACwAKAA0ADQANAA0ADAANAA4ADQALAAsACQAKAAwA
+DgAMAAwACwALAAwADAAMAA4ADQAOAA0ADgANAAsACwANAAwACwALAA0ADgAQABAAEgAS
+ABYAGAAYABkAGgAcABwAGgAZABsAHwAeAB8AHQAbABoAGQAVABQAEgARABMAFAASABEA
+EwAUABYAGAAZABsAFgARAAoAAwD7//j/8v/s/+n/6P/p/+3/8f/w//D/8P/x//H/8//z
+//L/8//z//T/8//1//X/9P/0//T/9v/5//v/+//8//3//P/9/wAAAgADAAIABQAGAAYA
+BgAGAAcACgANAA4AEAARABIAFQAUABMAEgAUABUAGAAZABkAGgAYABgAGQAXABkAGQAW
+ABUAFgAVABYAFwAYABgAFgAYABcAGAAZABgAGQAYABUAFQAUABEADwALAAgABQADAAEA
+AAD+//j/9f/0//P/8v/x//D/7//v/+//7//x//D/7//v/+//8P/0//b/9f/2//j/+P/5
+//r/+//+//7//f/+////AAAAAAIAAwAGAAQABAAGAAYABwAIAAkACgAKAAsACgALAA0A
+DQAKAAkACQAKAAgABgAEAAQAAgABAAIAAwAFAAcACQAIAAkACAAJAAwADgANAA0ACwAN
+AA4ADgALAAoACAAGAAQAAwABAAAA/v/8//j/9P/z//P/9P/0//X/9//1//T/9P/0//T/
+9f/4//j/+P/6//v//f////7///8AAAIABAAFAAgABwAIAAgACgANAA4ADgAPABEAEQAQ
+ABAAEQAQAA8ADwAQAA8ADQANAAsACgAKAAgABgAEAAEAAAAAAAIAAgACAAIAAwAFAAMA
+AQACAAMAAgAAAAAAAgADAAEA///9//3//v/+//3//v/8//n/+v/6//f/9v/1//X/9//5
+//r/+//8//3//v/6//n/+f/6//3////9////AgADAAEAAAADAAQAAgADAAMABQAGAAYA
+BwAKAAsADAAMAAwADQAMAAkACwAJAAoACQAIAAYABQAEAAMAAgACAAMAAgAAAPz/+f/3
+//b/9//3//r/+////wgAFwAiACMAIAAjACIAGQAPAAIA9f/e/8D/m/96/2H/T/82/xL/
+8/7g/tj+2f7i/vb+C/8f/zn/Wv93/43/nv+z/8f/3//x//r/AQAGAAYACgAOABQAFgAZ
+ABsAHAAcABwAHgAhACEAIgAiACQAJAAkACQAIwAjACQAJQAmACYAJgAkACMAIwAhACAA
+HgAdABwAGgAYABQAEgAOAAoACAAHAAkACgAIAAQABAAEAAMAAgAEAAUABQAEAAQABQAF
+AAYABwAGAAYABwAIAAoACgALAAwACwALAAsADQAOAA4ADAAMAAsABwAEAAIAAwAFAAYA
+CAAIAAoADAANAA0ADQAMAA4ADwASABMAEwATABQAFAAUABQAFQAYABgAGAAYABcAFAAS
+ABEAEQATABQAEwARAA8ADQAMAAoACQAGAAIA/v/9//z/+v/4//b/9v/3//f/9v/2//v/
+/f/9//3//f/9//////8AAAEAAwADAAUABQACAAUABwAJAAsADAANAAwADwATABUAEwAT
+ABYAGAAaABoAHAAeACAAIgAiACAAIQAeAB4AGwAXABMADAABAPn/8//x/+//7//y//j/
+9//6//v//f/9//3//f//////AAD+/wAA/v/9//v//v/9//3//P/9//z/+//1//P/9P/1
+//T/9P/0//b/9//5//b/9v/4//v/+v/9//7/AAAAAAEA/////wAAAQAAAAMAAgAEAAQA
+BgAGAAcABwAKAAsACQAHAAoACgAJAAkACgALAA0ADAALAA0ADgAOAA4ADAAIAAYABAAB
+AP//+//2//L/8P/u//D/8f/y//D/8f/y//P/9f/4//f/9//z//T/9//3//j/+v/5//n/
++v/5//j/+P/1//b/9v/2//X/9//5//n/+f/9//z///8BAAQAAgADAAMABQAGAAgACQAJ
+AAkACgAKAA0ADQAMAAoADAALAA8ADgAPABAAEwARABAAEAARABIAEwAUABEADwAQAA8A
+DwANAA4ACwAJAAcABwAGAAIA/P/1//D/8P/w//H/7//u/+//8P/w//D/7//y//L/8f/v
+/+//7//w//D/8f/u/+//8f/w/+7/7f/s/+r/6P/n/+j/6f/q/+z/7v/x//P/8//0//b/
++v/9//7//v8BAAMABAAHAAgACgAJAAkACQAKAAoACwAMAA0ADQAQABEAEAASABQAFwAX
+ABUAFgAZABsAHAAeAB0AGgAZABkAFgAUABIADwAKAAIA+f/2//X/9f/0//T/9f/3//j/
++P/3//j/+v/5//b/9f/1//P/9P/1//b/+P/4//b/9v/2//b/9f/z//H/8P/x//L/8//0
+//X/9v/4//v//f/8//3/AAACAAUACAAGAAcACQAJAAoADAALAAsACwAMAAwADAAOABAA
+EgATABMAEgATABUAFgAWABUAGAAXABgAFwAYABkAFQARAA0ABwAAAPv/+P/5//r/+f/3
+//f/9v/5//n/+//9//3//v/+////AAAAAAAAAAD//wAAAAD///3//v/+////AAD///7/
+/P/5//r/+v/7//r/+f/6//3///8AAAIAAgADAAQABQAHAAgACwAMAA4ADwAPAA8AEAAR
+ABIAEwAVABYAGQAdACcAMgBBAEwASgBFAEUAQgA4ACoAGgAKAPH/zv+m/4L/av9Z/zL/
+B//q/tn+0v7R/tP+5/78/hT/NP9T/23/gP+U/6v/xf/a/+j/8//4//n/+f/9/wIACAAK
+AAoACgAKAAoACQAIAAcABwAFAAYACAAJAAcACAAKAAoADgAQAA8ADwARABIAEwAVABYA
+FwAXABoAGgAeABwAGwAdACEAIgAhAB8AHwAhACIAJAAkACQAIgAkACUAJgAmACQAJAAk
+ACUAJgAnACgAKwArACoAKwAuAC8ALwAtACwAKwAoACYAIwAeABUADwAMAAsACgAKAAsA
+DgAQAA8ADgAQAA8ADgAOAA8ADgAOAA4ADgAMAAwACwAMAAwADQAOAA0ADQAPAA4ADwAQ
+ABAAEAASABMAEwAVABUAFAATABQAEgARABEAEQAQABAADwANAAsACgANAA0ADQAMAA4A
+DQAOAA0ADQAPABEAEwAUABgAGwAaABgAFwAVABIADQAHAAMAAQABAP3//P/6//b/8v/x
+//H/8v/x//H/8//2//f/+P/3//r/+//7//z//f/9//7///8AAP7//v/7//n/+v/9//7/
+/f8AAAEAAAABAAMABAAGAAkACgAJAAoACwANAA8ADwARABIAFAAVABgAGQAaABwAHgAe
+AB0AGwAYABcAFgAUABEADwALAAcABQAFAAMAAwABAP7//f/+///////9//3//////wEA
+AQABAA==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V3</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>3905870554</LeadDataCRC32>
+         <WaveFormData>
+/P8AAAQABgAJAA0ADwARABYAGAAZABsAHQAdACAAIwAkACcAKwAsAC0ALwAyADMANQA1
+ADcAOAA6ADoAPAA+ADwAOwA6ADwAPQA+AD8AQAA9AD0APAA6ADcANgA0ADEALAAqACsA
+LAAtAC0AKwApACcAJgAjACEAHgAdAB8AHgAeAB8AIQAkACoAKgApACwALQAwADQAOAA8
+AD4AQQBFAEkATQBPAFQAVgBZAF4AYwBpAGwAbgBxAHUAdwB6AHwAfwCDAIYAiACJAI0A
+jgCMAI4AkgCUAJIAkACOAI0AjACNAIkAiQCJAIcAgwCBAH8AewB4AHQAcABuAGoAZQBj
+AGMAYABYAFIATwBLAEcARQBBAD4APgA4ADEAKwAmACAAGQAVABIAFAATABAAEAAPAAsA
+CgAMAA0ADQAMABAAEAASABQAFQATABYAFwAZABwAHgAeACEAIQAhACEAJQAmACgAKwAu
+ACsAJwAjACAAHQAdACAAIQAiACUAJgAnACYAJgAmACYAJwAmACcAKAAmACUAJAAoACcA
+KgArACwAKwAsACwALAAsACwAKgAqACkAKAAnACcAJAAkACEAIAAdABwAFwATAA4ACgAJ
+AAgABgADAAIAAAD//wEAAQABAAEAAQD//////f/9//z/+//5//z/+v/4//j/9//2//f/
++v/4//j/+f/5//r/+//8//v/+f/7//z/////////AgADAAQABAAEAAYABwAIAAcABgAG
+AAgACgAJAAsADgANAAkACgAOABAAEAAPAA8ADgAQAA8ADwAOAAwACwAKAAgACAAHAAYA
+BAAAAPv/9v/v/+z/5//m/+X/4//k/+P/4f/i/+H/4P/f/93/2//d/9//3//h/+D/3//g
+/+L/5f/l/+X/5f/m/+j/6v/q/+n/6//t/+3/7v/w//D/8f/x//P/9P/2//f/9v/2//j/
++v/7//r/+f/6//3//f/8//7///8AAAAAAgADAAIAAwADAAIAAQD8//v/+v/5//n/+f/4
+//T/9f/0//L/8//0//T/8//w/+z/6//p/+X/4v/f/9//4f/h/+T/5//u/wAAIwBJAGIA
+aQBuAHMAbQBWADkAGwD0/7//fP80/wD/1/6q/mz+Nv4R/vv98f3t/fv9Gv49/mH+iv63
+/uP+Cv8u/1P/df+O/6D/sP+8/8b/zv/Y/97/4v/j/+f/5//p/+v/7//0//f/+f/9/wAA
+AwAEAAQABwAHAAkADQAPABAADwAPAA0ADgAPABEAEAASABIAEAAQAA0ABwACAAEAAwAD
+AAUABAAFAAUABAADAAYACAAHAAYABwAJAAoADAAOAAwADwAPABAAEgATABYAFQAXABgA
+HAAeAB8AHwAhACIAJQAmACcAJgAjACMAIAAhACQAKQAtADAANAA2ADoAPgBAAEMASABO
+AFIAVQBYAFkAWgBfAGMAaABqAG0AcABzAHcAeAB5AHkAegB7AHsAfAB9AH0AfQB8AHgA
+dQByAG4AaQBkAF8AXABXAFQAUQBOAE8ATABIAEUAPwA8ADgAMgAvACsAKAAjACAAHAAa
+ABYAEAAMAAsACAAIAAQAAQD+//z/+//8//n/+P/5//b/8//2//j/+f/5//n/+v/8////
+AAABAAIABQAJAAsADwARABIAEwATABQAFwAbACAAHwAeAB4AIAAiACEAIgAiACQAJAAk
+ACYAJAAhACEAIAAjACMAIwAfAB0AGwAXABQAEQANAA0ADgAKAAoABwADAAEA/f/6//f/
+8f/w/+7/7v/t/+7/7v/t/+z/6v/s/+3/7v/w//D/8f/0//T/8//0//X/9v/5//z//f/+
+//7///8CAAIABAAGAAgACAAIAAoADAANAAwADQAPABMAFQAWABcAFgAXABgAGAAZABoA
+GAAYABkAGQAWABMAEwASABAADwALAAkACQAIAAQA/v/5//f/8//w/+v/5//l/+X/5P/l
+/+T/5P/j/+L/4v/j/+T/5f/k/+X/5P/j/+L/4v/k/+T/4//l/+T/5P/k/+b/5v/o/+v/
+7f/s/+7/7v/v//D/8P/x//T/9f/1//X/9P/5//r/+v/7//z//P/9////AgAEAAUABQAI
+AAgACAAIAAYABQAEAAUAAwAAAP7//P/3//j/9//3//T/8f/w/+7/7v/u/+//7v/t/+z/
+6f/o/+X/4P/d/93/3v/f/9//3//i/+P/4v/j/+T/5P/k/+X/5P/m/+f/5//q/+z/7v/r
+/+z/7f/v//D/8f/z//L/8f/x/+//7//x//H/8v/0//T/9P/z//H/8v/y//P/9f/2//b/
+9v/1//X/9v/0//X/9f/3//X/8//x//H/8f/w/+z/6//p/+b/5v/n/+X/5f/k/+L/4v/h
+/+H/4P/h/+L/4v/f/93/2//Z/9b/0f/P/8//z//O/87/zf/O/9D/0P/S/9L/1P/W/9b/
+1//X/9f/1//b/93/3v/g/+L/4v/j/+L/5f/k/+f/5//o/+r/6//r/+7/8f/x//L/8P/v
+//D/8//y//H/8P/w/+7/7f/q/+n/6f/o/+f/6f/r/+v/6v/s/+3/7//v/+7/7v/u/+//
+8P/v//H/8P/w//D/8v/0//T/8//z//P/9P/y//L/7//t/+v/5//l/+T/5f/m/+b/5v/l
+/+b/5//o/+j/6v/q/+r/6v/t/+z/7f/v//L/8f/w//D/8P/x//L/8P/t/+7/7//t/+z/
+6v/q/+b/5P/i/+L/4f/f/9//4P/f/+L/4v/k/+T/5v/o/+r/7P/v//H/9/8BABMAMwBh
+AIEAigCLAIoAewBZADAABwDc/6v/Zv8g/+P+tP6M/lL+F/7z/dv91/3Y/eH9Af4q/lX+
+h/6z/tn+Af8n/0n/bf+K/5//sf+//8j/0v/c/+X/6//v//T/+P/5//n//P/+/wMABgAH
+AAgACQAJAAkADQARABIAFAAYABgAGgAcAB4AHwAhACMAJgAmACkAKQArAC4AMAAwADIA
+NAA1ADgAOgA8AD8APwBAAEIARABGAEgASwBOAE8ATwBOAE0ATgBSAFQAVABUAFQAUgBR
+AFAATABLAEoASABHAEUAQgA+ADoAOAA5ADsAPQA/AEEAQgBEAEYASwBPAFEAVABZAFsA
+XgBjAGcAagBrAG0AcgB0AHcAeQB6AH8AggCEAIcAhgCHAIkAiwCLAI0AkQCSAJIAkgCT
+AJIAkwCUAJMAkACPAI0AiQCJAIwAiACFAIMAfwB6AHYAcABsAGoAZQBfAFoAVABPAEwA
+RgBDAEAAPgA4ADQALQAoACUAJAAlACIAHwAdABkAFAANAAgABQAFAAYABAAEAAUABQAF
+AAcACAAKAAwADAANAA0ADwASABQAFAAVABgAGAAZABoAGgAaABsAGwAdAB4AHwAgACIA
+IwAjACMAIwAjACUAJwAoACkAKQApACgAKQApACYAJgAnACkAKAApACgAJwAlACIAIAAg
+AB4AHgAfAB4AHwAeAB4AHQAfAB8AHQAeAB8AIQAhACEAIQAfAB8AHQAaABkAGAATABAA
+DwAQABAAEQARABMAEwAUABMAFAAVABQAFAAWABYAFgAYABcAFwAXABcAFgAXABgAGAAY
+ABkAFwAYABgAGAAYABgAGAAWABYAFwAWABYAGAAYABcAFwAXABcAGAAZABgAGQAYABgA
+GQAaABgAFgAVABYAFgAVABQAEwATABEAEAARABAAEAAQABAAEAAOAAwADAAMAA0ADwAO
+AA0ACwAKAAkABAD///3///8AAAIAAAAAAAAAAAACAAMAAwABAAAAAgACAAIAAwAGAAcA
+BwAIAAgACQALAAoACQAKAAsACwALAAwADgANAAsADAAPAA8AEAARAA4ADgAOAA4AEAAP
+AA8AEAARABEAEgATABMAFgAXABcAFwAZABcAFwAZABkAFwAWABYAFAAUABcAGAAVABQA
+FQAVABQAEQARAA8ADAAGAP///P/8//v/9//1//b/9v/4//f/9//5//v/+//9//3//f/+
+////AQAEAAQAAwABAAIABAAEAAUABgAGAAkACQAKAAkACQALAAoADAAOAAwADAANAA4A
+DgAPAA4ADgARABQAEwAVABYAFwAWABUAFwAWABgAGwAbABwAGgAbABsAHQAeAB0AHgAd
+ABwAGgAXABUAEAARABAADgALAAsADAALAAsACwAJAAYABQABAP3//f/+//3////+/wAA
+AAACAAAAAAADAAQABAAGAAQABQAFAAUACAAKAAwADAAMAAoACwANAA4ADgAOAA8ADgAP
+ABAAEQAPAAwAEAAQABAADwAOAA4ACwAOAA4ADQAOAA4ADgAOAA4ADgAOABAAEQAQABMA
+FQATABMAEwAPABAADgAMAAcACAAFAAYABwAGAAcABgAFAAQABQAGAAUABAACAP///P/6
+//f/9P/0//T/8//2//b/+P/4//b/9v/5//v/+//+/////v//////AAABAAMAAwAEAAYA
+BgAGAAcACQANAAoACwAKAAoACwAMAA0ADQANAA4ADAAMAAoACQAKAAwACwAMAA4ADwAQ
+ABAADwASABQAFwAZABgAGAAWABMAEQAPAA8ADwAPABEAEAAOAA0ADQANAAsACgAJAAsA
+CgAHAAQABAABAP7/+//6//j/+f/4//r/+f/6//v/+f/3//r/+f/5//z//f/8//7/AgAM
+AB4AQgBvAIwAkgCXAJgAhwBjADoAEQDj/6r/Zf8c/+T+vf6W/lr+Iv4D/vH98P3x/fz9
+H/5G/nL+p/7W/v7+I/9E/2T/gv+c/67/vf/N/9f/5P/u//n/AQAGAAsAEAATABYAGwAb
+ABsAHgAdAB4AIQAkACQAJgAlACUAIwAhAB8AHQAbABsAGwAbABoAGwAgAB8AHwAhACEA
+IgAiACUAJQAnACkAKgAtAC0ALQAxADEAMgA1ADkAOgA9AD8AQAA+ADsAOAA4ADkAOwA5
+ADoAOAA1ADcANwA3ADkAPQA/AEIARgBIAEsATgBQAFEAUgBXAFwAYABjAGkAbQBuAG4A
+cAB4AHwAgQCEAIcAiwCOAJIAlQCWAJgAnACdAJ8AowCjAKAAoACfAJ8AnQCaAJgAlwCZ
+AJsAmgCcAJsAmwCcAJ0AmwCXAJQAkACLAIUAgwB+AHgAdABxAGwAZQBfAFoAVQBSAE0A
+SgBHAEQAQQBAADwAOAA3ADMALwAtACoAKgArACoAKQAnACgAJwAmACUAJgAmACYAJgAm
+ACYAJgAmACYAJwAnACcAJwApACgAKAAqACwALQAsACwALAAvADAAMAAwADAAMAA0ADYA
+NQA1ADYANAAxAC8ALAArACgAJwAkACMAJAAlACEAHwAbABgAEgAPAAsACgALAA4ADwAQ
+AA8ADgAQABAAEgAUABIAFAAUABQAFAAWABgAFQAWABcAFgAXABkAGAAWABkAGQAaABoA
+GgAZABoAGQAaABsAHQAaABoAGQAdABwAGwAbABwAHQAeAB4AHgAdACAAIAAdABsAGQAY
+ABYAFAAUABMAEgAUABMAEwATABEAEAAMAAwABgADAAQABAAEAAIA/v/7//b/8//w/+//
+7//w//D/8P/x//P/8v/z//L/8//0//T/9f/z//P/9P/y//P/8//2//X/9f/2//f/9v/2
+//X/9P/2//b/+P/3//X/9v/3//j/+P/4//b/9v/1//j/+v/6//b/9//5//r//P/8//r/
+/P/8//3//f/7//v//f/9//7/+//7//z/+//6//r/+f/4//b/9f/v/+n/4v/b/9b/1v/V
+/9f/1//X/9n/2v/b/9z/3f/e/9//3//h/+L/4//l/+f/6P/p/+r/6f/q/+z/7v/v/+7/
+7v/t/+7/8v/v/+7/7//y//L/8f/y//P/8f/z//H/8v/y//L/8f/z//L/8v/x//H/9f/2
+//f/9//1//b/9f/1//b/9v/1//b/+P/1//X/9f/1//P/8P/u/+7/7P/p/+j/5//m/+X/
+4v/f/93/2//X/9P/zv/Q/9P/1P/W/9T/0//V/9X/1f/W/9f/2P/a/9n/1//Z/9v/3P/c
+/93/3v/f/+D/4f/g/+D/4f/i/+X/5//k/+L/5f/n/+b/6P/o/+f/5v/m/+n/6v/r/+v/
+6//s/+v/7P/s/+7/7f/t//H/9v/8/xIANgBdAHUAeQB7AH4AdABYADUAEwDo/7H/Z/8g
+/+z+xf6X/lr+Kf4I/vP96f3m/fb9Fv40/lP+eP6n/tT++f4i/0b/af+G/5n/pv+0/7//
+yv/U/+D/5//w//j/+//7//3/AQAEAAcACgAMAA8AEAAQABQAFQAWABkAGAAaABsAGwAb
+ABkAGAAZABkAGQAaABsAGAAWABYAFwAYABgAGgAaABsAGwAaABkAGQAZABgAFwAWABMA
+FAAVABcAFQAWABcAGAAZABkAGgAcAB0AHwAhACQAJAAkACIAJQAmACUAIwAhACMAKAAr
+AC0AMQA1ADgAPQA/AEMASABNAFAAVABXAFoAXwBjAGYAagBuAHIAcQB0AHYAeQB7AHwA
+fgCBAIMAgwCCAIMAhACFAIUAhACFAIQAgwCCAIEAfgB5AHgAdQB1AHMAbwBsAGoAZwBk
+AGIAYQBfAF8AXQBdAFoAVgBTAE8ASgBIAEQAQQA/AD0AOwA2ADUANAAyADEALgAsACkA
+JQAeABgAFQATABEAEQASABIAEQAPAA0ADQANAA0ACwANAA0ACwAMAAwACgAIAAcACAAJ
+AAYABwAGAAcACQAIAAkACAAIAAkACgAHAAgACwALAAkACAAIAAgACgAIAAoADQANAA8A
+DgAPAA8ADwASABIAEwAUABYAGAAYABkAGQAYABoAGgAaAB0AHgAeAB4AHgAeABsAGgAa
+ABkAGwAdABwAGgAXABYAFAAQAAwABwAHAAUABAADAAMAAwACAAIAAgADAAIAAQD+//7/
+/v/9//3//f/6//n/+f/2//b/9f/0//L/8v/y//D/7//v/+3/7P/s/+v/6//p/+b/5f/i
+/+H/4f/h/+P/4P/i/+T/4//k/+T/5//o/+r/7P/v/+//8P/x//X/9//5//r/+v/6//n/
++f/6//n/+P/3//f/9//4//j/9v/4//j/+P/4//X/8//u/+v/6v/p/+j/6P/p/+n/6f/p
+/+n/6f/o/+r/6f/o/+n/5//n/+b/6f/p/+f/4//i/+L/5P/i/+L/4f/g/+H/4f/g/+L/
+5v/s//f/EAA0AFwAbAByAHsAfwBxAFYANwAYAOn/r/9l/yH/7P68/oP+P/4S/vP95P3g
+/eb9Av4r/lT+fv6v/tz+B/8u/1T/ef+X/67/vv/M/9f/4v/t//f//v8CAAQABAAEAAIA
+AQADAAMABQAHAAkACQAKAAwACgAKAAkACwAMAA4ADQALAAsACgAHAAYABAACAAMAAwAD
+AP///f/8//v/+//6//j/+f/6//z/+v/5//r/+//7//3//f///wEAAwADAAMAAwACAAMA
+CAAMAA8AFAAXABgAHQAgACIAJAAoACwAMAAzADMANgA5ADwAPAA9AEAAQwBHAEkASgBM
+AFAAUABRAFMAVQBXAFUAVgBWAFkAXABeAGAAYQBkAGYAZgBqAGsAawBrAGwAbABuAG8A
+bwBtAGwAawBqAGkAZgBjAGEAXgBcAFYAUwBQAEsARwBCAEAAPQA5ADkAOAA1ADMALwAs
+ACsAJwAlACUAIwAiACMAIQAgAB4AHQAbABsAHAAeAB0AHwAgAB8AIAAfAB4AHgAdAB4A
+HwAgAB8AHQAbABsAGwAbABwAHQAbABwAGwAXABQAEAAMAAoACQAKAAoACwALAAwADAAL
+AAoACwALAAsADAAMAAwACwALAAgACAAIAAYABwAHAAcABAAFAAUABAADAAEAAAD///3/
+/f/7//r/+v/5//f/+v/5//r//P/9//7//////wAAAQAEAAUABgAIAAoACwANAA8ADgAP
+ABAAEgAUABEAEgAUABMAEwATABAAEAARABAADwAQABIAEgAOAA0ACgAJAAYAAgABAAEA
+AAD//////v/+//7/AAABAAAAAwADAAEA/////wEAAQD//wAAAAD+//z/+//5//n/9v/0
+//T/9P/z//P/7//t/+3/7f/t/+z/6P/p/+r/5f/m/+b/5f/l/+X/5v/o/+j/6f/q/+v/
+7f/t//D/9P/0//X/+P/5//z//v/////////+//////8AAP///v8AAAAA/f/+/wAA///8
+//v/+v/7//f/9P/y/+//7//x/+//8P/x//H/8//1//X/9v/2//b/9//4//X/+P/5//n/
++f/6//3/BgAXADcAYgCEAJAAlACYAJIAdQBNACcA/P/E/3v/Mf/v/rz+if5H/gj+5/3Q
+/cf9xf3T/fD9HP5M/oL+tf7k/g7/Of9h/4X/ov+3/8f/1f/h/+//+f8CAAkADwAUABkA
+GQAbAB4AIQAiACUAJgAmACQAIwAgACIAIQAfACAAIgAgACAAHwAgACIAIwAkACYAJgAq
+ACkAJwAlACUAJgApACoALQAuAC8ALgAsACgAKQAoACkAKgArAC4AMgAyADIAMgAzADQA
+NAA1ADYANQA1ADgANwA3ADUANAA1ADUANgA6AD0APwBAAEEAQgBEAEgATABRAFMAVwBZ
+AFoAWwBdAGAAZQBnAGkAawBvAHEAcgB0AHcAeQB6AHsAfAB7AHsAegB7AH4AfwCAAIEA
+hACHAIcAhgCIAIkAiQCKAIwAiwCLAIsAigCIAIgAhgCEAIAAfgB9AHgAdABwAG0AaABk
+AF4AXABXAFMATQBIAEQAQAA6ADQALAAoACUAIQAeABwAHAAaABsAGAAXABUAFQAVABgA
+GwAbABoAGwAcABsAHQAfAB4AIAAhACIAJAAkACQAJgAnACMAIAAgACMAJQAjACIAIQAe
+ABkAEwATABMAFQAVABUAGAAXABcAFwAZABcAFwAYABoAGQAcABwAGwAbABwAHQAdABwA
+GwAaABwAHQAaABkAGAAYABcAFwAWABcAFgATABAADwANAAsACAAHAAgABgADAAEAAAAA
+AAIAAQABAAIAAgADAAQABQAFAAUABAAGAAYABgAIAAoACgAIAAkACwAJAAcACAAJAAgA
+BwAFAAIAAQADAAIAAAD+//z/+//6//T/8f/w//D/8P/v/+//7f/v/+7/7v/u/+7/8P/u
+//D/8v/y//P/8v/0//b/9f/2//T/9f/0//X/8//0//b/9v/1//T/8v/z//P/8v/x//H/
+8P/x//H/8P/y//L/8f/x//L/8v/w//D/8v/z//T/9P/4//n/+v/+/wIAAAAAAAEAAgAC
+AAMABAADAAUABQAFAAMABAAEAAMAAgAEAAQAAwACAAAA/f/7//j/8//x//L/8P/v/+7/
+7v/v/+3/7f/q/+v/7P/t/+7/7//u/+3/7//y//P/9P/z//L/8//z//L/8f/v/+z/7f/t
+/+3/7v/w/+//7f/s/+3/7//x//H/8P/w//H/8//1//f/9//3//j/+v///wEAAgACAAQA
+BQAIAAsACwAMAA0AEAATABgAIgA7AGMAjACjAKgArgCsAJYAbgBDABUA4v+i/1T/Cf/S
+/qf+cf4t/vv93f3P/c39z/3l/Q3+Nv5s/qD+zP72/iD/Rv9r/4v/o/+1/8T/z//Y/+P/
+7//4//7/AwAIAAwADAAPABAAEgAVABcAFgAXABgAHAAeACEAIgAlACgAKQArACwALgAv
+ADEAMwA1ADYAOQA8AD4APwBEAEcASQBLAE8AUgBSAFMAUwBWAFgAWgBZAFsAXABbAFsA
+XgBeAF0AWwBZAFsAWQBVAFEAUQBOAEoASwBMAEsATQBRAFMAUQBSAFQAVgBWAFcAVwBZ
+AFsAXQBgAGMAYwBkAGUAZgBpAGwAbABuAHEAdQB4AHkAewB/AIIAhACFAIYAhwCLAI8A
+kgCRAJIAkwCUAJcAmACYAJsAmwCbAJsAnACbAJsAnACcAJoAmACWAJUAlQCTAI8AjgCN
+AIsAigCGAIQAgAB9AHgAcgBsAGsAagBnAGMAXABXAFEATQBEAEAAOgA3ADYANAAwAC4A
+LgAuADAAMQAzADUAMwAxAC4AKQAlACMAHwAbABkAGAAYABoAHAAbABoAGgAbABsAHQAc
+ABsAGgAbABoAGgAcABsAGwAaABkAGgAcAB0AHQAdAB4AHAAcAB8AIQAhACAAIQAhACIA
+IgAiACMAJQAnACcAKAAoACcAKAAmACQAIgAjACIAIQAiACAAIAAeAB0AHAAYABgAFgAQ
+AAwACgAIAAgABwAHAAUAAgADAAAA//////7//f/7//j/+f/4//X/8v/w/+7/7v/s/+v/
+6//q/+b/5f/k/+T/5P/k/+L/4P/g/9//3//g/97/3f/d/97/3v/i/+P/4v/h/+P/4//j
+/+T/5f/n/+j/5//o/+n/6f/o/+r/6v/s/+r/6v/q/+r/6v/q/+v/6//r/+v/6P/o/+n/
+6f/l/+T/5P/j/9//3v/a/9f/0//R/9H/0//T/9X/1v/V/9b/1v/W/9j/2f/Y/9j/1//a
+/9z/3P/b/9v/2v/Z/9r/2f/Y/9j/1//X/9X/1P/U/9X/1//W/9b/2f/W/9T/1P/V/9X/
+1v/Z/9n/2f/b/9z/3f/e/9//3//g/+L/5f/m/+n/6f/q/+v/7f/v//H/8f/x//L/8f/v
+/+//7//u/+3/7P/t/+z/6//r/+n/6P/m/+P/4f/e/9r/1v/W/9f/1v/W/9b/1//X/9T/
+0v/T/9T/0//S/9P/1P/V/9X/1f/V/9X/1//Y/9j/2//Z/9j/2v/c/9v/2//c/93/4P/h
+/+L/4//l/+b/5v/i/+L/4//k/+b/6f/n/+j/6v/s/+v/6v/s/+3/7f/t/+7/8P/x//H/
+8//1//b/9v/1//T/9f/y/+//8P/v/+3/7P/q/+j/6P/o/+f/5P/k/+P/4v/e/9r/1v/S
+/9H/0v/S/9X/2P/j//7/JwBKAFgAWgBhAGAATgAuAA0A6v+8/4D/OP/8/tD+rP56/j7+
+FP75/ev95v3s/Qb+KP5M/nX+pf7R/vn+H/9G/2n/i/+j/7X/xP/R/9v/5f/v//n//f8E
+AAkADQAQABQAGQAdACAAIQAjACUAJQAmACcAJwAoACsALAAsAC0ALAArACoAKgAoACkA
+JwAlACUAIgAeABwAGQAUABAAEAAQABEAEgARAAwADgAPAA8ADwASABQAFQAUABYAFwAX
+ABoAHAAcAB8AIQAjACYAJwAoACsALQAuADEANQA3ADgAOQA7ADwAPQA/AEAARABIAEsA
+TQBQAFQAVgBYAFsAXABfAGMAZgBqAG4AcABxAHUAeAB6AHwAfwCCAIMAhACFAIUAhACD
+AIQAhgCJAIsAiQCJAIYAhACDAIIAgAB8AHcAcABrAGkAZgBhAF8AXQBbAFkAVQBTAFIA
+UQBMAEkARgBEAEIAPwA+ADwAOgA3ADYANAAxADEAMQAvAC8ALwAuACwALQAvAC8ALQAs
+AC4ALwAtACwALQAuACwALQAtACsALAAsACwAKwApACcAIwAfABsAFgAUABEAEgAUABcA
+FwAYABoAGgAZABkAGAAZABoAGgAYABcAFgARABEAEwATABMAEAAPAA0ACQACAP3//P/9
+//z//P/7//v/+//8//r/+f/6//z//P/8//7////+//7/+//7//v//P/8//3//P/8//v/
+/P/8//v/+f/7//z/+v/4//r/+f/4//b/9f/2//b/9f/z//T/9P/0//T/9P/y//H/8f/v
+/+7/7v/q/+f/5//n/+j/6v/r/+r/6//q/+n/6v/u/+3/7P/p/+r/6//q/+z/7//u/+3/
+7f/r/+j/5//j/+H/4P/g/97/4P/h/+H/4P/j/+T/5v/n/+n/5//m/+b/6P/p/+z/7P/s
+/+3/7f/t/+//7//v/+3/7//v//H/8f/y//P/8//x//L/8//z//T/9v/2//T/8//z//P/
+9P/z//T/8//z//P/9P/z//H/7//q/+j/6f/r/+3/6//q/+r/6//q/+n/6f/s/+3/6//p
+/+j/6P/p/+n/6f/n/+f/6P/m/+T/4f/e/9r/2P/X/9f/2f/b/9z/3P/f/+D/3//f/+H/
+5f/n/+j/5//q/+v/7P/s/+3/7//v/+//7//v/+7/7v/v/+//8P/x//P/8//0//b/+P/3
+//b/9v/3//f/+v/7//v//P/7//r/+v/5//n/9//0/+//6//o/+r/6v/q/+r/6//s/+7/
+7v/t/+7/8P/u/+z/6//r/+r/6v/r/+z/7v/u/+v/6v/q/+b/5f/j/97/3f/e/9//3//f
+/9//4f/j/+X/5v/l/+b/6P/r/+3/7//t/+7/8P/v//H/8//y//H/8v/y//P/8//2//b/
+9//5//j/+P/4//n/+f/5//v//f/8//3//v///////f/7//j/+P/0//L/8f/z//T/9P/y
+//P/9P/4//f/9//4//j/+f/6//r/+v/7//v/+v/5//n/+f/4//f/+P/3//f/9v/1//P/
+7//r/+v/6v/r/+n/6f/q/+z/7//v//H/8f/w//L/8v/z//T/9//4//n/+//8//r//P/9
+//z//P/+////AgAJABwAOgBlAIYAjACKAIsAgQBkADsAFgDt/7z/d/8t//D+xP6c/l7+
+H/76/eX93v3e/eX9B/4v/lf+iv66/uP+C/8y/1f/ev+Z/7H/xf/T/97/5f/t//j/AQAH
+AAoADgAQABEAEgASABEAEQAPABAAEgASABIAFQAXABkAHQAfAB4AHgAgACIAJAAmACgA
+KQArAC0ALgAwAC4ALgAwADQANgA2ADUANQA1ADcAOAA5ADoAOQA8AD8AQQBBAEEAQgBD
+AEMARgBIAEoATgBPAEwATQBPAFEAUABQAFEAUgBTAFUAVgBUAFAATgBOAE8AUgBUAFgA
+XABgAGEAYQBkAGUAZQBpAGwAbgBvAHEAcQBvAG8AbwBwAHIAdQB2AHcAegB9AH4AgACC
+AIMAhACIAIkAigCOAI4AjACLAIwAiwCKAIoAigCIAIcAhQCDAIAAfQB8AHoAdgB0AHMA
+cABrAGcAZABhAF0AWwBZAFgAVQBTAE0ASgBHAEUAQAA5ADUAMgAwACsAJwAjAB8AGgAX
+ABYAFgAWABQAFAAVABUAFQATABMAFAASABEAEgAUABMAEwARAA4ADAAJAAYABQAGAAgA
+BQAHAAkACAAJAAoADAAMAA8AEAAQABAAEQASABIAEwAWABUAFwAYABkAGQAaABwAHAAd
+AB0AHAAaABsAGwAZABgAFwATABAADgANAAsADAAKAAYABQAGAAUABQAFAAMAAwAFAAUA
+BAAFAA==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V4</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>2560059918</LeadDataCRC32>
+         <WaveFormData>
+/f8CAAcACQANAA4AEAASABgAGgAaABsAGgAaAB0AHgAeACEAJgAnACgAKQArACwALAAr
+AC4ALQAvADEAMwA2ADQAMgAzADQANAA2ADcAOQA2ADQAMwAwAC8ALgAtACwAKgAoACoA
+LAAtACwAJwAkACEAIQAgAB8AHgAeACAAHwAeAB8AIQAlACoALAAtADAAMAAyADYAOgA9
+AEAAQwBHAEwATgBQAFUAWABbAGAAZQBrAG4AcQB0AHgAfAB/AIMAhgCKAI4AkgCVAJkA
+mgCZAJwAogCjAKIApACjAKQApQClAKQApACmAKQAogChAKAAmwCYAJMAjQCIAIAAewB2
+AHMAbgBkAF0AWABRAEkARABAADsAOAAxACcAIQAcABUADwAKAAoACwAKAAkABwAHAAMA
+AQACAAMAAwADAAUABQAGAAgACAAFAAYACAAIAAoADQAMAA4ADwAMAAsADQAOAA8AEQAT
+ABEADgAMAAsACgAJAA0ADQAOABIAEQASABMAEQARABIAEgARABMAFQATABMAFAAXABgA
+GgAcABoAGQAZABkAFwAXABYAFQAVABQAEQASABIADwAPAA0ACwAGAAQA///7//j/9f/0
+//X/8//w/+7/7P/u/+3/7v/u/+//7//v/+7/7v/u/+z/7P/s/+7/7P/s/+3/6//r/+z/
+7v/t/+3/7v/v//D/8v/y//H/8P/x//L/9f/2//f/+f/6//r/+v/7//v/+//9//z/+//8
+//////8AAAEAAwAEAAEAAgAGAAgACAAGAAQABAAEAAIAAwACAAEA///9//v/+//7//n/
+9f/y/+//6//n/+T/4f/f/97/3f/d/97/3f/d/9z/3f/c/9n/2f/b/9z/3v/f/97/3f/g
+/+H/4v/i/+L/4f/k/+b/6P/p/+n/6f/q/+r/7P/t/+7/7//v//H/8//0//P/8//z//X/
+9v/2//b/9v/3//j/+P/3//j//P/9//3///8BAAIAAAAAAP///v/7//r/+f/4//f/9v/2
+//P/9P/z//H/8//0//T/8//v/+n/6P/n/+X/4f/f/9//4v/j/+X/7P/5/xIAPwBxAJEA
+nQCiAKsArgCdAIUAcgBTACYA3/+W/2T/N//w/ov+PP4E/uD90/3N/eL9Cv42/l/+iP60
+/t/+Cf8y/1v/ff+X/6z/vP/K/9b/3//q//L/9//6/wAAAgADAAUACQAMAA8AEgATABgA
+GQAaABgAGwAaABgAGwAeAB4AHAAcABsAGgAbAB0AHAAcABsAGAAXABUAEQALAAsADAAM
+AA0ADgAPAA8ADwAQABIAFQAVABMAFAAWABkAHQAdABwAHgAeACAAIQAkACUAJQAnACkA
+LAAuAC4ALgAuAC8AMwAzADYANQA0ADQAMwA1ADcAOwA+AEMARgBJAE4AUQBTAFcAWwBh
+AGYAagBtAG8AcAB1AHoAfwCAAIIAiACKAI0AjQCPAI8AkQCRAJEAkwCWAJcAmACXAJIA
+jQCLAIgAhACAAH4AegB1AHMAbgBrAGoAZQBeAFoAVABPAEoAQwA9ADcANAAuACoAJwAk
+AB8AGgAXABYAEwARAA4ACwAJAAgACAAIAAYABgAGAAMAAgADAAYACAAIAAkACwAMAA0A
+DQAOAA4AEQAUABYAGAAbABwAHAAbABsAHgAhACUAJAAhACIAIwAiACEAHgAdAB8AHwAg
+ACEAHgAcABoAGQAaABkAFwAUABEADgANAAwACAAGAAYABgAEAAQAAgD///7/+//4//b/
+8f/w//D/8f/u//H/8P/x//D/7f/v//D/8P/z//P/9f/2//b/9f/4//b/+P/5//3//P//
+//7///8BAAEAAAADAAQABgAFAAkACQAKAAkACgAKAA4AEAARABIAEwATABQAEwAWABUA
+EwARABMAEQAPAA0ADAAKAAoACAAFAAQABQAEAAAA+P/0//H/7//t/+j/5//l/+X/5f/l
+/+X/5P/l/+P/5P/k/+b/5v/n/+f/5//l/+T/5f/n/+b/5//n/+j/5//o/+n/6v/r/+7/
+7//v//D/8f/y//P/8v/0//b/9//1//f/9//7//z//P/9//7//f/+/wAAAwAEAAUABwAJ
+AAoACwALAAoACAAJAAgABwAEAAMAAAD8//v/+//7//v/+P/3//X/9f/1//b/9P/x/+//
+7P/s/+r/5v/j/+P/5P/l/+b/5f/p/+n/6P/p/+r/6f/p/+v/6v/p/+z/7P/u//D/8v/v
+//D/8f/0//T/9f/3//X/9f/1//P/8//1//T/9f/4//j/9v/2//T/9f/1//f/+f/4//n/
++P/3//j/+P/4//j/+f/7//r/+P/2//f/+P/4//b/8//y/+//7v/v/+7/7f/s/+z/7P/q
+/+r/6f/q/+r/6v/n/+P/4f/h/97/2v/Z/9r/2f/Y/9j/1v/Y/9r/2f/a/9r/2//d/93/
+3v/e/97/3v/h/+P/4//k/+b/5v/n/+b/6P/o/+n/6f/q/+z/7P/u//D/8//z//X/8//x
+//L/9P/0//T/8//z//H/8f/u/+3/7v/t/+3/7//y//L/8f/z//T/9v/2//b/9P/0//T/
+8//x//P/8f/x//H/8//z//X/8//y//L/8v/u/+7/6v/p/+f/5f/j/+L/4//l/+P/4//i
+/+P/4//k/+T/5v/m/+X/5v/n/+f/5//o/+z/6v/p/+n/6v/q/+z/6v/o/+n/6v/p/+j/
+5v/m/+P/4//h/+L/4//h/+L/4//i/+X/5v/n/+j/6v/r/+z/7v/x//P/+f8GAB0AQwB0
+AJsApwCpAK0AqACOAHAAVQA4ABYA2/+c/2f/N/8D/7f+XP4f/u/92f3V/dn9+f0l/lH+
+gf6q/s/+9/4f/0H/Zf+D/5n/qv+4/8L/zf/X/+H/6P/s//P/9//3//f/+v/9/wAABAAH
+AAkACgAJAAoACwAOAA4ADwASABMAFAAWABkAGAAXABsAHAAcAB4AIAAgACUAJgAkACYA
+KAApACsALQAyADQANgA3ADcAOAA7AD0APgBCAEUAQgBCAEAAPwBBAEQARABDAEQAQgBC
+AEIAQAA/ADwAOgA3ADQANAAyADEALwAxADIANQA2ADgAOQA7AD4AQwBJAEoATABRAFMA
+VwBbAF8AZABmAGkAbgBxAHUAeAB7AH8AhACKAI0AjgCQAJMAlwCYAJ0AoACkAKcAqACr
+AKwArQCvAK8ArgCtAK0AqwCsAK4ArACoAKYAoACcAJYAkQCLAIcAgQB5AHAAZgBfAFcA
+UABLAEcAQwA8ADYAMAApACUAIwAiACAAGwAXABMADgAIAAMAAgACAAIAAQABAAIAAgAC
+AAQABAAGAAgABgAIAAgACQAMAA0ADAAMAA4ADgAOAA8AEAAQABEAEQASABMAFAAUABQA
+FgAVABUAFAAVABUAFgAWABYAFQAWABUAFQATABEAEAAQABMAEgATABIAEQAQAA4ADgAN
+AAwADAANAAwADAAJAAgABwAIAAgABgAIAAcACQAJAAgACAAFAAMAAQD9//v/+v/4//b/
+9v/2//j/+P/4//r/+f/6//n/+v/6//n/+f/6//r/+P/6//r/+v/7//v/+v/6//v/+//7
+//z/+//7//3//f/9//3//P/6//r//P/6//v//v/+//7//f/+//7//v////////8AAP//
+AQADAAEA/v/+//////8AAP7//f/9//v/+v/4//j/+P/2//j/+P/3//f/9//3//j/+v/5
+//f/9f/z//L/7v/s/+v/7P/u/+//7f/s/+3/7f/u//D/8P/t/+3/7v/s/+7/7//y//P/
+9f/z//P/9P/1//X/9f/3//f/9v/1//f/+f/3//b/+P/4//r/+//8//n/+f/5//n/+//6
+//r/+//8//v/+//8//z/AAABAAEAAgADAAEAAgAFAAIAAAD+//7//P/7//7////7//r/
++//7//r/+f/5//j/9P/w/+r/5//o/+j/5f/k/+P/5f/m/+b/5f/o/+n/6f/q/+r/6//r
+/+3/7v/w//H/8P/u/+7/7//w//H/8//y//P/9f/2//X/9f/1//b/9v/5//f/9//3//n/
++f/5//b/+P/8//7//v/+/wAAAQD///7//////wEABgAFAAYABgAHAAcACAAIAAgACAAI
+AAYAAwABAAAA/f/9//z/+//5//j/+//6//n/+P/1//L/8v/v/+v/7P/u/+3/7v/u/+//
+7//w/+7/7v/y//L/8v/0//T/8v/y//L/9P/1//j/+f/4//b/9//5//r/+v/7//r/+v/7
+//z//v/9//j//P/+//3/+//8//z/+v/7//3//P/8//v/+//5//r/+//7//3//v/9////
+AgABAAEAAgAAAAAA///+//r/+f/3//f/9//1//b/9v/0//X/9P/0//P/8f/t/+z/6v/o
+/+b/5P/j/+T/5f/l/+X/5//o/+X/5v/o/+v/6//t/+//7f/u/+//7//x//P/8//z//X/
+9v/2//b/+f/6//j/+f/5//j/+f/6//r//P/7//z/+//7//n/+P/4//v/+//7////////
+/wAA/v8AAAMABgAIAAkACgAJAAcABgAEAAQAAwADAAQAAQABAP////////3//P/8//7/
++//2//T/9P/x/+//7P/r/+r/6v/q/+v/6//r/+z/6v/p/+r/6v/r/+z/7f/t/+7/9P8A
+ABkAQgB0AJcAngCjAKwApgCKAHEAWAA9ABUA1v+X/2T/N/8A/6j+U/4d/vb96f3k/e/9
+Ff4+/mz+nP7G/u/+HP9A/2H/f/+a/6z/vf/M/9n/5v/v//r/AgAIAA0ADwASABMAFgAX
+ABYAGQAYABgAGwAeAB0AHQAbABgAFQAUABAADgANAA0ADQALAAoACgANAA8ADgAPAA8A
+DwAQABIAEwAUABYAGAAbABsAGwAgACAAIQAjACUAKAAtAC4AMAAvAC0ALAAsAC4ALwAv
+AC8ALgAtAC8AMAAwADMANgA5ADwAQABDAEUASABKAEsATABRAFUAWQBdAGMAZwBnAGgA
+agBwAHUAeQB8AH4AggCEAIgAigCMAI0AkACSAJgAnQCfAJ0AmwCbAJwAmQCYAJgAmACc
+AKAAnwChAKMAowClAKcApgClAKUApQCiAJ4AnQCXAJMAkACNAIYAfwB3AHIAbABmAF8A
+WwBUAE8ASwBFAEAAOwA3ADIALQAoACUAJAAkACIAIAAfAB4AHQAbABkAGgAaABkAGQAY
+ABoAGwAbABwAHQAcABwAHQAeABwAHAAdAB0AHAAaABgAGAAaABoAGAAYABcAFwAaABkA
+GAAWABYAEgAQAA0ACQAJAAQAAgAAAAAAAAACAP7//f/7//n/9f/y/+//7v/w//L/8v/0
+//L/8f/z//P/9P/2//b/+f/5//n/+f/7//v/+f/6//r/+v/8//7//v/8//3//v/+//7/
+/v/+/////v8BAAIAAwABAAAA//8DAAIAAwADAAUABgAHAAYABwAGAAYABQADAAAA///+
+//7/+//8//r/+f/6//v/+v/4//b/8//w//D/6//q/+v/7P/s/+v/6f/n/+P/4f/g/9//
+3//g/+D/4f/j/+T/5P/k/+P/4v/j/+T/5f/l/+X/5f/k/+T/5f/n/+b/5//n/+n/6v/o
+/+j/5//p/+n/6v/s/+n/6v/s/+z/7v/t/+r/6f/o/+v/7v/u/+z/7P/t/+//8v/x//D/
+8f/x//L/8v/u/+z/7f/t/+z/6//q/+v/6//r/+z/7P/p/+f/5f/f/9v/2P/S/8//z//O
+/8//z//Q/9L/0v/T/9P/1//W/9b/2P/Z/9n/2//d/9//3//h/+H/4v/i/+X/5//p/+n/
+5//n/+f/7P/q/+j/6//t/+3/7f/u/+7/7f/t/+7/7v/t/+7/7v/w/+//7//u/+//8v/0
+//X/9f/0//X/9f/1//b/9v/0//X/9f/y//H/8f/z//D/7P/s/+3/6v/p/+n/6f/n/+f/
+5P/g/97/3f/a/9b/0v/T/9f/2f/b/9n/2f/b/9v/3P/b/9z/3v/g/+D/3v/h/+T/5P/k
+/+X/5f/n/+j/6P/p/+n/6v/q/+7/7//s/+r/7f/w/+//8f/y//H/8P/x//P/9v/2//f/
+9//4//b/9//4//n/+P/5//7/BgASAC4AXACOAKwAsACxALgAtgCdAIAAaABIABgAz/+J
+/1n/LP/n/of+QP4O/ur92f3U/ef9Ef42/lj+fv6p/tP+/P4n/0//c/+Q/6L/sP+//8z/
+1v/g/+r/8//9/wQABgAHAAcACgAMAA8AEQATABUAFQAVABkAGwAbABwAHQAeAB8AHwAg
+AB0AHAAdAB0AHQAgACAAHgAcABwAHAAdAB0AHwAfACAAIAAfAB8AIQAhACEAIQAhAB8A
+IAAiACEAHgAeAB8AIAAfACAAIQAkACMAJQAmACgAKAAkACIAIwAkACMAIQAgACEAJQAo
+ACkALQAwADMANwA6ADwAQABFAEgASwBNAFEAVABZAFwAYABkAGgAaQBsAG0AcgB0AHcA
+egCAAIMAhQCHAIgAiwCOAI4AkACSAJQAlACVAJYAlACSAJEAkACRAJAAjwCMAI0AigCG
+AIQAggB/AH0AewB6AHMAbgBmAF8AVwBSAE0ASABDAD4AOgA2ADIALwAtACoAJgAhABwA
+GAARAAwACQAHAAUABQAGAAUAAwAFAAIAAQADAAIAAAACAAIAAAACAAMAAAD///7///8A
+AP/////9//7/AAAAAAAA///+///////8//3///8BAP7//f/9//7//f/+////AAABAAMA
+AQACAAIABAAFAAUABwAGAAkADAAMAA4ADwANAA4ADAAOAA4ADwAPAA4ADwAOAA0ADAAL
+AAoACgANAAwACgAGAAUAAgAAAPz/+v/5//j/9//2//X/9v/2//f/9f/2//b/9f/z//P/
+8v/y//L/8f/w/+//7//t/+3/7v/u/+3/7P/s/+v/6f/p/+n/6f/q/+v/6f/p/+b/5v/k
+/+L/5f/l/+T/5P/l/+b/5f/l/+b/6f/p/+v/7v/w//L/8v/0//b/+P/5//n/+f/6//j/
+9v/2//X/9f/0//L/9P/0//P/8//z//L/8v/x/+3/6v/n/+X/5P/k/+L/4//k/+X/5P/l
+/+T/4//k/+X/5P/k/+L/4//i/+L/5P/l/+P/4f/g/+H/4v/h/+L/4f/g/+L/4f/i/+L/
+5//x/wEAIQBQAIAAmQChALAAuwC3AJ8AigB1AFEAHQDY/5j/Zf8n/8/+aP4k/u/90v3J
+/c797/0f/kz+eP6m/tD++f4i/0v/cf+Q/6b/tv/E/9H/3P/m//D/9//5//z//f/9//v/
+/P/9//7/AQACAAUABQAGAAgABwAGAAQABAAGAAcACAAHAAcABgAEAAMAAAD+/wEAAwAC
+AP/////9//z/+//6//f/+v/7//3//f/9//z//v/+/wAA//8DAAYACAAJAAkACAAJAAkA
+DQAQABUAGgAdAB4AIwAnACcAKgAuADEANAA2ADYAOQA7ADwAPQA+AEAAQgBHAEoASgBO
+AFEAUgBSAFMAUgBUAFUAVwBaAF4AYwBjAGcAaQBsAG8AcgB2AHoAfAB+AH4AgACDAIQA
+hQCGAIcAhwCIAIgAhgCEAIMAgACAAH0AegB2AHMAbgBqAGUAXwBYAFUAUwBNAEcAQAA7
+ADYAMAAtACkAJQAjACEAHgAbABgAFwAUABMAEwAWABUAFgAWABYAFQATABEADwAMAAsA
+DQAOAA0ACwAKAAgABwAGAAcABgAEAAQAAgD+//3/+f/1//P/8v/z//P/9f/2//X/9f/0
+//P/9P/1//X/9f/2//f/9P/2//P/8//y//L/8v/y//L/8f/w//L/8f/w/+7/7v/t/+3/
+7v/u/+z/7P/q/+j/6f/q/+z/7v/w//H/8P/x//H/8f/y//T/9f/3//n//P/8//3//v/+
+//3/AAAAAP3//f/+//z//P/7//n/9v/4//b/9v/3//j/+P/1//H/7//t/+v/6f/p/+n/
+6P/o/+f/5v/m/+b/6P/o/+n/6f/q/+n/5//m/+j/6P/o/+j/6f/m/+b/5P/k/+P/4f/e
+/97/3v/e/93/2//Z/9v/2//a/9n/1//Y/9n/1v/W/9f/1//W/9f/2P/Z/9f/2v/b/9z/
+3f/g/+H/5f/m/+b/5//q/+z/7f/u/+z/6//q/+r/6f/p/+n/6P/p/+j/5//n/+j/6P/j
+/+D/4f/h/97/3P/b/9j/2f/Y/9n/2f/a/9r/3P/d/97/3v/e/97/4P/f/97/4P/h/+L/
+4v/j/+j/9f8LADEAZQCLAJwApgCyALcApACJAHQAWwA2APj/uf+C/0r/Bv+k/kH+Bf7V
+/b/9tv2//eH9EP5C/nf+pf7R/v7+Kv9T/3b/lP+q/7n/x//U/+D/7P/0//v/AgAIAAwA
+DgAPABEAEwAVABoAGwAZABcAFgARABIAEQAQAA8AEQARABAAEQASABIAFAASABIAEwAY
+ABcAFQAUABUAFQAWABcAGAAaAB0AHQAbABoAGwAaABsAHAAdACAAJAAmACUAJwApACoA
+KgArACsALAAtADEAMgAyADEAMQAxADEAMwA2ADoAPQA/AEEAQwBFAEgASwBOAFIAVgBZ
+AFoAWgBcAF0AYQBjAGUAaABrAHAAcwB1AHkAeQB5AHoAfAB9AH8AgQCDAIgAigCLAI0A
+kACUAJUAlQCYAJoAnQCeAJ8AoACfAJ8AngCeAJ4AmwCYAJQAkACMAIYAfwB4AHQAbQBn
+AGAAWwBVAE4ASABCAD0AOQA0AC8AJwAiAB4AGwAYABUAFAAVABQAEgARABEAEAAQABMA
+FgAXABUAFQAXABYAFwAWABYAFQAUABUAFgAVABQAFgAWABMADgANABIAFAARAA8ADQAK
+AAMA////////AAAAAP//AwADAAEA//8CAAEA/////wEAAgAEAAQABAADAAMABQAEAAMA
+AgADAAUABgADAAMAAgADAAEAAQACAAMAAwACAAEAAAD///7/+v/5//r/+//6//n/9v/4
+//n/+P/3//f/+f/6//v//P/+//z//P////z//v///wEAAQD///7////9//n/+v/8//r/
+9//4//b/9P/1//T/8//v/+v/6v/p/+b/5P/i/+P/4v/h/+D/3v/h/+D/4P/i/+D/4f/g
+/+H/4//k/+T/4//l/+b/5v/m/+b/5P/k/+X/4//k/+b/5//l/+T/5P/l/+P/5f/j/+P/
+4v/j/+P/4//l/+b/5P/k/+T/5P/k/+T/5v/n/+j/6P/r/+z/7f/y//X/9P/z//L/8//y
+//L/8v/x//D/8f/w//D/8P/w/+7/7P/u/+//7P/r/+j/5v/k/+L/3v/c/93/2//b/9r/
+2v/a/9n/2v/X/9j/2P/Z/9n/2//a/9n/2//e/93/3v/c/9z/3P/d/93/3P/a/9r/2f/Z
+/9j/2v/a/9v/2f/X/9n/3P/c/9z/3P/c/93/4P/h/+P/4v/j/+P/5P/p/+v/7P/s/+//
+8P/z//X/9P/1//b/+P/6/wIADwAqAFcAhACeAKgAswC7ALEAlQB6AF4APgALAMX/h/9T
+/yL/3f57/i3+9f3Q/cH9u/3N/fj9Jf5b/or+s/7d/gf/Lf9S/3L/iv+d/63/t//D/8//
+3P/l/+z/8v/4//v//f///wEAAwAGAAgACAALAAsADQAPABEAEwAVABcAGQAaABsAHAAc
+AB0AHgAgACEAJQAmACgAKQAtADAAMQA0ADgAOgA7ADsAOgA9AD0APAA8AD0APwA+AD8A
+QQBBAEEAQAA+AD4AOwA4ADQANQAzADEAMgAyADEANAA3ADoAOQA6ADwAPgBAAEEAQQBE
+AEYASQBNAE8AUQBUAFcAWABbAGAAYQBkAGgAbQBwAHMAdwB6AH0AgACDAIYAiACOAJIA
+mACYAJsAnACfAKIApAClAKoAqgCrAKwArwCvAK8AsQCzALIAsQCwAK4ArACpAKMAoACd
+AJgAkwCMAIcAgQB6AHMAagBiAF4AXABXAFAARwBBADoANgAuACkAJAAgACAAHwAbABsA
+GQAYABkAGwAbAB4AHQAcABkAGAAUABMAEQAOAAwACgAJAAoADAALAAkACQAKAAkACwAK
+AAkACgAKAAoACQALAAsACgAJAAkACQALAA0ADAAMAA0ACwAMAA0ADwAQAA8AEQASABEA
+EgATABMAFAAXABYAFwAXABcAFgAUABIAEQAQABEAEgASABAAEgAPAA0ACwAHAAcABgAC
+AP///f/8//v/+//7//r/9//4//X/9P/1//X/9f/z//H/8//x/+//7v/t/+z/7P/q/+r/
+7P/r/+j/5//o/+j/6f/p/+f/5v/n/+b/5v/m/+X/5P/j/+T/5f/p/+r/6f/p/+v/6v/r
+/+v/6//u/+//7v/v//D/8P/x//P/8//0//L/8P/v/+//7//u/+//7//v//D/7f/s/+3/
+7f/q/+j/5v/l/+L/4P/d/9z/2f/Y/9f/2P/a/9r/2//b/9z/2//c/97/3v/f/9//3v/g
+/+L/4//h/+L/4//h/+L/4v/h/+H/4v/h/+D/3//f/+D/4v/h/+H/5P/j/+H/4P/h/+H/
+4v/m/+b/5f/m/+j/6f/p/+n/6v/q/+3/8P/y//X/9f/2//b/9//6//v/+v/6//v/+P/2
+//X/9//2//X/8//0//P/8v/y//H/7//s/+j/5v/j/9//3f/e/9//3//f/9//3//f/93/
+2//b/9v/2v/Z/9n/2//c/9z/2//b/9z/3f/e/9//4f/g/9//4v/k/+P/4//k/+X/5//o
+/+r/6v/s/+7/7v/q/+r/6v/r/+7/8P/u//D/8f/0//L/8f/z//X/9P/0//X/9//4//j/
++v/7//z//P/7//n/+P/2//H/8v/y//L/8P/u/+3/7f/t/+3/6v/p/+j/5v/h/97/2v/X
+/9f/2P/Y/9r/4//1/xkASwB3AIgAiQCRAJoAjgByAFwARAAgAOj/nf9k/zj/B/+0/lf+
+G/7u/db9zv3T/fX9Hv5I/nL+nv7K/vH+HP9F/2v/i/+j/7b/xf/T/9//6f/z//7/BAAK
+AA8AEgAWABgAHgAiACQAJwAoACkAKQApACgAJwAnACoAKwAsACsAKwApACoAKAAoACcA
+JAAhACEAHAAaABcAFQAQAA4ADQAQABEAEwASAA8AEAARABAAEAASABQAFAAVABUAFgAW
+ABgAGAAZABoAHgAfACIAIwAkACcAJwApACsALgAwADEAMwA1ADgAOgA7ADsAPgBBAEUA
+RwBKAE0ATwBTAFQAVgBXAFsAYABmAGwAbgBxAHYAeQB8AH8AgwCGAIgAigCKAIsAjACL
+AI0AkACUAJcAlgCVAJUAlACUAJEAjgCLAIcAgwCAAH4AfQB4AHQAcQBuAGsAZQBhAF8A
+XABWAE4ASQBEAEAAOwA3ADMAMAAsACoAJQAgAB8AHgAcABsAGQAZABYAFwAZABkAGAAW
+ABcAGAAWABUAFwAYABkAGQAZABcAGAAXABkAGQAYABgAFwAVABQAEgAQAA0ADgAQABMA
+EgATABMAEwASAA8ADwAQABEAEQAQABAADgAKAAkACwALAAkABQADAAEA/f/5//X/9f/1
+//b/9f/0//T/9v/2//T/8//1//b/9//3//r/+//6//r/+P/4//n/+P/5//r/+f/6//r/
++v/6//n/+P/5//r/+f/4//r/+v/4//f/9v/2//f/9v/1//X/9v/1//b/9//1//b/9v/1
+//b/9v/1//X/9f/1//f/+P/3//f/9v/2//P/9f/3//f/9f/z//L/9P/0//b/+f/4//T/
+8v/w/+3/6//p/+f/5v/m/+T/5f/m/+b/5f/o/+j/6f/r/+3/7P/p/+n/6v/r/+3/7f/t
+/+7/7v/u//D/8P/v/+3/7v/u//H/8f/x//L/8//x//D/8f/z//b/+v/7//n/+P/5//n/
++f/4//n/+f/4//j/+v/7//r/+f/3//b/+P/6//v/+v/5//n/+P/2//T/8v/2//f/9v/z
+//P/8v/x//L/8f/v/+//7v/q/+j/5f/j/+D/3//e/97/3//g/+H/4//m/+b/5//l/+b/
+6f/s/+3/7P/u//D/7//x//H/8v/x//L/8v/x//H/8v/y//L/8f/x//L/8//z//b/9v/3
+//T/9P/1//b/9//5//n/+P/6//r/+f/4//j/+P/2//T/8P/v//H/8v/x//L/8//0//T/
+8//y//L/8//z//D/7//v/+3/7P/u/+7/8f/w/+3/6v/p/+j/5//j/9//3v/f/+D/4f/h
+/+D/4f/j/+T/5f/l/+X/5//r/+v/7f/r/+v/7f/r/+z/7f/t/+3/7f/t/+3/7v/v//H/
+8v/z//L/8v/y//P/9P/z//T/9//3//b/9//5//r/+P/3//X/9f/z//L/8v/1//b/9f/0
+//X/9v/5//j/+P/4//f/9v/2//b/9v/2//b/9f/z//P/8//x//H/8v/w/+//7P/p/+j/
+5v/i/+P/4//j/+H/4f/i/+L/5v/m/+f/5v/m/+j/6v/p/+n/7f/u/+7/7//v/+//7//w
+//D/8P/w//L/9v///xgAPQBvAJcAnwCeAKQApQCPAHIAXABDACEA5P+i/2v/PP8G/6/+
+UP4X/u392v3X/d39A/4t/ln+iv60/tr+Av8p/0//cv+Q/6j/vP/K/9b/3v/m//L/+/8B
+AAUACQAKAAoACAAIAAkACQAIAAkADAANAAwACwANAA8AEgAUABUAEwAVABcAFwAYABkA
+GQAbAB4AHgAfAB4AHgAfACEAJAAkACMAJAAmACcAKAAoACgAJgAqACwALwAvADEAMQAy
+ADMANAA3ADgAOgA6ADgAOwA8AD8AQAA/AEEAQwBFAEgASwBLAEgARwBHAEcASABKAE0A
+UQBVAFYAVwBZAFkAWQBdAGEAYgBiAGMAYwBjAGUAZgBoAGkAbQBxAHMAdwB7AH4AgQCE
+AIcAigCOAJAAlACYAJoAmQCZAJwAnACcAJ4AnwCfAKAAngCcAJkAlgCUAJIAjgCKAIcA
+ggB8AHYAcABrAGQAXgBZAFUAUQBMAEYAQAA8ADoANAAtACkAJgAlACAAHgAbABcAEwAQ
+ABAADwAOAAsACwALAAoACQAIAAcABwAFAAUABwAIAAYABgABAP7//P/5//f/9v/4//j/
+9v/4//j/9v/2//f/+P/5//z//f/9//3//f/+//////8BAAAAAAABAAIAAgADAAMAAwAE
+AAQAAwACAAUABQADAAIAAgD///3//f/9//3//f/9//r/+//8//z//P/7//r/+//+//7/
+//8AAA==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V5</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>1631194616</LeadDataCRC32>
+         <WaveFormData>
+0P/W/9v/4P/i/+P/4f/h/+H/4f/j/+P/5f/n/+v/6v/p/+r/6v/r/+z/7v/x//L/9P/x
+//L/8f/w//H/9P/4//f/+P/4//j/9v/1//T/8//y//D/7//u/+3/7f/r/+r/5P/i/+X/
+6f/r/+z/6v/n/+T/5f/i/+L/4//l/+n/6//q/+v/6//v//D/8f/z//b/+P/+/wIABQAH
+AAgACAANABIAFgAaACIAJgApAC0AMgA2ADoAPgBGAE0AVQBaAF0AYwBpAG4AcgB3AIEA
+hgCLAJEAlwCbAJoAnQCdAKAApQCpAK0AsACzALMAsQCuAKwApwCkAJ8AmQCQAIUAeQBu
+AGUAWwBQAEUAPgA3AC4AJgAfABcAEAAHAAAA+f/3//X/8f/r/+j/6f/k/+P/4v/i/9//
+3//i/+H/3//e/9z/3f/d/9//4P/f/+D/4f/g/+H/4f/f/+L/4//j/+P/5f/l/+T/5P/m
+/+P/4v/i/+T/5v/m/+j/6P/o/+r/6//r/+7/7v/v//H/8f/x//H/8f/x//H/8v/2//f/
++v/8//j/9v/0//P/8v/y//H/8//z//L/8f/w/+7/7f/u/+3/7P/q/+r/5v/i/+L/4P/f
+/+H/4f/f/+H/3//e/97/3v/d/9z/3f/d/93/3f/f/9v/2v/Z/9n/1//X/9r/1//Z/9r/
+2v/a/9j/2P/Y/9n/2//c/9z/2//c/9z/3f/d/9z/3//g/9//4P/i/+H/4f/h/97/3P/e
+/+H/4v/j/+T/5v/l/+H/3//j/+T/4//i/+H/4P/f/93/2//b/9r/1//Y/9b/1//W/9X/
+0P/O/8r/yf/H/8b/xf/G/8X/w//C/8P/v/+//7//wf/C/8L/wP/C/8P/w//D/8H/wf/D
+/8X/yf/I/8f/yP/J/8r/zP/N/83/zv/Q/9D/0f/T/9L/0v/S/9T/1v/X/9j/1//X/9j/
+2P/W/9b/1v/X/9j/2f/Y/9n/2//d/9v/3P/e/97/3v/f/97/3P/X/9f/1f/T/9L/0v/S
+/9H/0v/R/87/0f/Q/9D/zv/L/8f/x//H/8j/xv/E/8P/xv/G/8b/zP/U/+L//P8TACcA
+PABcAIYAtQDgAA8BPwFoAYQBigGLAYkBegEyAacAGwCi/zr/AP/U/sn+2/7s/v3+C/8b
+/y7/Rf9d/3X/jP+c/6r/t//A/8j/zv/U/9f/2P/b/+H/5f/o/+v/7f/t/+3/7P/s/+7/
+8f/x//L/9P/z//D/8P/x//D/7v/u/+7/8P/y//T/8v/w/+z/6v/p/+n/6f/o/+r/6v/r
+/+r/6P/m/+f/5v/n/+z/8P/u/+z/7P/s/+z/7//x//H/9f/3//n/+v/7//z/+//9//7/
+BAAHAAcABwAJAAgACQALAAwADAAOABIAEwAWABgAHAAeACEAJQAnAC0AMgA4ADsAQABF
+AEsATgBSAFYAXABjAGoAcAByAHUAeAB9AIAAggCHAIoAkACSAJUAlwCZAJsAngCfAJ4A
+ngCgAKAAnwCeAJsAlgCRAI0AiACFAIEAegBwAGcAXQBSAEsAQQA5ADQALgAmACAAGgAW
+AA8ACgAHAAYABAADAP///f/5//b/9v/2//P/9P/2//T/8//1//T/9f/1//T/9f/5//v/
++//6//v//P/8//7///8AAAIABQAFAAQABgAIAAgABQADAAQABQAGAAQAAAAAAP///v/+
+//7//v/8//z//f/+//3//P/5//f/9f/2//j/+P/3//j/+f/2//X/8//y//H/8f/x//H/
+7v/t/+z/7f/r/+3/7f/v//D/7v/w//H/8P/y//H/9P/2//f/9v/6//n/+v/7//3/+//8
+//z//f8AAP////8CAAIAAgAAAAEAAwAEAAQABQAHAAkACgAJAAkACgAKAAsACwAMAAsA
+CAAFAAUAAgAAAP3//P/+/////v/6//f/+P/4//X/7//s/+3/7f/s/+r/6f/m/+f/5//o
+/+j/6P/q/+n/6f/o/+j/6f/p/+n/6//q/+r/6v/s/+r/6f/q/+r/6f/r/+3/7//w//L/
+8v/w//H/8v/0//X/9f/3//n/+v/2//b/9//6//v/+v/8//3//P/8//3//v/+/wAAAgAE
+AAUABgAGAAUAAwABAAAA///9//z/+f/2//X/9P/1//T/8v/w/+//8P/w//H/7//t/+3/
+6v/q/+r/6f/o/+r/6v/s/+z/7f/v/+7/5//l/+X/4v/g/9//3P/b/9z/2v/b/9z/3f/c
+/9z/3f/e/97/3f/f/97/3f/c/9v/3P/d/9z/3P/e/97/3v/d/9v/3P/c/9z/3v/d/9z/
+2//c/9z/3f/d/93/3f/f/9//3f/b/9v/3v/e/9z/2//Y/9T/1P/U/9L/0v/S/9P/0v/S
+/9H/0v/R/9H/0f/P/8z/zf/O/87/y//K/8v/yv/K/8r/yP/K/8z/y//N/83/zv/O/83/
+zv/O/87/zv/S/9P/0v/S/9T/1P/W/9X/1//Y/9r/2f/Z/9v/2//b/9//4f/i/+L/4v/i
+/+H/5P/k/+L/4v/i/+D/4P/f/97/3//e/97/3//i/+P/4v/j/+X/5//n/+X/4v/h/+H/
+4P/e/9//3v/d/93/3v/f/+D/3v/d/93/3f/b/9v/1//W/9f/1f/U/9T/1v/X/9b/1P/U
+/9X/1f/V/9X/1//X/9b/1//Y/9f/2f/Z/9z/2v/b/9r/2v/c/9z/2//Z/9r/3P/a/9v/
+2f/a/9n/2P/Y/9j/2f/Y/9n/2f/a/9z/3f/f/97/4P/g/+D/4P/k/+T/5//v//n/CQAg
+ADMARgBeAIIArADXAP4AKAFQAXQBggGMAZEBhgFrAR8BnQAkAK3/UP8d//z++v4H/xX/
+JP8s/zj/SP9c/2z/gf+T/6H/rf+3/77/w//I/8v/zf/Q/9X/1//Z/9n/3f/d/97/3v/e
+/+D/4f/j/+X/6f/r/+v/6v/r/+n/6v/u//H/8v/1//f/+P/3//j/9//4//v//P/8/wAA
+AAAAAAEAAQABAAQABgAHAAgACwALAAwADAANAAwACgAJAAcACAALAAwADAALAAsABgAH
+AAgABwAHAAgABgAEAAEAAAD+//////8BAAQACAAIAAoACgAJAA0AEQAWABcAGwAjACQA
+JwArAC4AMgAzADgAQABGAE4AUgBVAFwAYgBmAGwAcAB1AH0AhQCIAI4AlQCZAJwAoACm
+AKoAsAC0ALYAtwC3ALYAtgC3ALsAuAC2ALQArwCoAKEAlgCNAIYAfgBzAGkAXwBTAEgA
+OwAyACsAJQAdABgAEQANAAYABQADAP7/+f/2//T/8P/u/+v/6//r/+v/5//m/+b/5//n
+/+r/6//u/+7/6//q/+j/6//s/+3/7v/v//D/8f/w/+//7//v//D/7//y//P/9P/0//P/
+8//x//H/8P/x//P/9v/2//b/9f/0//H/8//x/+//7//w//H/8f/x//D/7v/u/+7/7//x
+/+//8P/w/+3/7f/q/+r/6P/r/+3/7f/u/+3/7//w//D/8P/t/+3/7f/s/+r/6//r/+n/
+6f/r/+r/7f/t/+//7//u/+3/7f/u/+3/7v/u/+//7v/w//D/7//v//D/7v/w//H/8f/y
+//T/8v/z//T/9P/z//P/9P/0//T/9v/1//X/9v/1//X/9f/2//b/9//4//f/9//2//b/
+9//5//f/9f/1//b/9v/1//H/8f/x/+//7v/r/+v/6//p/+r/6v/o/+n/6//r/+v/7f/t
+/+z/6//q/+n/5v/n/+f/6v/s/+3/7P/q/+r/6f/r/+3/7v/q/+v/7P/r/+v/6v/t/+7/
+7//v/+//8f/z//H/8f/z//L/8P/x//L/9f/0//P/9P/1//b/9v/3//b/9f/1//X/9v/1
+//T/9f/1//X/9P/2//j/+v/7//r/+//7//n/+P/6//n/+P/2//b/8v/x//L/8v/v/+//
+7v/v//D/7v/u/+//6//o/+T/4//m/+j/5v/m/+b/5//o/+b/5v/o/+n/6v/r/+z/6v/q
+/+z/7P/v/+//7//t/+//8P/w//D/8v/x//L/9P/1//T/9P/1//P/9P/3//T/9P/1//f/
+9//4//b/9v/5//r/+P/5//v//P/6//j/+v/4//n//P/8//z//P/+//////////7////9
+//n/9//1//T/9P/0//P/8v/x//D/8f/x//H/8P/v/+7/7//r/+n/6v/r/+r/6//p/+z/
+7f/t/+v/6//u/+3/7f/u/+3/7v/s/+v/7f/t/+7/7v/u/+3/7P/u/+//7f/u/+3/6//r
+/+v/7P/q/+b/6P/n/+X/5P/h/+D/3f/d/9z/2v/b/9n/2f/W/9X/1v/X/9j/2P/X/9n/
+2v/Z/9n/2v/W/9b/1f/T/9D/z//L/8v/y//I/8j/x//I/8f/yf/K/8j/xv/F/8L/wf/B
+/8L/wf/B/8P/wv/D/8X/xv/F/8L/w//F/8f/yP/J/8r/yf/J/8n/yf/L/83/zv/P/9H/
+0v/T/9P/1f/X/9X/1v/V/9X/1v/W/9f/2P/W/9f/1v/V/9X/1f/V/9n/2f/Y/9r/2v/b
+/9v/2v/d/+D/4v/k/+T/5f/m/+X/5P/j/+P/4v/h/+H/3//d/9z/3P/c/9v/3P/b/93/
+2//W/9X/1f/V/9X/0//W/9P/0//U/9X/1f/X/9j/1f/V/9j/2P/Y/9v/2//Y/9f/2//h
+/+v///8VACsAPQBaAIQAtQDkABYBSAF4AZoBqQG1AbgBrwGJASIBnwAqALL/Zf8x/xT/
+F/8i/y7/Ov9F/1L/Y/90/4n/nf+u/7n/xP/Q/9j/3//j/+j/6//s/+//8f/0//X/9//1
+//T/8v/v//D/8//3//f/+P/2//X/8//x/+7/7v/w//H/8v/y//H/8f/0//T/8v/0//T/
+9P/2//n/+f/5//r/+f/6//n/+v/9////AAADAAQABQAHAAcACgAKAAkACgAKAAwADAAM
+AAoACQAJAAwADgAQABMAFgAXABoAGwAdAB8AIgAiACUAJgAqAC4AMQA0ADgAOwA8AD0A
+QABHAEsATgBRAFEAUwBWAFoAXQBhAGUAagBtAHMAdwB7AHwAgACDAIoAjgCRAJMAlgCa
+AKAAowCoAKwAsQC2ALoAuwC9AL0AvgC9ALsAuwC5ALYAsgCvAKkAnwCcAJoAlACNAIQA
+fABxAGgAYABYAE8ARwBAADkAMgAvACkAJwAkACEAHgAbABkAFwAWABQAFAASABAADgAN
+AAwADQANAA8AEAAQAA8ADwANAAoACQAKAAkACQAGAAMAAgACAAAA///+//3//P8AAAAA
+/v/8//z/9//0//L/8v/z//L/8f/v/+7/7//v/+z/6//q/+j/6P/o/+T/4//l/+b/5f/m
+/+X/5f/p/+r/6//s/+7/7//v/+//8f/z//X/9P/0//b/9f/1//j/9v/1//f/+f/6//r/
++v/6//r/+f/6//v//f/7//z//f///////v/+////AAD////////+//3//P/5//X/9f/0
+//P/8v/y//L/8P/w/+7/7f/s/+v/6f/p/+v/6f/o/+r/6v/q/+n/5//m/+X/5f/j/+P/
+4//j/+H/4//k/+X/5v/n/+b/5f/m/+b/5v/l/+b/5//m/+j/6P/p/+j/6P/n/+j/6f/p
+/+n/6f/r/+z/7f/t/+r/6v/s/+z/7P/s/+n/6f/o/+r/6//s/+n/6v/q/+3/7//t/+v/
+6//q/+r/6f/m/+H/4//i/+H/3//d/97/3v/f/+D/4P/f/97/3P/X/9X/0//R/9H/0f/R
+/9L/0v/T/9P/0//T/9P/1v/X/9b/2P/a/9n/2v/c/9z/3f/d/97/3v/g/+L/4v/j/+P/
+4v/j/+P/5f/l/+X/5f/p/+j/6P/n/+j/5v/o/+f/6P/m/+b/5v/m/+X/5P/k/+T/5//q
+/+r/6v/q/+r/6P/o/+f/5f/l/+X/5P/h/97/3v/f/9z/2f/Y/9r/2f/Y/9j/2f/W/9T/
+0//Q/8//0P/O/8v/yv/K/87/z//Q/87/zv/R/9H/0v/Q/9L/0//T/9P/0f/T/9b/1//X
+/9f/2P/Y/9v/2//a/9v/3P/d/+D/4P/d/9v/3v/h/+D/4f/j/+L/4f/i/+P/5f/l/+X/
+5P/k/+T/5f/m/+b/5f/k/+b/7P/y/wAAFgAvAEYAWAB0AJwAywD1AB8BSAFxAYsBjwGR
+AY4BfAEyAakAKwC2/0v/DP/g/tX+5v70/v7+B/8W/yf/PP9V/27/hv+X/6T/rv+4/7//
+xf/L/9D/1//f/+T/5v/n/+j/6f/o/+r/6v/r/+7/7v/x//X/9v/2//b/9f/1//f/9//4
+//j/+f/6//n/+f/6//r/+P/3//j/+v/8//z//f/9//r/+v/5//n/+//9//3//f/7//r/
+9//2//X/8v/x//T/9P/0//X/9v/2//T/9v/4//r/+v/5//j/+v/8//v/+P/4//r//v8C
+AAUACgAMAA4AEQATABUAGgAfACIAJwApACwAMAA0ADYAPABCAEgASwBSAFYAWwBeAGMA
+ZgBvAHUAeQCAAIYAjACQAJMAlwCaAJ4AoQClAKoArQCtAK0ArgCwAK8ArwCvALAAsACs
+AKkAowCeAJcAjwCJAH8AdQBqAF8AUwBJAEAANwAwACkAIQAbABYAEwAQAAoABQAAAPv/
+9//y//D/7v/t/+3/6//r/+r/6P/n/+X/5P/m/+b/5v/m/+X/4f/h/+L/4P/f/+D/4//j
+/+D/4P/d/93/3v/f/9//4P/h/+L/4P/e/93/3//f/93/3f/d/+D/4f/g/+H/4f/g/+H/
+4P/h/+P/5f/n/+f/6P/m/+j/6v/r/+3/7f/s/+3/7P/s/+v/6f/p/+j/6P/q/+v/6f/p
+/+j/6P/q/+n/5//m/+f/5f/l/+X/4//k/+L/4f/h/+L/4//j/+T/4//i/+P/4f/f/9//
+4P/h/+D/4f/f/97/3v/c/9z/3P/e/93/3v/e/97/3P/c/9v/2v/c/97/3//e/93/3//c
+/9v/3v/e/9z/2//b/9z/2//c/9v/3f/d/9//4f/k/+X/5v/n/+n/6v/p/+j/6P/o/+b/
+5P/i/+L/4v/h/97/3v/f/97/3//f/93/3v/e/9v/1//W/9f/2P/Y/9j/2f/Y/9r/2f/Z
+/9n/1//X/9n/2P/Y/9f/2P/Y/9f/2v/b/9n/1//X/9r/3P/b/9z/3P/b/93/3P/c/9z/
+3v/l/+//AQAYAC4AQwBbAH4ArADbAAIBLQFWAXoBjQGVAZcBjgFuARYBkQAVAJv/Qf8O
+/+3+7/4A/w3/G/8q/zj/Sv9f/3X/i/+f/6//uf/F/8z/0v/X/9v/2//c/97/4P/i/+T/
+5P/k/+T/4//i/+T/5v/m/+r/7P/q/+j/6f/o/+j/6v/q/+v/7P/u/+3/6//q/+r/6v/q
+/+n/6f/s/+3/7f/s/+r/6//q/+z/7v/t//D/8//0//X/9P/0//X/9//5//r/+//8//v/
+/v8AAAIABAAGAAcADAARABMAFAAVABcAFgAWABYAGAAaABsAHQAdAB8AIAAjACQAJQAp
+AC0ALwAyADUANQA4ADoAPABAAEcATQBSAFkAXQBiAGUAaABsAHAAdQB7AH8AhQCKAIwA
+jwCQAJAAkgCVAJkAmwCdAJ4AnACcAJgAkwCQAI4AiQCDAH0AdQBrAGQAXABSAEgAPwA4
+ADAAKgAkAB4AFwARAAsABgAEAAAA///+//z/+v/5//j/9P/0//P/8v/x/+//7P/n/+X/
+5P/i/+L/4P/g/+D/3//f/97/3P/a/9n/2P/W/9b/1//W/9X/1f/W/9T/1P/V/9b/1v/Y
+/9j/2f/a/9n/2f/Z/9v/2f/b/9v/3P/c/9z/3f/c/9v/2v/b/9//4P/g/97/3//f/97/
+3v/g/+D/4P/h/+D/4f/h/+P/5P/j/+T/5P/l/+f/6P/p/+n/6//r/+v/7f/t/+7/7//v
+/+7/7//t/+r/6P/o/+X/5P/k/+T/4v/k/+H/4P/g/+P/4f/e/93/3f/d/9z/2//c/9z/
+2//c/9v/2//c/9z/3f/b/9v/3P/d/93/2//b/97/3f/d/97/3P/a/9r/2f/b/9r/2f/W
+/9f/1f/V/9T/0//S/9P/1v/V/9X/0//U/9T/0f/T/9L/0v/T/9T/1f/W/9T/1f/W/9b/
+1//a/93/4P/g/+H/4f/i/+H/4v/i/+H/4f/f/97/3f/c/9r/2v/a/9n/2P/a/9v/2//X
+/9X/1f/U/9P/1P/T/9L/1P/T/9P/1P/T/9L/1P/W/9f/2P/a/9n/2//a/9f/2P/Z/9r/
+2v/a/93/5P/u//7/FwAqAD8AXACBALAA3gAHATMBYAGCAZABogGnAZsBdQEUAZIAGQCf
+/0v/Ff/2/vf+Bv8W/yf/Nf9C/1b/bv+B/5X/qf+2/7//yf/Q/9b/2v/a/9r/3v/j/+f/
+6v/s/+z/7P/p/+n/5//l/+X/5P/k/+n/6f/o/+b/5//k/+P/5f/o/+v/7//v/+3/7P/u
+/+v/6v/q/+3/7//z//T/9f/1//b/9P/y//L/8//1//n/+f/5//v//f/9//3///8DAAUA
+CQAKAAkABwAHAAoACwAMAAsADQARAA8ADwASABQAFAAWABgAGwAeACMAJQAoACgAKgAr
+ACoAKgAqAC8ANQA2ADcAOAA8AEEARABIAE4AUQBXAFsAXgBhAGUAaABtAHQAeQB+AIQA
+iACOAJAAkACSAJUAmgCfAKIApQCmAKQApQCjAKAAnQCZAJYAkQCNAIYAfABxAGgAXgBV
+AEwARQA/ADkAMAAqACQAHAAXABMADQAIAAYABwADAP///v/7//n/9v/1//b/9v/4//z/
+/f/8//j/9f/2//b/9//3//j/9//0//L/8P/r/+r/7f/t/+r/6f/m/+n/6v/n/+T/4f/h
+/9//3v/h/+D/4f/g/97/3v/g/97/3//i/+P/4f/h/+H/4P/g/+H/4f/j/+P/5//l/+X/
+4//j/+T/5//l/+b/5v/n/+f/6P/n/+f/6P/n/+f/6f/q/+z/6f/o/+n/6v/n/+f/5v/o
+/+r/6v/o/+j/6f/o/+f/6v/s/+z/7P/w/+3/7v/t/+z/6f/o/+j/6f/l/+T/5P/l/+P/
+4P/g/93/2//e/97/3//b/9r/2P/Y/9j/1v/V/9f/1//Y/9j/1f/V/9T/0//U/9T/1P/U
+/9b/2P/Y/9f/1//W/9f/2P/Y/9j/2P/Z/9n/2P/Z/9n/2v/Y/9j/2f/a/9r/2v/Z/9n/
+2P/Z/9r/2v/c/93/2//b/9z/3P/b/9v/3f/f/9//4f/k/+L/4//m/+j/5//n/+X/5f/k
+/+X/4v/g/9//3//e/97/3//f/97/3P/c/93/2//a/9f/1v/X/9b/1P/V/9X/1P/S/9H/
+0f/T/9H/0f/Q/9D/0P/R/9H/0v/R/9D/0f/U/9T/1v/T/9P/1P/T/9T/1P/S/9L/0//T
+/9L/1P/V/9T/0v/S/9L/1f/X/9f/1v/V/9b/1//X/9j/1//Y/9n/2v/e/+D/3//f/+L/
+4v/k/+b/5v/m/+X/5f/k/+b/6f/0/wcAGwAuAEQAZACNALsA5wAVAUQBbwGJAZkBpgGm
+AZoBZwH5AHsA+/+G/0D/C//0/vz+B/8Y/yT/Lf88/1L/Z/97/47/nP+m/7D/tv+9/8X/
+zf/R/9X/2v/e/+L/4//k/+T/5f/m/+b/5v/p/+n/7f/w//L/8v/0//T/9P/1//f/+//7
+//3//f///wAAAgADAAQABgALAA4ADwARABQAFQATABIAEQASABEAEQAOAA8AEQAPAA0A
+DwARABAADwAPABAADQALAAkACQAJAAcACQAJAAoADQAQABAADgANAA4AEQASABQAFgAZ
+ABsAHgAiACIAJAAnACwALgAzADgAOgA+AEMARgBLAE4AUwBZAF8AZABpAG4AdAB7AIEA
+iACMAJEAlQCaAKEApACoAK0ArwCyALcAvAC/AMEAxADIAMgAxgDEAMEAvgC7ALMArQCm
+AJwAkwCJAH4AdABsAGEAVwBOAEcAQgA7ADQAKQAiAB0AGgAVABMADwAJAAgABgACAAEA
+///+/wEAAQACAAQAAwACAAAA/v/8//3//P/6//v/+v/5//r//P/6//n/+f/5//n/+//5
+//j/+P/3//f/9//4//n/+P/4//b/9//5//r/+P/5//n/9v/2//j/+f/5//j/+v/6//v/
++//7//r//P/8//v/+v/6//j/+P/3//X/9P/1//b/9v/3//b/9v/1//T/8//x//L/8f/w
+//D/8P/u/+//7//v/+//7P/s/+r/6v/q/+r/6//p/+j/6v/r/+j/5//n/+f/5v/l/+X/
+5//o/+f/5//o/+n/6f/p/+j/5//o/+j/5//n/+f/5v/l/+X/5//q/+v/6v/q/+r/6f/p
+/+r/6v/s/+7/7f/v//H/8P/w//H/8P/v/+3/7P/r/+n/6f/o/+f/6P/o/+n/5//n/+j/
+6P/l/+L/4f/h/+D/3v/e/9//3P/b/9z/3P/c/93/3v/d/97/3v/e/+D/4f/h/+H/4P/h
+/+L/5P/j/+X/5f/l/+b/5f/k/+T/5P/k/+T/5P/k/+b/5v/m/+b/6P/l/+X/5f/m/+X/
+5v/p/+j/5//p/+r/6v/r/+z/7P/s/+//8f/y//X/9P/0//X/9f/3//f/9f/0//T/8f/t
+/+3/7f/t/+3/7P/s/+v/6v/r/+n/5//l/+P/4v/i/+D/3v/f/+D/4P/f/9//3//f/93/
+2//b/9z/3P/b/9v/3P/d/93/3P/c/93/3v/f/97/4P/f/97/4f/j/+P/4v/j/+T/5v/o
+/+n/6v/r/+3/7f/p/+n/6f/o/+v/7f/r/+z/7v/v/+3/7P/u/+7/7v/v/+//8P/y//H/
+8f/y//L/8f/v/+3/7P/p/+X/5f/j/+P/4v/g/+H/4P/h/+H/3//d/93/3P/Z/9f/1v/V
+/9X/1P/S/9P/2P/h//P/DAAjADgAUAB1AKUA1gAAAS4BWQGBAZABlQGWAZEBcAEIAXkA
+AACK/zf/BP/m/ur++/4H/xX/I/8z/0L/Wv9x/4n/nv+v/7z/yP/P/9T/2v/g/+T/6P/u
+//L/9//8//z///8AAAEAAAABAAMAAwAEAAQAAgAAAAAAAAD//wAAAQABAAIAAwACAAAA
+/f/6//j/9f/1//b/+P/4//X/9P/1//b/9v/0//L/9f/3//j/9v/2//b/9f/z//T/9v/2
+//r//v/+//7/////////AQADAAcACQAMAA4AEAAQAA8ADgARABYAGQAdAB8AIgAkACYA
+JwAoACwALwAzADcAOgA9AEAARABJAE0AUQBWAF0AYgBoAG0AcQB1AHcAdwB5AH0AfwCD
+AIkAjwCUAJcAmQCaAJsAnQCfAKEApACiAKIAoQCgAJ0AnACZAJUAkgCPAIoAgQB6AHMA
+aQBgAFcATwBHAEIAOQAyACoAJAAdABkAFgARAA8ADgALAAgABQADAP///v8AAAEAAAD/
+/wEAAAD9//v//P/8//7///8AAP//AQD+/////v/8//z//v/9///////+//v/+v/6//r/
++f/4//j/+P/2//L/7//v/+//7v/u/+7/7P/q/+r/6v/q/+f/4//h/+H/3//e/9z/3v/e
+/93/3f/b/9v/3f/f/93/3v/h/+L/4v/j/+X/5P/k/+X/4v/j/+b/5v/n/+f/5v/m/+f/
+6v/q/+r/6f/q/+v/6f/n/+j/6P/n/+j/5//p/+n/5//k/+T/4//k/+X/5v/l/+j/5//n
+/+f/6P/l/+f/5//n/+r/7P/r/+n/6P/m/+D/4v/k/+X/4//j/+L/4v/i/+P/5P/j/+L/
+4P/e/97/3v/c/9v/3P/a/9n/2v/c/9v/3P/e/93/3v/f/+D/3v/e/93/4P/h/+L/4f/h
+/+L/4P/h/+T/5P/k/+T/5f/k/+b/5v/l/+b/6P/m/+b/6P/o/+j/6v/q/+j/5//q/+r/
+6//p/+r/6f/p/+n/6v/s/+3/7P/q/+v/7f/t/+7/7P/q/+n/6v/n/+P/4v/l/+X/5P/i
+/+H/4f/h/+L/4f/f/9//3f/b/9j/1//W/9f/2P/W/9b/1//Y/9n/2//c/9z/3P/b/9z/
+3//i/+H/4P/i/+L/4v/k/+T/5v/m/+b/5f/l/+X/5f/m/+b/5v/n/+j/6f/p/+v/7f/s
+/+r/6f/q/+z/7f/u/+3/7//u/+3/7v/s/+3/7//v/+3/7P/r/+v/7P/s/+v/7P/s/+z/
+6//p/+j/6f/p/+f/5v/n/+b/5f/m/+f/6f/n/+T/4v/h/+H/4//i/+D/4P/g/9//4P/g
+/9//4P/h/+T/5P/j/+T/5f/m/+j/6P/m/+f/6f/o/+n/6//q/+n/6v/q/+v/6//t/+7/
+7//v/+7/7f/u/+//7//x//L/9P/0//T/8//0//b/9P/0//T/9P/z//L/9P/1//f/9//2
+//b/9//5//f/9//3//X/8//y//H/8P/x//H/8P/v/+//7v/t/+3/7P/q/+n/6f/n/+b/
+5f/j/+P/5P/l/+P/4v/k/+X/5//n/+b/5f/k/+b/6P/p/+n/6//r/+v/7f/s/+v/7P/v
+/+7/7P/s/+r/7P/w//z/DQAjADoATABiAIcAtgDkAA4BOgFmAY0BmwGlAaYBngF/AR4B
+mAAkAK7/Wv8r/wz/EP8d/yn/Nv9A/0v/WP9s/4H/lv+o/7f/xP/P/9X/2P/c/+L/5//r
+/+3/8f/0//P/7//u/+7/7v/s/+7/8v/z//L/9P/2//X/+P/5//f/9//5//v//f8AAAEA
+//8AAAEAAAACAAIAAwAFAAkACgAJAAYABgAFAAcACQALAAsACwAOAA8AEAAQABAAEQAS
+ABMAEwAWABoAGwAZABUAFQAXABoAHAAcAB8AIQAiACQAJgAmACQAJAAkACQAJQAlACUA
+KAArACwAKwAvADEANAA3ADwAPAA7AD4APwBAAEYASwBRAFUAWgBeAGIAZgBrAHAAdQB7
+AIIAhwCOAJIAlwCdAJ4AoQCjAKkArQCwALQAtgC0ALcAtgC0ALMAsgCyAK8AqAChAJsA
+kQCJAIEAeABxAGcAYABWAE4ARgA/ADUALgAoACYAIgAcABYAEwARAAwACQAHAAQAAgD/
+//7//P/5//b/8//w/+//7v/s/+z/7P/p/+n/6f/q/+f/5//l/+X/4//k/+L/4f/i/+H/
+3v/g/+H/3//g/+L/4f/h/+L/4P/f/97/3//g/+H/4//j/+L/4v/h/+D/4v/i/+P/4//m
+/+X/5P/i/+P/5P/k/+P/5f/k/+T/5P/l/+X/5v/l/+T/5f/n/+n/6//q/+n/6//r/+r/
+7P/u/w==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V6</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>3181749343</LeadDataCRC32>
+         <WaveFormData>
+0f/X/9r/4P/j/+P/4v/h/+H/4v/j/+T/5f/n/+v/6//q/+r/6v/r/+3/7//y//P/9P/y
+//L/8v/w//H/9f/4//j/+P/4//f/9v/3//P/9P/y//D/7//u/+3/7v/s/+r/5f/i/+X/
+6f/q/+3/6v/n/+X/5f/i/+T/4//l/+n/6//q/+z/7P/u//H/8f/z//f/+f///wIABQAI
+AAgACAANABEAFgAbACMAJQAqAC0AMQA3ADsAPgBGAEwAVABaAF8AYwBpAG0AcwB4AIAA
+hgCLAJAAmACbAJsAnQCeAKAApQCpAK4AsAC0ALQAsgCuAK0ApwClAJ8AmQCRAIQAeQBw
+AGUAXQBQAEUAPwA3AC4AJgAfABcAEAAJAAAA+v/3//X/8f/s/+n/6f/l/+P/4v/j/9//
+3//i/+H/4P/e/9z/3f/d/9//4P/f/+D/4P/g/+H/4v/g/+P/5P/j/+T/5v/l/+T/5f/m
+/+P/4v/j/+T/5v/m/+j/6f/p/+r/7P/t/+3/7v/v//H/8f/w//H/8v/x//L/8//2//f/
++//7//j/9//0//P/8//y//L/8//0//P/8P/x/+//7f/v/+3/7P/r/+r/5v/j/+L/4f/g
+/+L/4f/g/+H/3//e/9//3v/c/93/3v/d/97/3v/f/9z/2//a/9n/2f/Y/9n/2P/Z/9r/
+3P/a/9j/2f/Y/9n/2//c/9z/3P/d/93/3f/d/9z/3//f/+D/4f/i/+L/4v/h/97/3f/f
+/+H/4//j/+T/5v/m/+L/4P/k/+T/4//j/+L/4P/f/97/3P/b/9v/2f/Y/9b/1//W/9X/
+0f/O/8r/yf/H/8b/xf/G/8b/w//D/8P/wP+//7//wv/C/8H/wP/D/8P/w//E/8L/wf/D
+/8f/yf/J/8j/yP/J/8r/zP/O/83/zv/Q/9D/0f/S/9P/0v/S/9T/1//Z/9n/1//Y/9n/
+2P/X/9f/1v/X/9j/2f/Y/9n/2//d/9z/3f/e/97/3//f/97/3f/Y/9f/1f/U/9L/0v/S
+/9L/0v/Q/87/0f/Q/9D/zv/M/8f/yP/I/8n/x//E/8P/xv/G/8f/zP/V/+P//P8TACgA
+PQBcAIYAtgDhAA8BQAFpAYUBiwGMAYoBewEzAacAHACj/zr/Af/V/sn+2/7t/v3+C/8b
+/y//Rf9d/3f/jP+c/6r/uP/A/8j/zv/V/9j/2f/b/+L/5f/p/+v/7v/u/+7/7P/s/+//
+8P/x//L/9f/z//H/8v/x//D/7v/v/+7/8P/y//T/8v/x/+z/6v/q/+r/6f/p/+n/6//q
+/+v/6P/m/+b/5//o/+v/7//u/+3/7f/s/+3/8P/x//L/9f/3//n/+//8//v//P/+////
+BAAHAAkACAAIAAkACgALAA0ADQAOABIAEwAWABkAHAAeACEAJQAnAC0AMgA3ADwAQQBG
+AEsATwBTAFYAXQBkAGoAbwBzAHYAeAB8AIEAgwCHAIoAkACTAJUAmACaAJ0AngCfAJ8A
+nwChAKAAoACeAJwAlgCRAI0AiACEAIIAegBxAGcAXQBUAEsAQQA6ADQALgAnACAAGwAV
+ABEACgAGAAYABQADAAAA/f/5//f/9v/2//T/8//2//T/8//0//X/9v/1//T/9v/6//v/
++//7//v/+//9//3//v8AAAQABQAFAAQABwAIAAkABgAEAAQABgAFAAQAAQAAAP7//v//
+/////f/8//3//f/+//3//P/5//f/9f/3//n/+P/3//j/+f/1//X/8//y//L/8v/x//H/
+7v/u/+3/7f/s/+7/7f/v/+//7//w//H/8P/z//L/9P/2//f/+P/6//j/+v/7//3/+//9
+//z//f8AAAAAAAACAAEAAgAAAAIAAgADAAQABQAHAAkACgALAAoACgALAAwACwANAAsA
+CAAFAAUAAwAAAP3//v/+//7//v/7//j/+f/4//T/7//t/+3/7P/t/+v/6v/n/+f/5//o
+/+r/6v/q/+n/6f/o/+r/6v/p/+r/6//q/+r/6//s/+v/6v/p/+v/6v/r/+7/7//v//P/
+8//x//H/8v/0//b/9v/3//n/+f/2//f/9//6//v/+v/8//7//f/9//3//////wEAAwAF
+AAYABwAGAAQAAwACAAIA///8//v/+f/2//X/9P/1//X/8v/x/+//8f/w//H/8P/t/+3/
+6//q/+v/6f/o/+r/6//t/+7/7f/w/+7/6P/m/+T/4v/g/9//3P/b/9z/2v/b/93/3v/c
+/9z/3f/f/93/3v/g/97/3f/c/9v/2//e/9z/3P/e/97/3f/c/9z/3f/d/93/3v/d/9z/
+3f/c/93/3f/c/93/3v/g/9//3f/b/9v/3v/e/93/2//Y/9X/1P/V/9L/0v/S/9T/0//S
+/9L/0v/R/9L/0v/Q/83/zP/N/87/yv/K/8z/yv/J/8r/yP/K/8z/zP/O/83/zf/O/83/
+zf/O/87/z//T/9P/0v/S/9X/1f/W/9X/2P/Y/9v/2f/a/9v/2v/c/9//4v/i/+P/4v/h
+/+L/5P/j/+P/4//j/+L/4f/e/97/4P/f/97/4P/i/+L/4f/k/+b/6P/o/+X/4//i/+D/
+3//d/9//3v/d/97/4P/g/+D/3v/d/9z/3f/b/9v/2P/X/9f/1v/V/9T/1v/X/9f/1v/U
+/9T/1f/V/9X/1//Y/9f/2P/Z/9f/2P/Z/9v/2f/a/9r/2//d/93/2//Z/9r/2//c/9v/
+2f/a/9n/2P/X/9j/2v/Y/9n/2f/a/93/3v/f/9//4f/g/+D/4f/k/+P/5v/u//j/CQAg
+ADQASABfAIIArADXAP4AKAFQAXQBggGOAZEBhQFsAR8BngAkAK3/Uf8d//z++v4I/xb/
+JP8u/zj/SP9c/2z/gf+T/6H/rf+5/77/w//I/8z/zv/Q/9X/2P/Z/9r/3P/d/93/3v/e
+/+D/4f/i/+T/6P/q/+v/6v/r/+n/6v/u//H/8v/1//f/+P/3//j/9//3//v/+//8/wAA
+AAAAAAAAAQABAAUABgAHAAkADAAMAA0ADAANAAwACwAKAAgACAAMAA0ADAALAAsABwAI
+AAgABwAHAAkABwAEAAIAAQD//wAAAAABAAUACQAKAAwACwAKAAwAEQAWABcAGwAjACMA
+JwArAC8AMgA0ADgAQABGAE8AUgBVAFwAYQBnAGwAcAB1AH0AhQCIAI8AlgCZAJ0AoQCn
+AKsAsQC1ALcAtwC3ALcAtQC3ALoAuAC2ALQArwCoAKEAlwCOAIgAfgBzAGkAXwBTAEgA
+PAAyACsAJQAdABgAEQANAAcABgAEAP7/+f/2//T/8f/u/+v/6v/r/+r/6P/m/+f/6P/o
+/+v/6//s/+7/6//q/+j/6v/s/+3/7v/v//L/8v/x//D/7//v//D/7//y//T/9f/0//T/
+8//x//L/8f/y//T/9v/1//X/9P/z//H/8//y/+//8P/x//L/8v/y//H/7//v/+7/7//x
+/+//8P/w/+7/7v/q/+r/6P/r/+3/7P/u/+3/7//v/+//8f/u/+7/7v/s/+r/7P/r/+r/
+6v/r/+v/7f/t//D/8P/v/+7/7//u/+3/7f/u/+//7v/w//D/7//v//D/7//w//H/8v/y
+//T/8//z//P/9P/z//T/9f/0//X/9f/0//X/9f/0//X/9f/1//b/9v/4//b/9//2//b/
+9//5//j/9v/2//b/9//2//L/8v/y//D/7//s/+v/6//q/+v/6v/p/+r/6//r/+z/7f/t
+/+z/7P/r/+n/5//n/+j/6v/s/+7/7P/q/+r/6v/s/+3/7v/s/+z/7f/r/+v/6//u/+//
+8P/v/+//8f/z//H/8f/z//L/8P/x//P/9v/0//P/9P/1//b/9v/3//b/9f/0//X/9//2
+//X/9f/1//X/9f/2//j/+//8//v/+//8//n/+f/6//n/+P/1//b/8v/w//L/8v/v/+//
+7//w//D/7//v/+//7P/o/+T/5P/m/+f/5v/m/+b/5//n/+b/5//o/+r/6v/r/+r/6v/q
+/+z/7P/v/+//7//t/+//7//w//H/8v/w//L/8//1//T/9P/0//P/9f/3//X/9f/2//j/
+9//4//X/9v/5//r/+f/6//v//P/6//j/+f/5//r//f/9//z//f/+////AAAAAP7//v/9
+//r/9//1//P/8//z//P/8//x//D/8f/w//H/8P/v/+3/7f/r/+n/6v/r/+v/6//q/+7/
+7f/s/+r/6v/u/+3/7f/u/+7/7v/u/+v/7f/t/+//7//u/+3/7f/u/+//7f/u/+z/6//s
+/+z/7P/q/+f/6P/o/+b/4//h/+D/3f/e/93/2//c/9r/2f/W/9X/1f/X/9f/1//X/9n/
+2//a/9r/2f/W/9b/1f/T/9D/z//L/8v/y//I/8j/yf/I/8j/yP/K/8n/x//E/8P/wf/C
+/8L/wf/B/8P/wv/D/8T/xf/F/8P/xP/G/8j/yf/I/8n/yf/J/8n/yv/M/83/zf/P/9H/
+0f/S/9T/1f/X/9b/1f/V/9X/1v/X/9f/1//W/9f/1//W/9X/1v/W/9n/1//X/9r/2//c
+/9v/2v/d/9//4v/k/+X/5v/m/+T/4//i/+T/4//h/+H/3f/c/9z/3f/d/9z/2//b/93/
+2//Y/9b/1v/V/9X/0//V/9T/1P/U/9X/1f/Y/9j/1v/V/9j/2f/Z/9v/2v/Y/9j/2//h
+/+z//f8UACsAPQBbAIUAtADkABYBSAF5AZsBqgG1AbgBrwGJASQBoAAqALL/ZP8x/xP/
+Fv8h/y//Pf9H/1L/Y/90/4n/nf+v/7r/xf/Q/9j/3//l/+j/7P/s//D/8v/1//b/9v/2
+//P/8v/w//H/9P/4//f/+P/2//b/8//x/+3/7v/v//D/8//z//H/8v/0//P/8v/z//T/
+9P/3//j/+f/5//n/+f/7//r/+v/9////AQADAAQABgAHAAgACgAKAAkACgALAAwADAAM
+AAoACQAKAAwADgAQABMAFgAXABoAHAAdAB4AIQAjACUAJwArAC4AMgA0ADgAOwA9AD4A
+QgBIAEwATgBRAFEAUwBVAFsAXQBiAGUAagBsAHIAdwB7AHsAfwCEAIoAjgCRAJMAlgCa
+AKAAowCoAKwAsAC2ALoAvAC9AL0AvgC9ALsAuwC5ALcAswCvAKkAnwCcAJkAlACMAIMA
+ewByAGgAYQBYAE8ARwBBADoAMwAvACkAJwAlACEAHgAbABkAFwAWABQAFAASABEADgAN
+AA0ADgAOABEAEAAQAA8ADwANAAsACQAKAAkACQAGAAMAAgADAAEAAAD9//z//f8AAAAA
+/v/8//z/9//0//P/8v/0//L/8f/v/+3/7//v/+z/6//q/+j/5//n/+X/4//l/+b/5v/n
+/+b/5v/o/+r/7P/t/+7/7v/u/+//8f/z//X/9P/1//X/9P/2//j/9v/2//f/+f/6//r/
++v/6//r/+f/6//z//f/9//z//f8AAAAA/////wAAAQAAAP///v/9//3//P/4//T/9P/z
+//P/8v/z//L/8f/x/+//7v/t/+v/6v/q/+v/6P/o/+r/6v/p/+n/5//m/+X/5f/j/+P/
+4//j/+L/4//k/+b/5v/n/+b/5f/m/+f/5v/l/+b/5//m/+j/6P/q/+j/6P/o/+n/6f/p
+/+r/6f/s/+3/7v/u/+r/6//t/+z/7f/s/+n/6P/n/+n/6//r/+n/6v/q/+z/7//t/+v/
+6//q/+r/6f/m/+L/4//j/+L/4P/f/9//3//g/+D/4P/f/97/3P/Y/9b/0//Q/9H/0v/S
+/9P/0v/T/9T/1P/U/9X/1v/X/9b/2f/Z/9n/2v/c/9z/3f/e/97/3v/g/+L/4v/j/+L/
+4f/j/+P/5f/k/+T/5f/o/+j/5//n/+j/5v/n/+f/6P/m/+f/5//n/+X/5f/k/+X/6P/q
+/+r/6v/q/+r/6f/o/+f/5f/l/+X/5P/h/+D/3v/d/93/2f/Y/9r/2f/Y/9j/2f/W/9X/
+0//R/87/z//O/8v/yv/K/83/z//P/8//zv/R/9H/0v/R/9L/0//T/9P/0f/T/9f/2P/Y
+/9f/2P/Z/9z/2v/a/9r/3P/d/9//4P/d/9v/3v/g/+D/4f/i/+L/4P/i/+T/5f/m/+X/
+5P/l/+T/5f/l/+X/5f/k/+b/7P/y/wAAFwAwAEYAWABzAJsAywD1AB8BSQFyAYwBkAGS
+AY8BfQEyAaoALAC3/0z/Df/h/tb+5v70/v7+CP8X/yj/Pv9W/2//hf+X/6P/rf+4/7//
+xP/L/9D/1v/e/+T/5//n/+n/6v/p/+n/6v/r/+3/7v/w//X/9v/2//b/9f/2//f/+P/5
+//j/+f/6//n/+v/6//r/+P/3//f/+v/8//z//f/8//v/+v/5//n/+//8//3//f/7//r/
++P/3//X/8f/x//T/9f/1//X/9//2//X/9v/4//r/+v/6//j/+v/7//v/+f/5//v//v8D
+AAYACgAMAA4AEQASABUAGgAgACMAJwAqAC0AMQA0ADYAOwBCAEgATABSAFYAXABeAGIA
+ZwBvAHUAewCAAIcAjACQAJMAlwCaAJ4AogCmAKoArQCtAK4ArwCwALAAsACwALEArwCs
+AKkAowCeAJcAkACJAIAAdgBrAF8AUwBJAEAAOAAwACkAIgAbABcAEwAQAAoABQAAAPr/
+9v/y//D/7//u/+3/6//q/+r/6P/n/+X/5P/m/+b/5v/l/+X/4v/i/+P/4f/g/+H/4v/i
+/+D/3//e/93/3v/e/9//4P/h/+L/4f/d/93/3//f/93/3f/e/+D/4f/g/+D/4f/h/+H/
+4f/h/+L/5P/m/+b/5//m/+f/6f/r/+3/7f/t/+7/7f/s/+z/6v/p/+j/6v/q/+v/6v/p
+/+j/6P/r/+r/5v/m/+b/5f/l/+X/4//k/+L/4f/h/+L/4//j/+P/4v/i/+P/4f/f/9//
+4P/h/+L/4v/g/97/3//c/9z/3f/e/97/3//d/97/3P/c/9v/2//c/9//3//f/97/3//c
+/9z/3v/d/9v/2f/b/93/2//d/9z/3f/d/9//4f/k/+X/5v/o/+r/6v/p/+f/6P/n/+X/
+5P/i/+H/4f/g/9//3//f/97/3//g/97/3//f/9v/2P/X/9f/2P/X/9j/2f/Z/9n/2f/Y
+/9n/1//X/9j/2f/Z/9j/2P/Y/9f/2f/a/9n/1//X/9n/2//b/9z/3P/b/93/3P/b/9z/
+3v/l/+//AQAXAC8AQwBcAH8ArADbAAMBLQFWAXkBjQGUAZcBjgFuARYBkQAVAJz/Qf8O
+/+7+8P4A/w7/HP8q/zf/Sv9f/3X/i/+f/67/uf/F/8z/0f/X/9v/2//c/9//4f/j/+T/
+5f/l/+X/5P/h/+T/5v/m/+r/7P/q/+j/6f/o/+j/6f/q/+v/7f/u/+7/7P/p/+n/6v/q
+/+n/6f/r/+3/7f/s/+r/6//q/+z/7v/s//D/9P/1//X/9P/0//X/9//5//r/+v/8//v/
+/v8AAAIAAwAGAAgADAARABMAFQAVABcAFwAWABYAGAAaABsAHQAdAB4AHwAiACMAJQAp
+AC4ALwAyADUANQA4ADoAPQA/AEYATABSAFkAXABgAGUAZwBsAHAAdgB7AIAAhQCKAI0A
+kACRAJEAkgCVAJgAmgCcAJ4AmwCbAJgAkwCRAI4AiACDAH0AdQBrAGQAXABSAEgAPwA4
+ADIAKgAkAB0AFwAQAAoABgAEAAEAAAD9//z/+//6//j/9f/1//T/8v/x//D/7P/o/+b/
+5P/j/+L/4f/g/+D/4P/f/97/2//Z/9j/1//V/9b/1v/V/9T/1P/U/9P/0//U/9X/1//Y
+/9j/2f/Z/9j/2f/Y/9r/2f/b/9r/3P/c/9z/3P/c/9v/2v/b/9//4P/f/97/3//e/97/
+3v/g/9//4P/h/+D/4f/h/+L/4//j/+T/5P/l/+b/6P/p/+n/6v/q/+v/7f/u/+7/7//v
+/+7/7//t/+n/6f/o/+b/5f/l/+T/4v/k/+H/4P/h/+P/4f/f/9//3v/d/9z/3P/b/9v/
+2//c/9r/2//c/93/3v/c/9z/3f/e/93/2v/c/9//3v/c/9z/3P/a/9n/2f/a/9r/2P/W
+/9b/1v/W/9X/1P/S/9T/1//W/9b/0//U/9T/0f/T/9P/0v/S/9P/1P/W/9T/1f/V/9f/
+2P/b/97/4P/g/+D/4v/h/+L/4v/i/+H/4f/f/97/3f/b/9r/2v/b/9n/2P/b/9z/3P/Y
+/9b/1f/V/9T/1P/T/9H/1P/U/9T/1P/T/9P/1f/W/9f/2f/a/9r/2//Z/9j/2P/a/9r/
+2//b/97/5P/v/wAAFgApAD4AWwCAALAA3gAIATQBYAGCAZEBowGoAZwBdgEUAZIAGQCf
+/0v/FP/2/vf+Bv8V/yf/Nf9C/1f/bv+C/5b/qf+3/8D/yf/P/9b/2v/Z/9r/3v/j/+f/
+6f/r/+z/7P/q/+v/6P/m/+X/5P/k/+j/6f/o/+b/5//k/+T/5f/o/+v/7//v/+3/7P/u
+/+z/6//q/+3/7//z//X/9f/1//b/9P/y//L/9P/2//v/+v/5//z//v/8//3///8DAAYA
+CgAKAAgABwAIAAoADAANAAsADgARABAAEAASABQAFAAWABkAGwAfACQAJQAnACcAKQAq
+ACoAKgArAC8ANQA3ADcAOAA8AEEARABJAE8AUgBYAFsAXgBhAGUAaABtAHQAeQB+AIUA
+iQCOAI8AkACSAJUAmgCfAKIApgCmAKYApgCkAKAAnQCZAJUAkQCNAIYAfABxAGgAXgBV
+AEwARQA/ADkAMgAqACMAHAAXABMADQAJAAcABgADAP///v/7//n/9v/1//X/9f/4//z/
+/P/7//j/9f/2//f/9//3//j/9//0//L/8P/r/+r/7P/t/+r/6f/l/+j/6f/m/+P/4f/h
+/9//3v/i/+D/4f/g/97/3//g/9//3//i/+P/4f/h/+D/4f/h/+L/4f/j/+P/5//m/+X/
+4v/j/+P/5v/k/+X/5f/o/+j/6f/o/+j/5//n/+b/6P/p/+z/6f/o/+r/6v/o/+f/5f/n
+/+r/6v/o/+n/6f/p/+f/6//r/+v/6//w/+3/7v/t/+z/6//p/+j/6f/l/+T/5P/k/+P/
+4P/e/93/2//e/97/3v/c/9n/2P/Y/9j/1v/V/9f/1//Y/9j/1P/W/9T/0//V/9P/1f/V
+/9f/2P/X/9f/1v/W/9b/1//Y/9j/2f/Z/9j/2P/Z/9n/2f/Z/9n/2f/a/9v/2//Z/9n/
+1//Y/9n/2v/c/93/3P/c/93/3P/b/9v/3f/e/9//4v/k/+P/4//m/+j/5v/m/+X/5f/k
+/+X/4//h/9//3v/d/97/3//f/9//3P/d/93/2//Z/9f/1//X/9b/1f/W/9X/1P/S/9D/
+0P/S/9H/0v/R/9D/0P/Q/9H/0f/R/9D/0v/V/9X/1v/T/9P/0//U/9T/1P/T/9L/0//T
+/9L/1P/V/9T/0v/S/9L/1f/X/9f/1v/W/9b/1//Y/9n/2P/Y/9r/2v/e/+D/3//f/+H/
+4v/k/+b/5v/m/+X/5f/k/+b/6v/0/wcAGwAvAEUAZACNALsA5wAVAUQBbwGKAZkBpwGm
+AZoBaAH4AHoA+/+F/z//C//0/v3+Cf8X/yP/Lf89/1H/Z/96/43/m/+m/7D/tv+9/8X/
+zf/Q/9T/2P/e/+H/4//l/+X/5v/m/+b/5f/o/+n/7f/w//P/8//1//T/9P/1//f/+//7
+//3//v///wAAAgACAAQABwAKAA4AEAASABUAFQASABIAEQASABAAEAAPABAAEQAOAA0A
+EAAQABAADwAPABAADgALAAoACQAJAAgACQAJAAsADQAQABEADgANAA4AEQASABQAFgAZ
+ABsAHgAhACMAJAAnACwALwA0ADkAOgA+AEMARwBJAE4AUwBZAF8AZABqAG8AdAB7AIIA
+iACLAJAAlQCbAKEApQCoAK0ArwCyALcAvAC/AMEAxQDHAMcAxQDDAMAAvgC6ALMArgCn
+AJ0AkwCJAIAAdQBsAGIAWABPAEgAQgA6ADMAKQAiAB0AGQAVABIADgAJAAkABwADAAEA
+AAD//wAAAgABAAMAAwACAAAA/f/8//3//P/7//z/+//6//r//P/6//n/+f/5//n/+v/5
+//j/+P/4//j/+P/4//j/+P/4//f/9//5//r/+P/5//n/9//4//j/+f/5//j/+v/6//v/
++//7//r//P/8//z/+v/5//f/+P/3//T/9P/2//b/9//3//b/9f/1//T/9P/x//L/8f/w
+//D/8P/u/+7/7//v/+7/7P/s/+r/6v/r/+r/6//q/+j/6v/r/+j/5//m/+b/5v/m/+X/
+6P/p/+f/5//o/+n/6f/o/+j/5//n/+f/5//n/+f/5v/m/+X/6P/r/+v/6v/q/+r/6f/q
+/+r/6f/t/+7/7v/w//H/8P/w//H/7//v/+3/6//q/+n/6P/n/+j/6P/o/+n/6P/o/+n/
+6P/l/+L/4f/h/9//3f/d/97/3f/c/9z/3f/c/93/3v/c/93/3v/d/9//4v/h/+D/3//h
+/+P/5f/k/+X/5P/l/+X/5f/k/+T/4//k/+P/5P/j/+b/5//n/+b/5//l/+X/5f/m/+X/
+5v/p/+j/6P/o/+r/6//s/+v/7P/t/+//8f/z//X/9P/1//X/9f/3//f/9f/0//T/8f/t
+/+z/7f/t/+3/7P/t/+z/6v/r/+n/5//m/+T/4//i/+D/3v/e/+D/3//f/9//4P/g/93/
+2//b/9z/3P/b/9v/3P/d/93/3P/b/9z/3f/e/97/4P/g/9//4f/k/+P/4//k/+T/5v/o
+/+n/6f/r/+z/7f/q/+j/6P/o/+z/7f/r/+z/7//w/+//7P/v/+7/7f/u/+//8P/x//D/
+8f/y//L/8f/w/+7/7f/q/+X/5f/k/+T/4//g/+D/3//h/+H/3//c/9z/2//Z/9f/1v/V
+/9X/1f/T/9T/2P/h//P/DAAjADgAUAB0AKQA1QAAAS4BWgGCAZEBlQGWAZEBbwEIAXkA
+AACK/zb/BP/l/ur+/P4H/xX/Iv8z/0L/Wv9x/4n/nv+u/7z/yP/Q/9b/2//f/+X/6P/t
+//L/9//8//z//v8AAAEAAAABAAMAAwAEAAQAAQAAAAEAAQD//wAAAgABAAIABAADAAEA
+/f/6//j/9v/1//b/+P/4//X/9P/1//b/9v/0//H/9P/2//f/9v/2//f/9f/z//T/9v/3
+//v//v////7//////wAAAQAEAAYACQAMAA4ADwAPAA8ADgARABYAGQAdACAAIgAlACYA
+JgAoACsALwAzADcAOwA9AEEARABKAE4AUgBWAF0AYgBoAGwAcAB0AHcAdwB6AH0AgACE
+AIoAjwCUAJgAmACZAJsAmwCeAKEApACiAKEAoACfAJ4AnQCZAJYAkwCQAIoAgQB6AHMA
+agBgAFcAUABHAEEAOQAyACkAJAAcABkAFgARAA4ADgALAAgABgACAP//AAABAAIAAQAA
+AAIAAgD9//v//P/8//z///8AAP//AAD//////v/9//z//f/9///////+//v/+v/6//r/
++f/5//n/+P/2//L/7//v/+//7v/u/+7/7f/p/+r/6v/q/+f/4//h/+H/3//e/93/3//f
+/9//3f/b/9v/3f/f/97/3v/h/+P/4//j/+X/5P/j/+X/4v/j/+f/5v/n/+j/5//n/+f/
+6v/p/+n/6f/q/+v/6f/o/+j/6P/n/+f/5//o/+j/5//k/+P/4//k/+X/5v/m/+j/5//n
+/+f/6P/m/+f/5//o/+n/7P/s/+j/5//l/+H/4v/m/+b/5P/j/+L/4f/h/+P/5P/j/+L/
+4P/f/9//3v/d/9z/3P/Z/9j/2//c/9v/2//e/93/3f/e/+D/3v/d/93/4P/i/+P/4v/h
+/+H/4P/h/+T/5P/l/+T/5f/k/+b/5v/l/+X/6P/m/+b/6P/p/+j/6v/r/+j/5//p/+n/
+6//q/+v/6f/o/+n/6v/r/+z/7P/r/+v/7f/s/+7/7P/q/+n/6f/n/+T/4//m/+X/5P/h
+/+H/4f/h/+H/4P/f/9//3f/b/9j/1v/W/9f/1//W/9f/2P/Y/9n/2v/c/9z/3P/c/93/
+4P/h/+H/4P/i/+L/4//k/+X/5v/m/+b/5f/l/+X/5v/n/+b/5//n/+n/6P/p/+v/7P/s
+/+r/6f/q/+v/7f/u/+3/7//u/+7/7v/s/+3/8P/u/+3/7P/r/+z/7P/r/+z/7P/s/+z/
+7P/p/+n/6f/o/+b/5f/n/+b/5f/m/+f/6f/o/+P/4v/i/+H/5P/i/+D/4P/h/97/4P/g
+/9//4f/i/+T/5P/j/+P/5P/m/+j/6P/m/+j/6v/o/+j/6v/p/+n/6v/r/+v/6v/u/+3/
+7f/v/+7/7v/v//D/8P/v//H/8//0//T/9P/0//b/9P/z//T/9P/z//P/9P/1//b/9v/1
+//X/9v/6//j/+P/3//T/8v/x//H/8f/x//H/8f/u/+//7v/s/+3/7f/r/+r/6v/m/+X/
+5P/i/+T/5f/l/+P/4v/k/+X/5//n/+j/5f/l/+b/5//o/+n/6v/r/+v/7f/r/+v/7P/u
+/+7/7f/t/+r/7P/w//z/DQAkADsATABhAIcAtwDkAA4BOwFmAY0BmgGkAaYBngF/AR4B
+mAAkAK//W/8r/wz/EP8d/yj/Nv9A/0v/Wf9t/4H/lv+o/7f/xP/P/9X/2P/b/+H/5//r
+/+7/8f/z//P/8f/u/+7/7v/s/+7/8v/z//P/9P/2//X/+P/6//j/9//5//v//v8AAAEA
+//8AAAAAAAACAAIAAwAFAAkACgAJAAYABgAGAAcACQALAAsADAAOABAAEAAQABAAEAAS
+ABQAFQAWABoAGwAYABUAFQAXABoAHAAcAB8AIQAiACQAJgAmACQAIwAjACQAJQAlACYA
+KAAqACsALAAvADEANAA3ADoAPAA8AD4APwBAAEYASwBQAFUAWgBeAGIAZwBrAG8AdgB7
+AIMAiACOAJEAlgCcAJ8AoAClAKkArQCvALMAtQC1ALcAtwC1ALQAsgCwAK0AqACiAJwA
+kgCJAIEAeQBwAGcAXwBWAE4ARgA/ADUALgApACcAIQAbABYAEgARAAsACQAIAAQAAgD/
+/////P/5//b/8//x/+7/7f/s/+z/7f/q/+n/6f/p/+f/5//m/+X/4//j/+L/4f/i/+L/
+3v/g/+D/3//f/+H/4f/g/+L/4v/g/9//3//f/+D/4v/i/+H/4v/h/+D/4v/i/+P/5P/n
+/+X/5P/i/+P/5P/k/+P/5P/k/+X/5f/m/+X/5f/k/+T/5f/n/+n/6//q/+n/6//s/+v/
+7P/v/w==
+         </WaveFormData>
+      </LeadData>
+   </Waveform>
+</RestingECG>

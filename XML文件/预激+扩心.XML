@@ -1,0 +1,3225 @@
+<?xml version="1.0" encoding="GB2312"?>
+<!DOCTYPE RestingECG SYSTEM "restecg.dtd">
+<RestingECG>
+   <MuseInfo>
+      <MuseVersion>9.0.9.18167</MuseVersion>
+   </MuseInfo>
+   <PatientDemographics>
+      <PatientID>0007906494</PatientID>
+      <PatientAge>16</PatientAge>
+      <AgeUnits>YEARS</AgeUnits>
+      <DateofBirth>09-24-2008</DateofBirth>
+      <Gender>MALE</Gender>
+      <Race>UNKNOWN</Race>
+      <PatientLastName>廖秋鑫</PatientLastName>
+   </PatientDemographics>
+   <TestDemographics>
+      <DataType>RESTING</DataType>
+      <Site>1</Site>
+      <SiteName>广西医科大学第一附属医院</SiteName>
+      <AcquisitionDevice>MAC2K</AcquisitionDevice>
+      <Status>FELLOW</Status>
+      <EditListStatus>Fellow Confirmed</EditListStatus>
+      <Priority>NORMAL</Priority>
+      <Location>4</Location>
+      <LocationName>心电检查1室</LocationName>
+      <RoomID>儿科门诊</RoomID>
+      <AcquisitionTime>10:14:59</AcquisitionTime>
+      <AcquisitionDate>07-02-2025</AcquisitionDate>
+      <CartNumber>4</CartNumber>
+      <AcquisitionSoftwareVersion>1.1</AcquisitionSoftwareVersion>
+      <AnalysisSoftwareVersion>241</AnalysisSoftwareVersion>
+      <UserDefined>9399/*</UserDefined>
+      <EditTime>10:36:28</EditTime>
+      <EditDate>07-02-2025</EditDate>
+      <FellowID>12313</FellowID>
+      <EditorID>12313</EditorID>
+      <TestReason>1.扩张型心肌病,2.心内膜弹力纤维增生症,3.预激综合征,4.心功能Ⅱ级</TestReason>
+      <OrderingMDLastName>庞玉生</OrderingMDLastName>
+      <FellowLastName>覃</FellowLastName>
+      <FellowFirstName>妙</FellowFirstName>
+      <EditorLastName>覃</EditorLastName>
+      <EditorFirstName>妙</EditorFirstName>
+      <HISStatus>0</HISStatus>
+   </TestDemographics>
+   <Order>
+      <RequisitionNumber>53489944_3</RequisitionNumber>
+      <HISTestType>310701001d</HISTestType>
+      <OrderingMDHISID>003243</OrderingMDHISID>
+      <HISOrderingMDLastName>庞玉生</HISOrderingMDLastName>
+      <OrderTime>08:37:48</OrderTime>
+      <HISLocation>儿科门诊</HISLocation>
+      <HISDisposition>OUTPAT</HISDisposition>
+      <AdmitSource>EO</AdmitSource>
+      <DischargeDisposition>UNK</DischargeDisposition>
+      <ServicingFacility>Fac</ServicingFacility>
+      <HospitalService>HON</HospitalService>
+      <AmbulatoryStatus>8</AmbulatoryStatus>
+      <AdmissionType>X</AdmissionType>
+      <DangerCode>Danger Code</DangerCode>
+      <OrderPlacementDate>2025-07-02</OrderPlacementDate>
+      <OrderPlacementTime>08:50:50</OrderPlacementTime>
+      <ReasonForTest>1.扩张型心肌病,2.心内膜弹力纤维增生症,3.预激综合征,4.心功能Ⅱ级</ReasonForTest>
+   </Order>
+   <RestingECGMeasurements>
+      <VentricularRate>83</VentricularRate>
+      <AtrialRate>83</AtrialRate>
+      <PRInterval>108</PRInterval>
+      <QRSDuration>154</QRSDuration>
+      <QTInterval>378</QTInterval>
+      <QTCorrected>444</QTCorrected>
+      <RAxis>20</RAxis>
+      <TAxis>177</TAxis>
+      <QRSCount>14</QRSCount>
+      <QOnset>220</QOnset>
+      <QOffset>297</QOffset>
+      <POnset>96</POnset>
+      <POffset>136</POffset>
+      <TOffset>409</TOffset>
+      <ECGSampleBase>500</ECGSampleBase>
+      <ECGSampleExponent>0</ECGSampleExponent>
+      <QTcFrederica>421</QTcFrederica>
+   </RestingECGMeasurements>
+   <OriginalRestingECGMeasurements>
+      <VentricularRate>83</VentricularRate>
+      <AtrialRate>83</AtrialRate>
+      <QRSDuration>154</QRSDuration>
+      <QTInterval>378</QTInterval>
+      <QTCorrected>444</QTCorrected>
+      <RAxis>20</RAxis>
+      <TAxis>177</TAxis>
+      <QRSCount>14</QRSCount>
+      <QOnset>220</QOnset>
+      <QOffset>297</QOffset>
+      <POnset>96</POnset>
+      <POffset>136</POffset>
+      <TOffset>409</TOffset>
+      <ECGSampleBase>500</ECGSampleBase>
+      <ECGSampleExponent>0</ECGSampleExponent>
+      <QTcFrederica>421</QTcFrederica>
+   </OriginalRestingECGMeasurements>
+   <Diagnosis>
+      <Modality>RESTING</Modality>
+      <DiagnosisStatement>
+         <StmtText>窦性心律</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtText> </StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtFlag>USERINSERT</StmtFlag>
+         <StmtText>心室预激</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtFlag>USERINSERT</StmtFlag>
+         <StmtText>提示左心室肥厚</StmtText>
+      </DiagnosisStatement>
+   </Diagnosis>
+   <OriginalDiagnosis>
+      <Modality>RESTING</Modality>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtText>*** 数据质量较差，可能对解释造成不利影响</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtText>窦性心律</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtText> </StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtText>短 PR 间期</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtText>左心室高电压</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtText>伴QRS 增宽并且复极异常</StmtText>
+      </DiagnosisStatement>
+      <DiagnosisStatement>
+         <StmtFlag>ENDSLINE</StmtFlag>
+         <StmtText> </StmtText>
+      </DiagnosisStatement>
+   </OriginalDiagnosis>
+   <ACITIPIAnalysis>
+      <ACITIPIAlgorithmVersion>1</ACITIPIAlgorithmVersion>
+      <TwelveSLVersion>17</TwelveSLVersion>
+      <TIPIScore>0</TIPIScore>
+      <TIPIStatementCodes>
+         <TIPIStatement>数据不全，TIPI概率未经计算</TIPIStatement>
+      </TIPIStatementCodes>
+   </ACITIPIAnalysis>
+   <MeasurementMatrix>
+JABgAIgA3AApAVUBmQEOAJoAegG8AfgAUwDOAv///////3wCAABt/wABAAAAAgAAAAMA
+AAAEAAAABQAAAAYAAAAHAAAACAAAAAkAAAAKAAAACwAAAAwAAAANVBIADoIAAA/kKAAQ
+ZAAAEQAAABIAAAATAAAAFAAAABUAAAAWAAAAFwAAABgAAAAZAAAAGgAAABsAAAAcAAAA
+HfX9AB4G/QAfOfwAIPX9ACEG/QAiovsAI1QSACRUEgAlVBIAJgAAACei+wAoiAAAKR3u
+ACogAAArAAAALAAAAC0AAAAuAAAAL2j/ADATAAAxcicAMi3uADNkAAA0lgEBAFX/AQEA
+AAECAAABAwAAAQQAAAEFAAABBgAAAQcAAAEIAAABCQAAAQoAAAELAAABDAAAAQ1ODgEO
+egABDzIiARBiAAERAAABEgAAARMAAAEUAAABFQAAARYAAAEXAAABGAAAARkAAAEaAAAB
+GwAAARwAAAEdXP4BHmX+AR+4/gEguP4BIVz+ASJ1/gEjTg4BJE4OASVODgEmAAABJ3X+
+ASiIAAEp+/cBKjwAASsAAAEsAAABLQAAAS4AAAEvhf8BMO7/ATF3IAEyB/gBM2IAATSQ
+AQIAJwACAQAAAgIAAAIDAAACBAAAAgUAAAIGAAACBwAAAggAAAIJjQACChkAAgtYAAIM
+EAACDUgMAg4xAAIPTRACEDYAAhGoFgISOQACE78iAhRiAAIVAAACFgAAAhcAAAIYAAAC
+GQAAAhoAAAIbAAACHAAAAh3PAQIeAwMCH7YEAiC2BAIhzwECIkwDAiOg9QIk8CICJUgM
+AiaoFgInAggCKIgAAimJHwIqKgACKwAAAiwAAAItAAACLgAAAi8AAAIwCgACMVPuAjKJ
+HwIzYgACNIkBAwD7/wMBHQADAlAAAwMtAAMELAADBQAAAwYAAAMHAAADCAAAAwlmAAMK
+FwADCzsAAwwOAAMNGyQDDkIAAw/RLQMQTAADEf8SAxJBAAMT+BUDFGIAAxUAAAMWAAAD
+FwAAAxgAAAMZAAADGgAAAxsAAAMcAAADHUv/Ax7n/wMfRwEDIEcBAyFL/wMi4gYDIxwR
+AyQaNwMlGyQDJv8SAycpCAMoegADKfUaAyo+AAMrAAADLAAAAy0AAAMuAAADL6z/AzAt
+AAMxshcDMtEaAzNMAAM0gQAEAOz/BAErAAQCUAAEA2EABAQeAAQFAAAEBgAABAcAAAQI
+AAAECSsABAoSAAQLEAAEDAwABA3vHgQOVAAEDxYwBBBOAAQRYAMEEjQABBP6BAQUagAE
+FQAABBYAAAQXAAAEGAAABBkAAAQaAAAEGwAABBwAAAQddP4EHgT+BB+6/QQgdP4EIQT+
+BCKVAQQjjxsEJE8iBCXvHgQmYAMEJ5UBBChVAAQpswMEKkwABCsAAAQsAAAELQAABC4A
+AAQv9v8EMGEABDE4KwQymv8EM04ABDSDAgUAyv8FAQAABQIAAAUDAAAFBAAABQUAAAUG
+AAAFBwAABQgAAAUJAAAFCgAABQsAAAUMAAAFDYkeBQ6JAAUPtUkFEGQABREAAAUSAAAF
+EwAABRQAAAUVAAAFFgAABRcAAAUYAAAFGQAABRoAAAUbAAAFHAAABR3m/QUeVvwFH5D6
+BSDm/QUhVvwFInv5BSOJHgUkiR4FJYkeBSYAAAUne/kFKIgABSmd4gUqJgAFKwAABSwA
+AAUtAAAFLgAABS/Y/wUw//8FMcZIBTKh4gUzZAAFNJYBBgDP/wYBAAAGAgAABgMAAAYE
+AAAGBQAABgYAAAYHAAAGCAAABgkAAAYKAAAGCwAABgwAAAYNtyQGDokABg98RAYQZgAG
+EQAABhIAAAYTAAAGFAAABhUAAAYWAAAGFwAABhgAAAYZAAAGGgAABhsAAAYcAAAGHc79
+Bh4g/AYflfoGIM79BiEg/AYi4/gGI7ckBiS3JAYltyQGJgAABifj+AYoiAAGKSrgBiou
+AAYrAAAGLAAABi0AAAYuAAAGL8//BjAbAAYxj0MGMi/gBjNmAAY0lgEHAMD/BwEAAAcC
+AAAHAwAABwQAAAcFAAAHBgAABwcAAAcIAAAHCQAABwoAAAcLAAAHDAAABw2UGwcOiAAH
+D0UzBxBmAAcRAAAHEgAABxMAAAcUAAAHFQAABxYAAAcXAAAHGAAABxkAAAcaAAAHGwAA
+BxwAAAcdK/4HHuT8Bx/N+wcgK/4HIeT8ByKW+gcjlBsHJJQbByWUGwcmAAAHJ5b6ByiI
+AAcp9ecHKioABysAAAcsAAAHLQAABy4AAAcv1P8HMAIABzFwMgcy+ecHM2YABzSWAQgA
+5/8IAej/CAJQAAgD2f8IBDAACAUAAAgGAAAIBwAACAgAAAgJAAAICgAACAsAAAgMAAAI
+DfYBCA5OAAgPaQIIEEoACBEcBQgSQAAIE4MJCBRoAAgVAAAIFgAACBcAAAgYAAAIGQAA
+CBoAAAgbAAAIHAAACB1mAAgeXwEIH38CCCB/AgghZgAIIpMACCPa/AgkEgcIJfYBCCYc
+BQgnEgMIKFsACCnTCQgqGgAIK+j/CCwVAAgt9f8ILmYACC8dAAgw2/8IMQX5CDLaCQgz
+aAAINKgBCQCcAAkBAAAJAgAACQMAAAkEAAAJBQAACQYAAAkHAAAJCAAACQlAEAkKgAAJ
+C30lCQxiAAkNAAAJDgAACQ8AAAkQAAAJEQAACRIAAAkTAAAJFAAACRUAAAkWAAAJFwAA
+CRgAAAkZAAAJGgAACRsAAAkcAAAJHdQBCR5JAgkfhAIJIIQCCSHUAQkiWAAJI8DvCSRA
+EAklAAAJJkAQCSfcAgkoiAAJKewMCSogAAkrAAAJLAAACS0AAAkuAAAJL4gACTD//wkx
+C9wJMuYMCTNiAAk0vAEKAMX/CgEAAAoCAAAKAwAACgQAAAoFAAAKBgAACgcAAAoIAAAK
+CQAACgoAAAoLAAAKDAAACg1PCwoOhAAKD/MXChBkAAoRAAAKEgAAChMAAAoUAAAKFQAA
+ChYAAAoXAAAKGAAAChkAAAoaAAAKGwAAChwAAAodx/4KHtP9Ch/f/Aogx/4KIdP9CiJN
+/AojTwsKJE8LCiVPCwomAAAKJ038CiiIAAopKfIKKhoACisAAAosAAAKLQAACi4AAAov
+qP8KMBwACjE3FwoyKvIKM2QACjSWAQsAnv8LAQAACwIAAAsDAAALBAAACwUAAAsGAAAL
+BwAACwgAAAsJAAALCgAACwsAAAsMAAALDagGCw5wAAsPow4LEEwACxGaAQsSKgALE+sB
+CxR6AAsVAAALFgAACxcAAAsYAAALGQAACxoAAAsbAAALHAAACx1j/wse4v8LH5wACyCc
+AAshY/8LIm7/CyMOBQskQggLJagGCyaaAQsn6gALKEAACykrAgsqGgALK27/CyxIAAst
+yv4LLlwACy/U/wsw5f8LMb4MCzLxAAszTAALNJAC
+   </MeasurementMatrix>
+   <IntervalMeasurements>
+      <IntervalMeasurementTimeResolution>25</IntervalMeasurementTimeResolution>
+      <IntervalMeasurementAmplitudeResolution>10</IntervalMeasurementAmplitudeResolution>
+      <IntervalMeasurementFilter>NONE</IntervalMeasurementFilter>
+      <IntervalMeasurementMode>Medians</IntervalMeasurementMode>
+      <IntervalMeasurementMethodType>Interval</IntervalMeasurementMethodType>
+      <LeadIntervalCalculationMethod>Mean</LeadIntervalCalculationMethod>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>I</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>II</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>III</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>AVR</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>AVL</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>AVF</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>V1</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>V2</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>V3</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>V4</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>V5</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+      <MeasuredInterval>
+         <IntervalMeasurementLeadID>V6</IntervalMeasurementLeadID>
+         <IntervalMeasurementPOnset>96</IntervalMeasurementPOnset>
+         <IntervalMeasurementPOffset>136</IntervalMeasurementPOffset>
+         <IntervalMeasurementQOnset>220</IntervalMeasurementQOnset>
+         <IntervalMeasurementQOffset>297</IntervalMeasurementQOffset>
+         <IntervalMeasurementTOffset>409</IntervalMeasurementTOffset>
+      </MeasuredInterval>
+   </IntervalMeasurements>
+   <AmplitudeMeasurements>
+      <AmplitudeMeasurementMode>Median</AmplitudeMeasurementMode>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>I</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>0</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>I</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_R</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>4689</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-14466</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>I</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-522</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>I</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-751</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>I</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-819</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>I</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-917</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>I</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-1117</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>341</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-22327</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>II</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>0</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>II</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_R</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>3660</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-22828</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>II</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-419</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>II</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-409</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>II</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-375</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>II</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-341</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>II</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-395</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>341</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-10005</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>III</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-68</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-1006</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>III</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_R</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>502</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>3002</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>III</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_S</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>1307</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>260</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>11877</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>III</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>102</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>III</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>341</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>III</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>444</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>III</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>575</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>III</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>785</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>341</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>12264</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>III</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_TPM</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-24</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>387</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-50</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVR</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>0</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVR</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_Q</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>4157</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-18753</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVR</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>470</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVR</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>580</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVR</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>597</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVR</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>629</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVR</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>732</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>341</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>16167</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVL</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-61</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-938</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVL</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_R</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>2893</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>29872</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVL</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-312</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVL</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-546</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVL</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-631</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVL</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-746</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVL</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-946</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>341</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-17320</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVF</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-136</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-2457</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVF</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_R</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>1700</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>18235</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVF</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_S</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>412</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>276</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>2402</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVF</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-158</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVF</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-34</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVF</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>34</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVF</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>117</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVF</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>231</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>341</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>2685</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>AVF</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_TPM</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-146</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>373</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-1533</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V1</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>39</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>702</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V1</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_Q</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>141</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>429</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V1</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_R</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>3142</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>233</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>20361</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V1</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_S</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>5797</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>257</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-22136</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V1</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>463</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V1</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>756</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V1</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>878</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V1</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>1078</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V1</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>2049</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>341</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-26154</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V2</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>0</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V2</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_Q</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>102</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>285</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V2</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_R</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>9237</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>232</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-8305</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V2</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_S</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>4860</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>265</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>27436</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V2</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-180</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V2</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-34</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V2</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>48</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V2</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>224</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V2</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>2088</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>341</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-31872</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V3</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>0</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V3</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_Q</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>43</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>79</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V3</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_R</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>7915</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>229</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-5470</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V3</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_S</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>863</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>271</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>6211</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V3</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-395</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V3</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-483</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V3</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-541</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V3</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-570</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V3</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>405</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>367</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>4613</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V4</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>0</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V4</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_R</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>7812</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>26532</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V4</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-536</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V4</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-922</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V4</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-1054</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V4</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-1293</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V4</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-1668</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>341</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>28841</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V5</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>0</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V5</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_R</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>9394</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>20006</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V5</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-561</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V5</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-966</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V5</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-1102</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V5</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-1283</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V5</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-1820</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>341</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>25778</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V6</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_P</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-92</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>96</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-1572</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V6</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_R</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>7056</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>220</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-1502</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V6</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-468</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V6</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ40</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-775</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V6</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ60</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-873</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V6</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_STJ80</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-1000</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>0</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>0</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+      <MeasuredAmplitude>
+         <AmplitudeMeasurementLeadID>V6</AmplitudeMeasurementLeadID>
+         <AmplitudeMeasurementWaveID>IE_T</AmplitudeMeasurementWaveID>
+         <AmplitudeMeasurementPeak>-1385</AmplitudeMeasurementPeak>
+         <AmplitudeMeasurementStart>341</AmplitudeMeasurementStart>
+         <AmplitudeMeasurementDuration>3</AmplitudeMeasurementDuration>
+         <AmplitudeMeasurementArea>-30021</AmplitudeMeasurementArea>
+      </MeasuredAmplitude>
+   </AmplitudeMeasurements>
+   <QRSTimesTypes>
+      <QRS>
+         <Number>1</Number>
+         <Type>0</Type>
+         <Time>488</Time>
+      </QRS>
+      <QRS>
+         <Number>2</Number>
+         <Type>0</Type>
+         <Time>1208</Time>
+      </QRS>
+      <QRS>
+         <Number>3</Number>
+         <Type>0</Type>
+         <Time>1986</Time>
+      </QRS>
+      <QRS>
+         <Number>4</Number>
+         <Type>0</Type>
+         <Time>2688</Time>
+      </QRS>
+      <QRS>
+         <Number>5</Number>
+         <Type>0</Type>
+         <Time>3396</Time>
+      </QRS>
+      <QRS>
+         <Number>6</Number>
+         <Type>0</Type>
+         <Time>4166</Time>
+      </QRS>
+      <QRS>
+         <Number>7</Number>
+         <Type>0</Type>
+         <Time>4868</Time>
+      </QRS>
+      <QRS>
+         <Number>8</Number>
+         <Type>0</Type>
+         <Time>5660</Time>
+      </QRS>
+      <QRS>
+         <Number>9</Number>
+         <Type>0</Type>
+         <Time>6288</Time>
+      </QRS>
+      <QRS>
+         <Number>10</Number>
+         <Type>0</Type>
+         <Time>6958</Time>
+      </QRS>
+      <QRS>
+         <Number>11</Number>
+         <Type>0</Type>
+         <Time>7716</Time>
+      </QRS>
+      <QRS>
+         <Number>12</Number>
+         <Type>0</Type>
+         <Time>8360</Time>
+      </QRS>
+      <QRS>
+         <Number>13</Number>
+         <Type>0</Type>
+         <Time>9076</Time>
+      </QRS>
+      <QRS>
+         <Number>14</Number>
+         <Type>0</Type>
+         <Time>9840</Time>
+      </QRS>
+      <GlobalRR>719</GlobalRR>
+      <QTRGGR>248</QTRGGR>
+   </QRSTimesTypes>
+   <Waveform>
+      <WaveformType>Median</WaveformType>
+      <WaveformStartTime>0</WaveformStartTime>
+      <NumberofLeads>8</NumberofLeads>
+      <SampleType>CONTINUOUS_SAMPLES</SampleType>
+      <SampleBase>500</SampleBase>
+      <SampleExponent>0</SampleExponent>
+      <HighPassFilter>56</HighPassFilter>
+      <LowPassFilter>150</LowPassFilter>
+      <ACFilter>50</ACFilter>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>I</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>3963566331</LeadDataCRC32>
+         <WaveFormData>
+Xf9d/13/Xv9f/2H/aP9v/3f/gP+E/4T/hP+G/4f/iP+K/4v/i/+L/47/jv+P/4//kf+U
+/5X/lv+Y/6D/qP+v/7X/u//D/8T/xv/P/9H/0f/U/9f/3f/e/97/3v/e/97/3f/c/9v/
+2//b/9v/2//a/9r/2f/Z/9r/2v/e/+D/4P/h/+P/5P/k/+T/4//j/+P/5P/k/+P/4//k
+/+T/5P/k/+T/5P/j/+P/4//j/+P/4v/i/+L/4v/i/+L/4f/h/+L/4v/i/+L/4v/i/+T/
+4v/i/+L/4//j/+L/4v/i/+L/5P/k/+T/5P/k/+T/5P/k/+T/5P/j/+P/5P/k/+T/4//j
+/+P/4//j/+L/4v/j/+P/4v/i/+L/4v/i/+L/4f/h/+H/4f/h/+H/4f/i/+L/4v/i/+L/
+4v/i/+L/4f/h/+H/4P/g/+D/4P/g/+D/4P/g/9//3//g/+D/3//e/97/3//f/9//3//e
+/97/3v/e/97/3v/e/97/3v/e/+D/4P/g/+D/4f/j/+P/5f/o/+j/6P/r/+7/8f/v/+//
+7f/t/+//8f/2//n/+v/8//z//P8BAAMAAAD9//v//f8AAAEABQAFAAMABgAHAAsAFQAg
+ACcALgA0ADcAPAA8ADoAPABAAEEAQQBAAD0APwBHAFUAZwB7AJEAqgDFAOAA+QAXAUEB
+cQGfAdkBIQJ0AsUCCwNFA3QDdAOTA6EDqwO4A7oDwQOmA2oDAgOiAi4C0gGJAUcBDAHc
+AK0AfABLACQAAgDq/9//2f/O/8L/tv+u/6f/pv+e/5r/lf+T/4z/h/+F/4T/gP9//3z/
+ef91/3T/dP9y/3H/cP9u/2v/av9q/2b/ZP9k/2L/X/9f/1//Xf9b/1r/WP9V/1P/Uf9O
+/07/TP9J/0f/R/9E/0D/Pv89/zr/N/81/zP/MP8s/yj/JP8k/yH/Hv8e/x7/Hf8d/x3/
+G/8b/x3/H/8f/yf/LP8w/zT/N/87/0D/RP9K/1D/WP9f/2P/af9w/3n/gf+I/5H/mf+k
+/63/tP+8/8D/yP/K/83/0f/W/9r/2//e/97/3//g/+H/4f/h/+P/4//j/+P/4v/h/+H/
+4f/h/+H/4P/f/9//4P/g/97/3v/e/97/3v/f/9//3//f/97/3v/f/9//3v/e/97/3//f
+/9//3//f/9//3//f/9//3//g/+D/4P/g/+D/4P/e/97/3//g/+D/3//f/9//3//f/97/
+3v/f/9//4P/g/9//3v/e/97/3v/e/97/3v/f/9//3//f/9//3//e/97/3v/d/93/3//f
+/97/3v/d/93/2//b/9v/3f/d/93/3f/d/93/3P/b/9v/3P/d/93/3f/d/9z/3P/d/93/
+2v/Y/9j/2f/Z/9n/2P/X/9f/1//Y/9j/2P/Y/9j/2P/Y/9j/2P/Y/9j/1//X/9f/1//X
+/9f/1f/V/9b/1//Z/9n/2P/Y/9n/2/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>II</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>4231997485</LeadDataCRC32>
+         <WaveFormData>
+xP/E/8T/xf/G/8f/x//H/8f/x//H/8f/x//G/8b/xv/H/8f/xv/G/8f/yP/I/8j/x//H
+/8f/x//H/8X/xf/F/8X/xf/D/8P/xf/I/8r/zP/N/8//z//S/9P/0//T/9T/1P/U/9X/
+1f/V/9b/1//Y/9n/2f/Z/9n/2v/d/+D/4P/f/9//3//f/9//3//i/+P/4//j/+P/4//j
+/+P/4v/i/+H/4f/h/+H/4f/h/+H/4f/h/+H/4f/h/+H/4f/f/97/3f/d/93/3P/c/9z/
+3P/b/9v/3P/c/9v/2v/a/9n/2f/Z/9j/2P/Y/9j/2P/Y/9f/1v/W/9f/1//X/9f/1v/W
+/9f/1//X/9f/1//X/9f/1//X/9f/1//Y/9j/2P/Y/9j/2P/Y/9j/2P/X/9f/1//X/9f/
+1//X/9f/1//X/9f/1//X/9f/1//W/9b/1//X/9f/1//W/9b/1v/X/9f/1//X/9b/1v/W
+/9b/1v/X/9f/1//W/9b/2P/W/9b/1v/W/9b/2P/Z/9r/2//d/93/3v/j/+r/7//v//D/
+9P/1//b/+f/8//3//f/7//v///8DAAMA/f/2//v///8AAAQABQAFAAUABwALABMAGwAg
+ACgAMAA3ADgAOgBCAEoAUwBcAGIAZQBnAGwAdAB+AIoAnQCxAMAA0gDqAAUBKAFYAYkB
+wgEBAkACbQJ3AoACmgK4AsgC0wLXAs8CzwLlAu4C4AKrAl4CCwKcAUAB5gCcAGcARgAr
+AAIA7P/j/9z/1v/R/8z/xv/A/7v/uP+1/7P/sP+t/63/qv+p/6n/qP+o/6j/qP+o/6j/
+qP+n/6f/p/+n/6j/qP+q/6v/q/+r/6z/rP+s/63/r/+w/7D/sf+z/7P/s/+z/7T/tf+3
+/7n/uv+6/7r/uv+6/7r/u/+9/73/vf+9/73/vf++/77/vv++/77/vv++/77/vv+9/7v/
+uf+5/7n/uf+5/7n/t/+1/7T/tP+y/7H/sf+w/6//r/+v/6//sP+w/7D/sf+z/7T/tv+5
+/7z/vv/B/8P/xv/J/8z/z//S/9X/2f/b/93/3v/g/+L/4v/i/+X/5v/m/+b/5v/n/+f/
+5//n/+b/5v/m/+b/5v/m/+b/5v/l/+X/5f/l/+b/5v/m/+f/5//n/+f/5//n/+f/5//n
+/+f/5//n/+f/5//n/+f/5//n/+f/5//n/+f/5//n/+f/5v/m/+f/5//m/+X/5f/l/+X/
+5f/m/+b/5v/m/+X/5P/j/+H/4f/h/+H/4f/h/+H/4P/f/97/3v/e/97/3v/c/9v/2//b
+/9r/2v/a/9r/2v/a/9r/2v/a/9r/2v/a/9n/2P/Y/9j/2P/Y/9j/1//W/9b/1//X/9f/
+1//X/9f/1//X/9f/2P/Y/9f/1//X/9j/2P/X/9b/1v/W/9b/1f/V/9X/1f/V/9X/1P/U
+/9T/1P/U/9X/1v/W/9b/1v/W/9b/1v8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V1</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>3626555423</LeadDataCRC32>
+         <WaveFormData>
+0QDNAMoAyADGAMQAxADCALoAugC9AL0AugC6ALoAugC5ALkAuQC4ALUAsQCwAK4ArQCr
+AKoApwCkAKIAmQCJAHoAawBcAFAARQA6ADEAKQAjAB0AFwAUABMAEwAMAAsACgAKAAsA
+DAAOAAsADQANAAwACgAJAAkACgALAAwADAAMAAwADAAMAAwADAAKAAoACQAIAAcABwAH
+AAcABwAHAAcABgAGAAYABwAHAAcABwAHAAcABwAHAAcABwAHAAcACAAIAAgACAAIAAgA
+CAAIAAgACAAIAAgACAAIAAgACAAIAAcABwAIAAgABwAGAAYABgAHAAcABgAGAAYABgAG
+AAYABgAGAAYABgAGAAYABgAGAAYABQAFAAUABQAFAAUABQAFAAUABQAEAAMAAgACAAIA
+AgADAAMAAgACAAIAAQABAAEAAQABAAEAAQABAAEAAQD/////AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAQABAAEAAAAAAAEAAQACAAIABAAEAAUABgAHAAkACwAMAA4A
+DgAOAA8AEAAQAA0ABgAEAAQAAgAAAP7//P/6//z///8AAAAA/P/8//v/9f/s/+b/4//j
+/+j/7P/7/w0AGQA1AGgAkwDEAPkAMAFlAagB5wEZAlICdwKEAnsCaAIsAvMBvwFoAQsB
+kQA5AO7/Yv+z/t/9QP3E/FT8Gfzo+7X7jPtw+1z7gfvL+xb8hvwD/Zr9Gf5m/qj+5P4d
+/1j/kv/C/+X//P8KABUAGwAkAC8AOAA9AEQASwBRAFcAXwBkAGgAbQBwAHUAdwB6AHwA
+fwCDAIUAhwCKAI0AjgCPAJQAlwCZAJsAnQCeAKIApACmAKYAqwCsALAAtAC4ALsAvgDC
+AMUAyADNANQA2QDdAOQA6gDwAPcA/wAEAQoBEgEZASQBLAE1AT8BRwFQAVsBZQFuAXgB
+ggGKAZIBlwGfAaQBoQGcAaABoAGgAZ4BmQGVAY8BhwF9AXEBZQFXAUkBOAElARQB/wDp
+ANMAvwCsAJkAhwB3AGgAWwBPAEEANwAtACYAHwAZABIADQAIAAQAAgACAAIAAgACAAEA
+AAAAAAAAAAAAAAAAAQABAAMAAwADAAMAAwADAAMAAwADAAUABQAFAAUABQAGAAYABgAG
+AAcACAAIAAgACAAIAAgACAAIAAkACQAKAAoACgAKAAoACwALAAsACwALAAoACgALAAsA
+CwAKAAoACgAKAAoACgAKAAoACgAKAAoACgAKAAgACAAJAAkACQAJAAgACAAIAAgABwAH
+AAcABwAGAAYABwAHAAYABgAGAAUAAwACAAIAAgACAAIAAgACAAIAAgACAAMAAwACAAIA
+AwAEAAQABAADAAMABAAEAAQABAADAAMAAwACAAAAAAAAAAAA////////////////////
+////////////////////AAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V2</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>2552054303</LeadDataCRC32>
+         <WaveFormData>
+ggCCAIUAigCPAJsAiwCEAIMAgwCCAHoAaQBjAGwAaQBdAGMAVgBJAD0ARQBLAFQAWwBk
+AG4AdQCAAIoAjgCMAIwAiwCBAHIAYwBUAEYAOgAvACUAGgAQAAgAAwD///////8CAAIA
+BgD6//j/+P/8//7//v///wAAAAABAAIAAgAAAAMAAwADAAMABQAFAAQAAQAAAAAAAAAA
+AP/////+//7//f/9//3//f/9//3//f/9//3//f/+//7//v/+///////+//7//v//////
+AAAAAAAAAAAAAAAAAAAAAAEAAQABAAAAAAAAAAEAAQABAAAA///+//3//f/8//z//P/8
+//v/+v/6//r/+v/5//n/+f/5//j/+P/4//j/9//2//b/9v/1//P/8//z//P/8//z//L/
+8v/x//H/8f/w//D/8P/w//D/8P/x//H/8f/x//D/8P/v/+//8P/w//D/8P/v/+//7//v
+/+//8P/w/+//7//v/+//7//w//D/8P/w//D/8P/x//P/9f/2//b/9//5//7/AQD+//3/
+/P/6//z///8CAAIA/v/+//7//v/////////8//z//P8AAAIAAAD///z/9//t/+v/6//s
+//H/+P8FABQAIgA2AF0AgwCqAM8A9gAaAToBXgGXAdUBEwJTAo0CxQL8AkMDnQPjAzcE
+4gSzBZUGZQcWB30GuwXNBDQDOQFe/+f9vvxY/Bz8evx2/H/85vxq/dn9Qv5z/p7+yP76
+/jf/aP+M/6b/uf++/7v/uP+6/7//xf/K/9H/0v/U/9f/2//c/93/3//i/+b/6P/o/+j/
+6v/r/+3/7//x//H/8v/z//T/9f/3//n/+v/7//7///8AAAIABQAFAAgACgASABUAGQAb
+AB8AIQAkACcAKgAuADIANgA9AEMASQBOAFUAXQBlAG4AeACBAIwAlwClALIAvwDNAN0A
+6wD7AAwBHwEwAUMBVQFlAW4BfwGMAZsBngGjAagBrAGsAagBoAGWAYgBeQFlAVQBQgEy
+ASEBDgH2AN8AyQCyAKEAjwB7AGgAWwBLAD4AMQAnAB0AEwAMAAYAAQD7//n/9f/x/+//
+7//v/+//7//v/+//7//v/+//8P/w//H/8//z//P/8//0//T/9v/2//f/+P/5//r/+//8
+//3//f///wAAAQABAAIAAwAEAAQABAAEAAUABgAHAAgACAAIAAgACAAJAAkACQAJAAkA
+CQAJAAgACAAIAAgACAAIAAcABwAHAAcABgAGAAUABQAEAAQAAwADAAIAAgABAAEAAAD/
+/////v/9//3//P/8//z//P/6//r/+f/4//f/9v/2//b/9v/2//b/9v/2//X/9f/1//X/
+9f/1//X/9P/0//P/8v/y//L/8v/y//L/8v/x//D/8P/w/+//7v/u/+7/7v/u/+7/7v/s
+/+z/7f/t/+3/7f/t/+7/7//v//D/8P8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V3</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>566896263</LeadDataCRC32>
+         <WaveFormData>
+5//m/+b/5//n/+f/5//m/+b/5//q//D/8P/x//L/8v/y//n/+f/6/wIABgANAA0ACwAJ
+AAcABgAEAAMAAwADAAEAAAAAAAUABQAFAAkABwAHAAgACAAIAAQAAQABAAcACAAIAAgA
+CAAIAAYABAADAAMAAwAFAAUABQAFAAUABAAEAAMAAgACAAEAAQABAAEAAAAAAAEAAQD/
+//////////////////////////7//v/9//3//P/8//z//P/8//z//P/9//7///8AAAAA
+AAAAAAAAAAD////////////////8//z//P/7//r/+f/4//j/+P/2//b/9f/1//X/9f/1
+//T/8//z//P/8//y//H/8P/u/+7/7//v/+//7v/u/+7/7v/t/+3/7P/s/+z/6//r/+v/
+6//r/+v/6f/p/+n/6f/p/+n/6f/p/+n/6f/o/+j/6f/p/+n/6f/p/+n/6f/p/+n/6v/q
+/+r/6v/q/+n/6f/p/+n/6f/p/+n/6v/q/+r/6v/r/+z/7v/v//D/8f/z//f/+P/4//j/
+9//2//b/+//+/wAA/f/9//7//v8CAAIAAQD+//3//f8AAAMAAwACAP3/+P/3//f//P8B
+AA0AFwAjADIAPQBQAGwAiACjALsA1gDtAAQBIQFMAX0BrgHlAR0CRQJ0AqwC9AJRA8AD
+UgTGBIwFOgZWBj4G6gWGBQAFLQQ5A1ICjgHzAJMAWwD//2//T/98/4z/l/+D/3D/aP9s
+/4P/kf+s/8n/0f/O/8b/v/+4/7T/sf+x/7D/sP+w/6//r/+t/6z/qv+q/6n/qP+n/6f/
+p/+m/6X/pf+k/6L/of+f/5//n/+e/53/nP+Y/5f/lv+U/5T/k/+S/5H/kf+N/43/jv+O
+/43/jf+N/43/jP+L/4v/iP+I/4n/iv+K/4z/jP+N/5H/lf+W/5j/m/+d/6L/qP+r/6//
+tf+7/8H/yP/P/9j/4P/q//P//P8HABEAGgAkAC0ANQA+AEcASwBOAFIAUgBTAFMAUwBS
+AFEATwBOAEoARQBBADsANgAxAC0AKQAmACMAIAAcABgAFAAQAA0ACQAHAAcABAADAAEA
+AAD+//7//P/8//v/+//7//v/+//7//r/+v/6//r/+v/6//v/+//7//v/+//7//z//P/8
+//3/////////////////////////AQABAAIAAgACAAIAAgABAAEAAgADAAMAAgACAAIA
+AQAAAP/////////////////////+//7//f/9//z//P/8//z/+//7//n/+P/4//f/9//3
+//f/9f/1//T/8//z//L/8v/y//L/8P/v/+7/7v/u/+7/7f/s/+z/7P/s/+z/6//q/+r/
+6v/r/+v/6//r/+v/6//r/+v/6v/o/+j/6f/p/+n/6f/p/+n/6P/n/+f/5//m/+b/5v/m
+/+b/5v/m/+b/5v/l/+X/5f/m/+f/5/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V4</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>1122529553</LeadDataCRC32>
+         <WaveFormData>
+HP8f/yP/J/8r/yn/KP8m/yb/Mv9E/0v/TP9Q/1H/U/9X/1j/Wv9d/1//YP9i/2T/Zf9l
+/2f/av9r/2z/cP9y/3b/ev9//4n/lf+e/6f/sv+6/7//yP/Q/9b/2//l/+v/6//o/+j/
+6P/o/+n/7P/v/+//7//v/+//7//x//L/8v/y//L/7//t/+3/7f/t/+3/7//x//H/8f/x
+//H/8v/z//T/9f/1//X/9v/2//b/9v/2//f/9//1//X/9f/1//X/9f/1//b/9v/2//X/
+9P/z//L/8v/z//P/8v/x//H/8f/x//H/8P/v/+//7//v/+3/7f/t/+3/7f/t/+3/7P/s
+/+v/6//r/+z/7P/s/+z/6//r/+v/6//r/+v/6//q/+r/6v/q/+r/6v/p/+n/6f/p/+n/
+6P/o/+j/5//m/+b/5//n/+f/5//o/+j/5//n/+f/5//n/+f/6P/o/+j/6P/n/+f/5//n
+/+f/6P/o/+b/5v/m/+b/5v/n/+f/5//n/+f/6P/o/+n/6//r/+z/7f/v//P/9f/1//X/
+9f/0//T/9//7//z//P/8//z//P8AAAEAAQD9//z//P8AAAQABAABAAAA/v/+/wMACwAU
+ACEAKwA2AEIATABaAG4AhACXAKcAtgDEANAA4wABASMBRgFsAZEBsAHOAe4BGgJWApsC
++gJVA9IDSASKBOEETgWeBewF6AX3Bf8FCwYgBiwGQQYBBqEFSQXqBGgEnwPBAuwBIwGm
+AIkAegBSAEQAQQAyABwACAD1/+T/1f/H/7r/r/+k/5v/kv+L/4T/fv95/3f/c/9t/2r/
+Z/9j/2D/Xf9Z/1X/U/9Q/07/S/9I/0P/Qv9A/z3/O/85/zf/Mv8v/yz/KP8d/xn/FP8R
+/w7/Cv8F/wL//f73/vP+7v7o/uP+3/7b/tf+0v7M/sj+wv69/rv+t/61/rX+sf6u/q7+
+rf6s/qz+qv6s/qz+rP6v/rL+sv62/rf+uv6+/sP+yP7M/tH+2v7h/uf+8P77/gT/Ef8d
+/yv/Ov9H/1X/ZP9x/3//jf+b/6f/tP/A/8n/0//b/+P/6v/u//D/8P/y//b/9v/3//f/
++P/4//j/+P/4//j/+P/4//j/9//3//f/9//3//j/+P/4//j/+P/4//j/+P/4//j/+P/5
+//r/+v/6//n/+f/5//n/+f/5//n/+f/6//r/+v/5//n/+f/5//f/9//3//b/9v/2//X/
+9P/0//P/8//z//P/8//z//H/8f/x//H/8f/w//D/8P/v/+//7//t/+3/7f/t/+z/7P/s
+/+z/6f/p/+n/6f/p/+j/5//n/+f/5//n/+f/5v/m/+b/5v/m/+b/5v/m/+b/5v/l/+X/
+5//p/+n/6f/p/+n/6P/o/+f/5v/m/+b/5v/n/+j/6P/o/+j/6P/o/+f/5//n/+b/5v/m
+/+b/5v/m/+b/5v/m/+X/5P/k/+T/5P8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V5</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>34021880</LeadDataCRC32>
+         <WaveFormData>
+Av8F/wr/Cv8K/xf/If8h/x7/GP8Y/yz/Of89/z//P/9B/0P/Rf9H/0n/Tf9R/1L/VP9W
+/1j/Wv9a/1v/Xv9i/2T/aP9w/3//j/+b/6j/tP++/8X/z//W/9r/4v/n/+n/7v/s/+r/
+6v/r/+7/7//w//H/8f/z//P/8//y//L/8v/y//L/8P/w//H/8f/x//H/8//0//T/9v/0
+//T/9P/0//T/9P/1//X/9f/1//X/9f/1//X/9f/1//X/9f/1//b/9v/2//f/9//3//f/
+9//3//f/9//3//f/9v/2//T/9P/0//T/9P/0//P/8v/y//L/8//z//H/8f/x//L/8v/y
+//H/8P/w//D/8P/v/+//7//v/+//8P/w//D/8P/v/+//7//v/+7/7v/u/+7/7v/u/+7/
+7v/u/+7/7v/u/+7/7v/u/+7/7v/u/+7/7f/t/+3/7f/t/+3/7P/s/+z/7P/s/+v/6//r
+/+v/6//r/+v/6//r/+v/7P/s/+z/7P/s/+z/7P/s/+3/7//v//D/8P/y//T/9v/2//b/
+9v/2//b/+P/8//3//f/9//3//v8AAAEAAQAAAAAA/f8AAAIAAwADAAMAAwAFAAoAFAAd
+ACcAMgA8AEYATQBTAFoAYwBsAHQAdgB4AHgAgACOAJ4ArwDAANQA5QD2AAUBGAEzAVcB
+igHFAQcCTwKeAvMCYQPgA3wEEgWSBfgFNAagBgIHXAeFB2sHFAeZBvsF3wS1A64C2QFz
+ATkB7gChAGsASgAyABwACgD3/+f/1//K/7//r/+h/5j/jf+G/33/d/9w/2v/Zv9i/13/
+W/9X/1L/T/9L/0n/R/9E/0L/P/88/zr/Of81/zL/Lf8q/yf/Jv8j/yH/Hv8Y/xX/E/8O
+/wr/B/8E/wH//f75/vX+7/7p/uT+3/7b/tb+0f7M/sf+wv68/rf+sv6t/qj+o/6e/pr+
+l/6U/pD+jv6N/o3+jf6L/o/+k/6V/pb+l/6a/pr+nv6m/qz+s/66/sT+zP7W/uD+7f79
+/gz/Hf8s/z3/Tv9f/27/f/+M/5z/q/+4/8L/zP/T/9r/4f/o/+z/7f/x//L/9P/1//f/
+9//2//X/9f/2//b/9v/2//b/9v/1//X/9f/1//X/9f/1//b/9v/2//b/9v/1//X/9f/1
+//b/9v/2//b/9v/1//X/9f/1//X/9f/1//X/9v/3//f/9//3//f/9//3//f/9//2//b/
+9v/2//X/9f/1//X/9f/0//P/8v/y//L/8v/x//H/8f/x//D/7//v/+7/7v/u/+7/7v/u
+/+7/7f/t/+z/7P/s/+z/7f/t/+3/7f/s/+z/7P/r/+v/6//r/+v/6//s/+z/7P/r/+v/
+6//r/+z/7P/r/+v/6//r/+v/6//r/+r/6v/q/+r/6v/q/+r/6v/o/+j/6P/o/+n/6f/p
+/+j/6P/o/+j/6f/q/+r/6v/q/+v/6v8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>1200</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>600</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V6</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>3306169792</LeadDataCRC32>
+         <WaveFormData>
+Qf9G/03/Uf9U/1T/Uv9Q/07/V/9i/2f/a/9t/27/bv9u/3H/cv90/3b/eP95/3v/fP99
+/3//gP+B/4L/hP+G/4n/jP+Q/5z/pv+x/7n/wv/I/87/1P/Y/9//4v/i/+b/6P/p/+r/
+7f/v/+//8P/x//P/8//z//P/8//z//H/8f/x//H/8f/x//H/8f/x//H/8v/z//P/8v/y
+//P/9P/0//T/9P/0//T/9P/0//P/8//z//L/8v/y//L/8v/y//P/8//z//P/8v/y//L/
+8v/y//L/8v/y//L/8v/y//L/8v/x//D/8P/w//D/8P/w/+//7//v/+//7//v/+//7//v
+/+7/7f/t/+7/7v/u/+7/7v/u/+3/7f/t/+3/7f/t/+3/7f/t/+3/7f/s/+z/7P/s/+z/
+7P/s/+3/7f/s/+z/7P/s/+v/6//s/+z/6//r/+v/6//r/+v/6//s/+z/7P/s/+v/6//r
+/+v/6//r/+v/6//r/+v/6//s/+z/7P/s/+z/7P/s/+3/7//v/+//7//x//P/9f/1//X/
+9v/2//b/+P/5//v/+//7//z//f8AAAEAAQAAAP////8AAAIAAgADAAMAAwAEAAsAEgAb
+ACQALgA1ADkAPgBAAEQASABPAFAAUwBTAFAAUgBZAGMAbwB7AIoAmACiAK4AvADOAOoA
+DwE0AV0BjQHIAQcCWQKzAiQDowMTBGIEoQT3BEUFgAWmBZYFSgXyBHEE2QMqA4EC8AGN
+AUIB7QCYAF0AOAAWAAcA///z/+f/2f/P/8T/uv+w/6j/oP+a/5T/jf+H/4b/gv9//3v/
+ef92/3P/cP9u/2z/af9n/2f/Zf9j/2H/YP9d/1r/WP9W/1X/U/9R/0//Tf9K/0b/Q/9B
+/z//Pv86/zj/Nv8z/y//K/8n/yT/If8d/xr/F/8U/xD/DP8I/wT///78/vj+8/7x/u/+
+6/7o/ub+5v7l/uT+5P7n/uf+6f7q/ur+6/7v/vL+9f75/v3+B/8N/xT/Gv8h/yv/N/9C
+/07/Wf9m/3P/f/+L/5n/pf+v/7r/xv/O/9f/3f/i/+X/6f/t/+//9P/1//b/9//6//r/
++f/3//b/9v/3//f/9//2//b/9v/2//b/9v/2//b/9v/2//f/9//2//b/9v/1//X/9f/1
+//b/9v/2//b/9f/1//T/9P/0//T/9P/z//P/8//z//P/8//z//P/8v/y//L/8f/x//H/
+8f/w//D/8P/w//D/8P/w/+//7//u/+7/7v/t/+3/7v/u/+7/7f/t/+z/7P/s/+z/7P/s
+/+z/6//r/+v/6//r/+v/6//r/+v/6//r/+r/6f/p/+n/6f/q/+r/6v/r/+v/6//q/+r/
+6//t/+7/7v/u/+3/7f/s/+z/7P/s/+z/7P/s/+v/6//r/+r/6v/q/+r/6v/q/+r/6v/q
+/+v/6//r/+v/6//r/+v/6//r/+z/7f8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+         </WaveFormData>
+      </LeadData>
+   </Waveform>
+   <Waveform>
+      <WaveformType>Rhythm</WaveformType>
+      <WaveformStartTime>0</WaveformStartTime>
+      <NumberofLeads>8</NumberofLeads>
+      <SampleType>CONTINUOUS_SAMPLES</SampleType>
+      <SampleBase>500</SampleBase>
+      <SampleExponent>0</SampleExponent>
+      <HighPassFilter>56</HighPassFilter>
+      <LowPassFilter>150</LowPassFilter>
+      <ACFilter>50</ACFilter>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>I</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>1271524336</LeadDataCRC32>
+         <WaveFormData>
+6//p/+j/5v/i/+X/6P/n/+f/6P/n/+j/6v/n/+b/6P/q/+f/5f/n/+b/5f/j/+T/5P/m
+/+f/4//h/+b/7//q/+b/6f/o/+b/5//l/+X/6P/n/+f/6P/m/+X/4//j/+X/5//n/+f/
+5v/o/+j/7f/q/+b/5f/j/+P/5//q/+v/6f/m/+b/6P/n/+X/5v/l/+X/5f/k/+b/5//o
+/+f/5v/m/+X/5f/m/+f/5v/l/+X/5v/i/9z/5//y/+j/4P/j/+b/4//h/+L/6f/o/+j/
+6P/j/+H/5P/r/+z/5v/l/+f/5//k/+T/5f/m/+T/5f/n/+j/6P/m/+X/5P/l/+b/5//l
+/+X/5v/n/+X/5f/n/+f/5f/k/+L/4P/m/+n/5f/k/+b/5v/k/+P/4f/g/9//3P/f/+b/
+5//j/+D/4f/j/+X/4//j/+L/4v/l/+v/7f/r/+v/7v/t/+3/7v/v/+7/7v/v//D/7//y
+//L/9P/4//r//P/7//n/9v/4//3//P/8//3//v/9//v/+/8AAAUACwAWAB4AJQAqAC4A
+NQA5ADsAPwBFAE4AUQBMAE0ATwBaAGgAcgCFAKMAugDOAN8A+QAeATsBXQGOAcQB+wE+
+AoACxAIKA0QDbQOSA6sDtgPBA90D9QP/A+sDvQODAyEDqAI7AuEBmQFWARwB6QCyAHYA
+RwAfAAIA5v/U/9D/yP+9/7b/rv+n/5//m/+V/4z/h/+G/4T/ff97/37/e/96/3f/c/9x
+/23/aP9t/23/bf9q/2P/Z/9q/2b/Yf9e/17/Xv9c/1r/V/9S/1D/UP9P/07/T/9O/0v/
+Sf9G/0L/Pf87/zn/N/80/zH/L/8r/yr/Jv8j/yX/IP8Z/xn/Ff8S/xP/EP8L/wv/D/8K
+/wn/Dv8P/w//Dv8M/w3/Ff8e/yP/Jf8r/zL/OP89/0f/Uv9X/17/Z/9t/3f/hP+R/5v/
+pP+t/7T/u//H/8//0P/S/93/5v/k/+b/6f/q/+r/6P/r/+r/5//p/+z/7f/p/+f/6v/m
+/+f/5v/k/+b/5f/j/+H/4v/g/9z/2//d/9//5P/k/+T/4P/f/+L/4v/i/+L/4//j/+H/
+4P/f/93/3v/f/97/4v/l/+L/3//i/+P/4f/g/+D/4P/h/+H/3v/e/+L/4f/e/97/5f/i
+/+H/4f/g/+L/3//e/93/3f/d/9v/2f/g/9//4f/i/93/3f/g/97/2//d/+D/4//j/+D/
+3f/f/+H/3v/c/9z/3f/f/93/3//h/+H/3v/c/97/4P/g/97/2//b/9//4//h/+D/4P/g
+/+D/3v/e/93/2//b/9//4v/e/9v/2//j/+L/3v/d/93/3v/b/9z/4//l/+H/3f/d/97/
+3f/f/9z/3P/e/9v/2v/b/9//4P/c/9v/2//d/97/3v/Z/9f/2//b/9z/3P/c/93/3f/Z
+/9j/2f/b/97/3f/Z/9b/1P/f/+H/2f/Y/97/4P/j/+T/5v/n/+f/7P/x//L/7//s/+v/
+7P/u//L/9v/3//n/+//5//n//v////r/9//5//f/9f/5//7/AAD//////f8BAAwAGAAh
+ACkAMwA2ADYANQA0ADwAPAA7ADkAOwA4ADYAPwBMAF4AdACJAKIAvADUAOoACAEwAWMB
+mwHZASQCcgLEAg0DSAOCA7MD2wP0AwUEGQQrBDYEJATgA4UDGgOoAjEC1AGLAUABAwHV
+AKMAaQA4ABUA9v/h/9n/0P/G/7z/tP+u/6b/mv+W/5P/if+D/4H/gf9//3n/ev92/2//
+b/9y/3T/cP9u/2z/av9m/2b/Zf9j/1//YP9d/1r/Wf9U/1b/Wf9a/1X/T/9R/0z/R/9I
+/0j/R/9I/0j/RP88/zj/O/88/zP/L/8w/y3/Kf8k/x7/HP8f/yD/Hv8a/xf/Fv8T/xD/
+D/8O/w3/Df8R/xD/Df8M/xL/Gv8d/x3/IP8k/y3/OP89/0T/S/9Q/1r/ZP9s/3T/ff+I
+/5H/m/+j/6r/tf+8/8H/yP/P/9j/3v/f/9z/2//l/+z/6//o/+f/6f/w//L/7v/s/+7/
+7//r/+f/5//s/+//7P/q/+j/5v/k/+b/5//m/+f/5f/k/+X/5f/j/+L/4v/f/+H/4//l
+/+r/7//u/+v/5P/f/+H/5//p/+r/6v/m/+L/3f/e/+X/7f/v/+z/6v/r/+r/5f/g/+L/
+6v/t/+//7v/t/+z/6v/r/+7/7P/n/+f/6//s/+v/6v/r/+z/5//n/+r/6f/s/+7/6f/n
+/+n/6v/n/+b/5f/p/+3/7P/r/+j/5f/q//D/6P/j/+b/6P/s//H/7v/t/+7/7f/s/+r/
+6v/r/+n/6//v/+//7f/u//D/8P/y/+//7v/x//b/9v/x//H/8v/v//T/9P/w//D/8//5
+//n/9v/1//f/9//3//r/+v/1//H/8f/0//b/9f/3//T/9P/2//X/8v/1//X/9//7//j/
+9//5//r/+P/2//X/8//1//T/8f/x//X/9f/5//n/+f/8//r/9f/5/////////wIAAgAA
+AAEACAAOAA4ABQAAAAsADAALABAAFQAcABsAGgAcAB0AHAAWABEAEQAQABEAFgAZABwA
+HAAXABkAIQAtADcAOwBCAEkASQBIAEMAQgBHAEkARABCAEEAOgA6AEQATgBeAG4AfgCW
+AKsAvQDXAPAAFwFMAYoB0gEbAm0CxQIKA0ADewOnA8AD3gP0A+8D6gPjA7YDZAP7AowC
+IQLPAZIBSwELAdkArQB5AEsAKgAPAPb/7P/l/9v/0f/N/8j/wP+6/7H/q/+o/6X/of+g
+/5z/lv+V/5b/lf+O/4r/jP+H/4b/if+H/4X/g/+C/4L/ff99/37/ev93/3j/d/92/3b/
+dv9y/2z/Z/9n/2r/bv9r/2f/Yf9e/2D/XP9X/1f/Vf9P/0z/TP9M/0z/Rv9A/z//Pv88
+/zn/Ov84/zT/M/8z/zP/NP81/zL/Nv82/zX/N/86/z7/Qv9H/03/Uf9X/17/Y/9r/3D/
+dv99/4b/jf+X/6L/qv+y/7n/vv/D/8r/zv/U/9j/3v/l/+n/6f/p/+v/6//p/+j/7v/w
+//H/7//u/+3/7f/q/+3/7P/l/+b/6P/q/+n/6v/r/+j/5//o/+f/5v/j/+P/5f/p/+f/
+5v/n/+X/4f/i/+X/5//m/+T/4//m/+X/5v/n/+f/6P/j/9//4P/l/+j/5f/j/+H/4//m
+/+X/5P/k/+H/4v/k/+X/5//l/+T/5P/j/+L/4P/j/+P/4f/i/9//3P/g/+H/4f/g/9//
+4f/h/+D/4P/h/+L/3f/g/+H/3v/e/97/3v/a/9n/2//b/9//3v/d/9//3//e/97/3v/c
+/9z/3P/b/9r/3P/d/9r/2v/d/93/2v/a/9n/2v/Z/9n/2v/a/9r/2//Y/9n/2v/a/9r/
+1//X/9j/2f/Z/9v/2//Z/9n/2f/a/9r/2//c/97/4v/l/+X/5P/l/+f/6//s/+j/5//o
+/+v/7P/x//X/9//5//v/+//8//z///////n/9//4//3////+//3///8AAAQACgASABkA
+IAAmACsALAAsACkAKQAqACsALAApACYAIwAmAC4ANQA+AEsAXABwAIUAmgCsAMMA7wAc
+AU4BjgHVASYCgALOAgcDOQNlA4QDnwOxA7oDwwO/A5kDVAP5Ao4CJwLOAYkBRwEMAdsA
+rgB8AEsAJgAHAPH/5P/g/9f/zf/G/8L/uv+1/63/qP+h/57/mf+U/5T/l/+S/5D/jv+N
+/4n/if+H/4X/hf+F/4P/f/97/3v/ff98/3j/df90/3X/df93/3P/bv9t/2n/Zf9l/2X/
+Yv9d/1z/XP9d/1z/Vv9T/1D/TP9L/0//Sv9D/0L/Pf86/zj/Nv8z/zT/Mf8u/zD/L/8s
+/yz/LP8u/zD/M/81/zT/Nv84/zf/Ov8+/0X/Sv9P/1b/XP9k/2v/cv96/4L/jP+R/5j/
+of+u/7j/w//N/9D/0v/W/9//4f/h/+b/5P/o//H/8f/u//H/8P/x//H/8P/v//D/7//u
+/+z/7f/r/+7/8P/u/+z/6//p/+j/5//n/+v/7f/r/+z/6f/p/+j/6v/p/+r/6f/s/+z/
+6v/n/+X/5P/l/+f/5//m/+z/7f/q/+j/6P/n/+X/4v/n/+3/7f/r/+v/6f/l/+n/5v/j
+/+f/5v/o/+r/6P/l/+f/5//m/+T/5v/m/+b/5v/n/+f/6f/o/+f/5f/k/+X/5f/l/+X/
+5f/m/+T/4v/i/+X/5v/m/+X/5f/k/+P/4f/g/93/3v/f/9//4v/i/+H/4//j/+P/4P/e
+/+T/6f/j/+H/4v/g/97/3v/g/+D/4P/i/+H/3//g/+L/4f/d/+D/4P/e/93/2//d/9//
+3v/b/9v/3P/c/9z/3v/e/9//4v/k/+L/4//m/+f/5v/l/+f/7P/s/+v/5//k/+X/6f/s
+//T/+f/5//r/+f/3//v////7//T/9P/2//X/+P////z/+//7////BgALABUAHwAoACwA
+LgAzADMALwAwADAANAA0ADQAMQAyADgARABUAGgAewCTAKoAvwDSAOsADwE/AXIBogHj
+ASgCcQK5AvcCKANPA3MDigOUA6kDxAPYA9cDrANlAw0DogIzAtUBkQFNAREB3wCrAHMA
+QwAiAAQA6f/a/9T/zP/D/7r/s/+s/6T/nf+Y/5H/jf+J/4f/hf+C/4D/f/97/3n/eP92
+/3T/d/91/3L/cP9t/27/bv9s/2b/Yf9g/2H/ZP9j/2D/YP9c/1j/WP9Z/1f/Vf9S/03/
+Tf9N/0j/R/9E/z//Of84/zr/PP85/zb/M/8u/yr/Kf8n/yT/JP8f/xv/HP8a/xr/G/8d
+/xz/Hv8h/xv/Gv8b/x3/Iv8n/y3/M/84/z7/Rf9N/1T/W/9j/23/df99/4b/k/+b/6H/
+qf+1/7z/wv/J/83/0f/W/9z/3//f/+T/5//m/+X/6P/r/+v/5v/m/+f/5//n/+b/5f/l
+/+P/4//k/+X/5v/l/+L/5//j/97/3P/j/+b/4//l/+X/5P/k/+P/4//k/+X/5v/o/+f/
+5P/l/+j/5v/j/+L/5P/l/+j/7P/r/+b/5v/o/+n/6P/p/+n/5//n/+n/6P/p/+j/5//p
+/+z/6v/p/+v/6v/p/+r/8f/x//D/8v/x//P/8v/v/+v/6v/s//T/9v/0//L/7//o/+T/
+4//m/+3/6//l/+f/7//8/wEA/v/4//j/+v/3//X/9f/1//T/9f/0//P/8v/y//D/8P/2
+//P/7//t/+//9P/0//L/8//z//H/8f/v/+3/7v/x//P/8//x//L/8//y//L/8P/r/+v/
+7v/v//P/9P/x//H/8P/w/+//7v/v//D/7P/s/+//7//u/+//7v/t/+r/5v/r/+r/5f/l
+/+b/8P/3//D/6//r/+v/6f/o/+j/6f/s/+v/6P/p/+3/8f/0//X/+P/5//r/9//0//X/
+9f/3//3/AAABAAMABAAEAAIAAwAEAAQA/v/+/wEAAQAEAAkACQAHAAkADgAWACEAKgAx
+ADcAOAA6ADoAOwA+ADsAOgBCAEMAOwA6AEAASwBeAHEAhQCbAK8AwQDWAPMADwE6AXYB
+vQEOAk8ClwLlAioDYAOIA68DyAPYA+UD5wPvA/ID1AOaAzcDuQJAAt4BkwFRASAB9AC7
+AHsARwAiAAMA8P/o/+L/0//D/63/kv+S/6f/xv/F/7D/o/+d/5L/h/+H/47/mP+W/47/
+h/+D/3//ff97/4D/f/94/3f/b/9k/23/cf9r/2j/aP9w/3P/a/9l/2L/Y/9h/2L/X/9d
+/1v/WP9S/03/Sf9I/0f/R/9D/z7/Ov86/zr/M/8t/y3/Lf8p/yX/H/8W/xD/E/8e/x//
+HP8W/xX/Ev8V/xn/I/8l/x3/Hf8o/yv/J/8x/0D/Sv9M/0//Vv9g/2z/cv94/3//iP+Q
+/5z/qf+z/7n/vP/E/87/1P/W/9n/3f/f/+D/4f/h/+D/3//e/+L/6//p/+T/4P/d/97/
+4v/i/9//3f/h/+D/3v/Z/9T/2P/e/9z/1//Y/9v/2f/J/8X/0//e/97/3v/d/9//1//Q
+/9b/2v/a/9j/2f/d/97/4P/h/+H/4f/b/9j/2v/d/93/3f/a/9D/zv/Z/+L/4P/j/9//
+3v/d/9f/1v/T/9n/2v/c/9r/0//T/9b/2v/e/97/2f/O/8//1f/a/93/3f/Z/9n/1v/V
+/9X/1f/X/9j/1//S/87/1f/b/9n/1//X/8//yf/K/9X/2v/X/9j/2f/U/9T/2P/V/9H/
+0P/K/8L/yf/W/9n/2P/S/9P/0//S/9P/1P/O/8f/wv/G/8//1f/S/8z/zf/Y/9T/zP/L
+/8z/zf/P/8//0//U/9T/1v/V/9P/1P/T/9T/2//j/+H/3v/c/9z/2f/Y/97/4v/m/+n/
+7P/v//T/8v/u/+n/4//g/+T/7P/3//j/9f/y//H/8v/6/wYAEgAYACEAKAArACoAJwAn
+ACoALgAuAC0ALAAsADIAOABGAFgAaQCAAJkAuADZAO4ACwE2AWkBngHeAS4CewLMAhAD
+SAN4A6ADxAPXA+cD/gMUBBwE/AO3A2ED7QJ2AgwCuwFzATEB/gDMAJQAXgA0ABIA9v/l
+/93/1//P/8f/wf+3/6v/pv+n/6D/lv+P/5H/jv+J/4n/hf+F/4P/gP97/3T/cf93/33/
+eP90/3L/cf9t/2v/av9p/2n/aP9n/2X/Yf9c/1n/Wf9X/1f/Wv9W/1L/U/9P/0r/Rv9F
+/0b/Qv8//z7/Pf88/zj/NP8v/y3/Kv8o/yb/Jv8j/yD/Hv8c/x3/Gv8Z/xj/Gf8c/xv/
+Hf8g/yT/Jv8n/zD/OP86/0b/T/9Q/1b/YP9r/3T/e/+C/4n/mf+i/6X/r/+8/8L/x//P
+/9b/3P/h/+T/6P/s/+3/7f/v//L/8v/z//P/9P/1//T/9P/y//L/8f/w/+//8f/y//L/
+8P/v/+z/6//s/+7/7//u/+7/7v/v//T/8P/v//D/7f/q/+7/9P/0//L/8v/v/+//8f/z
+//P/8//x//D/9v/0//H/8//y//L/8v/y//H/7//t/+3/9f/1//H/8f/y//X/8v/0//L/
+8f/x//H/8f/v/+7/7v/x//P/8f/x/+//6//u//L/8P/u/+3/7P/t/+3/6v/p/+r/6v/q
+/+3/6//o/+n/8P/s/+n/6v/o/+n/6v/q/+j/5//l/+T/6f/r/+f/5f/m/+b/5//p/+f/
+4v/h/+H/5v/o/+b/5//m/+X/5f/i/+P/5P/k/+L/4v/i/+L/5v/l/+D/3f/f/+b/5v/f
+/97/4P/k/+f/5f/i/+L/4v/i/+H/4P/g/+H/4v/k/+P/3//c/97/5f/n/+L/4v/k/+L/
+3//g/+D/3//h/+L/4P/i/+P/4v/j/+b/6P/s//D/8P/x//D/8v/t/+r/7//z//b/+//8
+//z//v/9//7/AAD///3/+v/4//b/+P/9////AQD+/wAABQAPABoAIwApAC8ALgAuADAA
+LwAzADoAOAA3ADkANwAzADcAQQBNAF4AcACJAKIAuQDRAOoACwE4AW4BpAHoATcCiwLc
+AhwDWQOMA7ED0APmA/gDBgQUBBQE4wORAy4DtgI9At8BmAFRARQB3wCsAHIAQAAaAPv/
+4v/U/83/x/+//7b/rv+l/5//mP+R/43/iP9+/3j/hP+G/3z/eP93/3X/b/9w/3H/cP9v
+/23/av9n/2T/Y/9h/2P/Zf9l/2L/X/9h/1//Wv9V/1D/Uv9V/1T/UP9Q/03/SP9H/0T/
+Qv8//zz/PP84/zf/Nv8z/zD/K/8o/yb/IP8j/yP/H/8c/xn/F/8R/xD/GP8X/xX/Ff8U
+/xb/F/8c/yD/If8l/yr/LP8y/zv/Qv9J/1P/W/9h/2r/c/99/4b/j/+X/6L/q/+y/7n/
+wf/J/8//1P/Z/9v/3v/e/+b/6//n/+b/5//o/+b/6f/o/+f/6f/p/+n/6P/m/+X/5//k
+/+P/5P/j/9//3f/c/9z/3v/i/+H/3v/f/9//3f/b/9v/3f/d/+T/4//f/+D/4f/f/9//
+3//d/97/3//e/97/3//d/9v/3P/b/9r/3v/f/93/3P/f/97/3f/c/93/3f/c/93/3f/b
+/9z/2//b/9r/2f/Y/9b/2P/Z/9z/3v/c/9n/1//Y/9v/2v/b/9z/2f/X/9b/1//Z/9n/
+2P/a/9n/1f/T/9z/1//R/9L/2P/Z/9j/2P/X/9j/1v/W/9b/2P/W/9T/1f/Y/9f/1//Y
+/9j/1v/W/9f/2v/g/+L/4f/i/+T/6P/s/+3/6v/n/+j/6f/q/+3/8//2//X/8//2//v/
++//4//X/8//0//X/+f/6//X/+P/+//3/AgANABgAIAAmAC4AMQAzADMAMAAxADcAOQA6
+ADgANAA1ADoARQBXAGcAfACWALcA1ADvAAwBMgFmAZwB1QEgAnACvQICA0EDdwOgA8QD
+2wPoA/wDGAQjBAkEyAN1AwYDiwIYAsQBewEyAfsAygCSAFUAKAAIAOz/2P/R/8f/u/+y
+/6//p/+g/5j/kv+L/4X/gf9//3z/ev94/3f/c/9x/2//bf9q/2b/Zv9l/2L/Yf9l/2j/
+Yf9b/1r/W/9b/1v/Wv9X/1T/VP9P/03/Tf9G/z//Rv9N/0f/Qv9B/zz/N/82/zb/L/8t
+/yv/K/8n/yX/Iv8c/xr/Gf8W/xX/Ff8U/xH/Dv8M/wv/DP8L/wz/DP8O/w//Ef8V/xb/
+Gv8g/yX/Lf8y/zj/Q/9K/07/Uv9b/2b/cP97/4X/kP+b/6P/q/+w/7b/vP/B/8b/zf/R
+/9T/1v/a/9v/2//c/97/4P/g/+H/3//g/+H/3//f/9//3P/d/93/2v/Z/9z/4//i/97/
+2//a/+D/4P/d/9v/3P/c/93/3f/b/9r/2//e/93/2//c/97/3v/e/97/3v/f/97/3//e
+/93/3v/f/9//3//e/97/3//f/9//4P/g/9//3//f/9//4f/f/97/3f/d/9z/2//c/9r/
+2//e/9v/3P/d/9z/2//h/+T/3v/b/9n/2f/b/97/3P/c/97/3P/b/9v/2v/b/9v/2//Z
+/9n/2f/a/9n/1//X/9f/1v/X/9j/1f/W/9b/1f/U/9X/1f/W/9b/1//W/9f/0v/P/9X/
+1//T/9P/0//U/9b/2v/Z/9j/2f/Y/9j/3//i/+T/6f/o/+X/4//j/+T/6f/w//L/8f/y
+/+//8f/3//n/9v/x/+//8P/0//X/9f/z//L/+f/7//7/BwAUAB4AJwAsAC8AMgAyAC4A
+LwA0ADUANgA2ADEAMwA7AEcAXAByAIgAowC/ANkA8wASATcBawGjAeEBLgJ5AskCEANH
+A30DrgPUA+oD+gMTBCkENAQbBNQDgQMSA5ICGgLFAXoBLgH1AMUAjABQACIA///k/9D/
+xf+9/7f/sP+m/5r/k/+O/4n/g/99/3r/dv9y/3T/cf9v/23/bf9r/2j/Zv9n/2T/ZP9l
+/2P/YP9f/1z/WP9Z/1X/T/9P/1L/U/9T/1D/Tf9L/0n/Rf9C/0P/QP86/zj/Ov83/zL/
+L/8s/yr/KP8j/yP/IP8c/xv/F/8T/xD/C/8P/w7/Cf8I/wb/BP8D/wP/Af8A/wP/Bf8I
+/wr/C/8O/xH/Ff8c/yL/Kf81/zz/Qv9L/1T/W/9i/2v/dP9+/4n/k/+d/6T/qv+z/7r/
+v//F/8n/zf/R/9X/2f/b/9z/3P/f/9//3f/h/+L/4f/i/+H/3//f/+H/4v/k/+b/5P/j
+/+P/5v/n/+X/5v/n/+j/7v/u/+z/7f/u/+3/6v/p/+7/7v/u//L/8v/w//D/8//0//P/
+9f/1//f/9//0//f/9//2//P/9P/4//b/8f/0//n/9//1//X/8v/x//L/9f/1//L/8v/z
+//b/9v/1//T/8//1//n/9//0//H/8//0//P/9P/z//L/8P/y//f/9P/x//L/8v/v/+//
+8//0//L/8v/y//H/8v/y//L/8f/x//L/8f/v//D/8v/w//D/8P/v//L/8f/x//L/8P/v
+/+//7//y//D/7v/v/+//8P/x//L/8v/y//D/7v/z//H/8P/v/+z/6//s/+//8f/x//H/
+7v/q/+7/7//r/+3/8v/w/+3/8P/w//H/8f/u/+3/8f/x//H/8v/w//H/+P/6//r/AAAC
+AP3/+f8DAAQA//8DAAcACAAJAAwADAAOABAAEAANAA0ACQAJAAwADwAPABEAEQAOABAA
+HAAkAC0ANQA5AEAARQBEAEIAQwBFAEcARgBHAEQAQwBIAE0AWgBtAH8AlgCuAMUA3AD0
+ABQBPQF0Aa4B8AE9ApAC6AItA2UDnwPNA+8DCQQXBCEEMAQuBAAEsQNPA9kCYQL9AbIB
+aQEkAe0AuwCIAFMAKgAKAPL/5v/g/9b/zf/D/7z/sf+t/6v/of+Z/5X/kv+P/4v/iv+J
+/4b/g/9+/3n/dv92/33/ef91/3b/eP91/3L/b/9t/2v/av9p/2n/aP9m/2j/ZP9h/13/
+Wv9c/1z/V/9V/1T/Uv9P/0v/Rv9E/0T/Q/9A/z7/O/87/zb/Lv8x/zH/K/8n/yb/Jv8m
+/yj/Jf8h/xz/Hf8e/yH/JP8l/yT/Kf8t/y//MP80/z3/Rf9K/07/Vv9e/2b/cP93/33/
+iP+Q/5v/pP+t/7b/vf/E/8n/zf/V/9f/1//j/+7/7f/q/+v/6//q/+r/7//x/+//7v/v
+/+//7f/r/+r/7P/p/+j/6P/o/+v/7P/m/+T/5v/m/+b/5v/n/+f/5f/l/+j/5f/k/+T/
+5f/n/+b/5P/i/+P/5f/k/+T/5P/k/+f/5f/l/+j/5f/i/+P/4//i/+D/4v/j/+P/5P/j
+/+L/5P/k/+L/4P/f/+H/4v/e/+D/4v/h/+H/4P/f/+D/4f/h/9//3v/e/93/3v/c/97/
+3//c/9z/3P/e/97/3P/d/93/2//c/9v/2//e/97/3f/c/9r/2v/a/9r/2f/Y/9n/2//c
+/9r/1v/a/97/2P/Y/9r/2P/Z/9v/1//Y/9z/3f/e/97/3v/i/+L/3v/g/+P/4v/g/+D/
+6P/v/+z/6f/r/+n/6P/r//L/+P/2//f/+v/6//n/+f/7//v/9v/2//X/9//7//3/+v/3
+//n///8IABEAGQAeACMAKAAmACIAIwAjACkAMQAtACgAJwAlACkALgA5AEYAWQBvAIMA
+mQCwAMgA5gAPAUABeAG7AQgCWgKtAu0CIwNSA3wDnQO0A8ADwwPGA7wDhgMyA9ACZAL9
+Aa4BZwEmAesAtwCHAFQAKAAJAPL/3//V/8//xP+7/7b/q/+j/6b/nf+X/5T/kv+P/4r/
+if+G/4X/g/+A/3z/ev93/3n/ff98/3f/eP93/3X/c/9v/27/cP9w/2//bv9s/2j/Zv9l
+/2L/X/9g/13/Wv9a/1f/Vf9U/1L/UP9N/0v/R/9J/0n/RP8//z//O/85/zf/Nv80/zD/
+Lf8x/y3/LP8q/yf/J/8p/yn/KP8q/yz/Lv8y/zX/OP88/0D/R/9N/1X/W/9h/2j/b/92
+/3//h/+P/5f/o/+s/7D/tf+9/8b/y//O/9L/2P/c/97/5P/p/+X/4v/m/+z/7P/s/+3/
+6P/l/+b/5//p/+j/5v/o/+n/6f/n/+f/5//j/+P/5f/m/+X/5v/o/+j/6P/r/+j/5P/n
+/+f/5v/p/+f/5v/m/+X/5v/m/+b/5v/n/+n/6v/m/+T/5f/p/+j/5v/l/+X/6P/o/+X/
+4v/o/+v/6P/o/+j/5f/m/+n/6v/q/+n/5//l/+T/5//m/+X/6P/p/+n/5v/l/+b/6f/n
+/+T/5P/o/+b/5f/o/+n/6v/s/+P/4P/o/+n/5//n/+b/5f/j/+P/4//l/+P/6P/q/+X/
+5P/i/+H/4v/h/+H/4//k/+P/5P/i/+L/5P/k/+P/4//i/9//4//l/+L/3v/g/+b/4//h
+/+L/5P/i/+L/4//i/+L/4//m/+b/5//q/+z/7P/s//H/9P/z/+//7P/u//H/9P/5//n/
+9//5//v/+//9//3/+v/6//f/+///////AQABAPz///8GAAoAEQAcACMAKwAuAC8ANAA6
+ADkANAA2ADoAOwA6ADcAOQBAAE4AXQBvAIYAnQCzAMcA3gD+ACIBUQGEAb8B/wFDAo4C
+0wIJAzQDWAN7A4wDmQOzA80D2APGA4wDQAPaAmgCAAKxAW4BMAH5AMcAlABbAC4AEQD4
+/+T/2//T/8r/vv+4/7L/q/+m/6D/mf+U/5H/jf+J/4j/iP+G/4P/gP99/3v/ef92/3T/
+d/93/3T/cf9w/23/a/9p/2j/af9o/2f/Zv9m/2X/Yv9f/1z/Wf9Y/1j/Vf9S/1H/Uf9M
+/0j/Rf9D/z//P/88/zv/Of81/y//L/8u/yj/Jf8n/yL/H/8l/yH/Hf8c/xr/Gf8Z/xv/
+Iv8o/yb/Kv8r/y3/Mv85/zv/Qv9K/1D/Wf9h/2f/cP97/4T/jP+U/5//p/+w/7r/wv/F
+/83/0//X/9z/4P/j/+b/6P/q/+v/6v/q/+j/6f/s//D/7v/r/+r/6f/p/+r/6P/l/+X/
+7P/q/+r/6v/p/+r/6//h/+H/5v/j/+D/5P/p/+T/5f/l/+H/4//n/+b/5v/m/+X/5f/l
+/+T/5f/l/+X/5P/n/+b/4//j/+b/5//m/+X/5v/k/+T/5v/m/+T/5v/k/+T/5P/k/+H/
+5f/n/+T/4//i/+L/4v/j/+X/5v/j/+H/5P/k/+T/4//g/+D/4//j/+P/4//j/+P/5f/l
+/+P/4v/i/+H/4//k/+T/5P/k/+b/5f/i/+D/5f/r/+b/4//i/+T/5f/k/+T/5P/l/+T/
+5f/l/+P/4//k/+L/4f/i/+X/5v/k/+L/4f/e/+T/6P/i/+H/5P/l/+H/4P/i/+P/4f/f
+/+L/4v/g/+H/4P/h/+P/4//h/+H/4v/j/+D/3//g/9//4P/i/+L/4P/f/+H/4f/f/+L/
+4//i/+H/4P/f/9//4f/g/+D/3//e/+P/5P/g/9//3f/f/+b/5P/k/+b/5f/l/+X/5v/m
+/+j/6//p/+r/6//o/+f/6P/n/+v/7//w/+//8P/y//b/9v/0//H/8f/z//f//P////3/
+/f8AAAMABwARABoAIgAqAC8ANQA3ADgAOgBAAEQARgBJAEkASQBPAFkAZwB3AI4ApQC5
+AM0A4gD+ABsBPwFuAaAB2QEaAl0CpALpAhgDQQNtA4UDiwOYA7gDzwPWA8MDmwNYA/IC
+fwIUAsMBgQE/AQoB1wCgAGgAOgAWAPj/5P/b/9T/y//D/7n/sP+q/6L/nP+Z/5T/kP+N
+/4j/h/+F/4H/fP95/3v/eP93/3b/dP90/3P/cf9u/2z/av9o/2f/Zv9m/2b/Y/9g/2H/
+YP9c/w==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>II</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>1120395105</LeadDataCRC32>
+         <WaveFormData>
+4P/g/+H/3v/b/93/3v/d/9z/3f/d/9//3//c/9n/2v/b/9r/2//d/9z/2v/Z/9n/2P/W
+/9X/1//X/9b/1f/V/9T/1//U/9T/1f/T/9P/1f/V/9T/1P/T/9L/0v/R/9P/0v/R/9H/
+0v/S/9L/0f/Q/83/0f/S/9D/0v/U/9T/0v/P/9L/0//U/9L/0P/P/9H/0v/S/9L/0f/Q
+/9L/0v/S/9L/0//R/9L/0v/T/9P/1P/U/9X/1f/V/9P/0v/S/9H/0P/R/9L/0//S/9P/
+0//S/9L/0//S/9L/0v/S/9L/0v/R/9D/0P/S/9H/0P/R/9L/0v/S/9H/0P/Q/9D/0P/R
+/9D/z//R/9H/z//Q/9D/z//O/8//z//Q/8//z//Q/9D/zP/M/83/zv/O/87/zf/O/87/
+zf/M/8z/y//M/83/zP/P/9H/0P/Q/9P/1f/V/9n/3v/j/+T/5P/k/+f/6v/p/+b/5v/p
+/+n/4//l/+n/6v/p/+X/4v/m/+z/7P/t//H/9f/3//n/+f/7/wAAAwAFAAwAFgAaAB0A
+IgAmACUAKwA0ADwARABKAE0ATABUAFwAZABzAIUAmQCyAM4A5gAEASkBWgGWAc0BAgIk
+AisCLAIlAiICKwI3AlYCgAKVAqUCvQLLAsYCmwJjAhMCsQFJAeEAjgA9APr/5f/e/9D/
+y//O/8v/w/+8/7j/sP+q/6b/pP+i/6H/o/+h/53/l/+X/5j/mf+a/5z/mv+Z/5b/l/+Y
+/5n/mv+d/53/nv+d/57/nv+f/6D/of+e/57/n/+g/6H/ov+j/6X/pv+m/6X/qf+r/6z/
+rP+u/67/r/+v/7H/sv+y/7L/s/+z/7T/tP+0/7b/tv+2/7j/uf+4/7j/uP+1/7b/tv+z
+/7L/tf+0/7P/s/+z/7D/sf+v/6//r/+w/7H/sf+x/7P/sv+x/7D/sv+3/77/w//F/8X/
+yf/M/83/0P/T/9b/2f/a/9z/3v/i/+X/5v/n/+f/6P/p/+j/6P/r/+3/6//o/+f/5//m
+/+f/5//n/+b/5P/j/+L/4v/i/+P/4//i/+L/4//h/+H/4f/g/+L/4//j/+L/4//k/+P/
+4//i/+H/4//l/+T/5P/j/+P/4//j/+P/4f/g/+D/4P/g/+L/4v/g/+L/4P/d/97/3v/d
+/93/3f/e/93/2//a/9r/2//a/9v/2//Z/9n/2f/a/9v/1v/T/9X/1f/V/9T/1f/V/9X/
+1f/W/9X/1P/T/9L/z//R/9L/0f/R/9D/z//P/8//z//Q/8//z//R/9P/0f/R/9D/z//R
+/9T/0//S/9L/0f/P/9H/0v/Q/9D/0f/S/9L/0//R/9H/0f/S/9L/0v/S/9L/0v/T/9L/
+0v/U/9L/0f/T/9L/0//U/9L/0f/P/9D/0f/R/9L/0v/P/83/0v/S/9L/0P/P/9D/0f/Q
+/9L/0P/P/9D/0f/Q/8//zf/P/9D/0f/R/9H/0f/S/9X/1v/W/9b/3P/m/+z/6//p/+3/
+7v/u//D/+P/6//f/9P/0//n//f/8//f/7//x//b/9v/6////AAD//wAAAgAGAA0AEgAY
+ACMAKwArACwAMAA5AEUATABOAFEAVQBaAGMAbQB2AIYAnQCyAMIA1wDzABMBPwF4AawB
+5wEuAmUCfAKBAo8CsgLNAtUC1wLTAtEC4wLvAukCvAJ4AhYCsgFcAQQBuAB7AEwALQAL
+AO//4v/Z/9H/y//G/8H/vP+3/7L/r/+u/6v/p/+l/6L/ov+i/6L/ov+j/6L/o/+h/53/
+of+j/6H/ov+i/6H/ov+k/6X/pf+m/6f/p/+m/6r/q/+r/63/sf+x/63/rf+x/7L/sf+y
+/7P/tf+1/7f/uf+5/7n/vP+7/7r/uf+6/7z/u/+7/7z/vf++/7z/vP++/7v/u/+6/7n/
+uv+6/7n/uv+7/7n/t/+4/7j/t/+0/7L/sP+x/7H/rf+t/63/rf+t/7D/s/+0/7P/sv+x
+/7T/t/+5/7z/wP/B/8X/zP/P/9H/1f/X/9j/2v/e/9//4f/j/+P/4//l/+b/5f/l/+X/
+5P/j/+T/4//i/+P/5f/m/+X/4//j/+L/4f/h/+L/4f/g/+H/4//l/+T/4v/f/+L/4//j
+/+P/5f/m/+P/4P/f/+H/5P/m/+T/4v/j/+L/3//f/+L/4//k/+P/4//f/97/3//h/9//
+4P/h/+D/4P/h/+H/3//d/97/3f/c/9z/2//d/9//3P/c/97/2//a/9v/2v/a/9r/2v/V
+/9b/2P/Y/9T/0v/U/9X/1P/U/9f/2P/X/9j/1//W/9X/0//S/9T/0//T/9T/1f/S/9P/
+1P/U/9P/1P/X/9f/1//X/9X/1//Z/9f/1f/V/9j/2f/X/9j/1//W/9X/1f/W/9j/1f/U
+/9X/1f/V/9b/1//U/9T/2P/W/9T/1f/U/9P/1f/V/9P/0v/W/9X/1P/S/9L/0f/S/9L/
+0v/U/9X/0//U/9T/0//S/9P/0//S/9H/1P/X/9f/1P/U/9b/1P/X/9f/1v/Z/9j/1//W
+/9z/5P/q/+3/7f/x//b/9v/2//n/9//1//T/9f/7//7//v/1/+7/8v/3//j//f///wAA
+AQABAAIACwAUAB0AJQAuADUANAAyADcAQgBNAFUAVwBYAF0AYABpAHUAggCTAKUAtQDF
+ANkA9gAhAVEBhAG7AfoBOQJiAncCiwKiAswC4wLlAuUCzgLOAuQC7QLgArECWgLoAYEB
+MAHhAJkAZABLADsAFQD0/+v/4P/R/8r/xv/B/7//u/+5/7f/tP+v/6n/pv+n/6X/pP+l
+/6X/o/+k/6P/ov+h/6T/pf+k/6T/pv+k/6f/qP+o/6n/qP+n/6n/qv+q/6v/q/+s/63/
+rP+s/6v/qv+r/6//sf+y/7H/sP+w/7D/rv+x/7L/s/+y/7P/tf+z/7P/tP+y/7P/s/+y
+/7L/s/+y/7L/sv+z/7D/sP+w/67/r/+v/6z/rP+o/6f/qP+o/6f/pv+l/6f/pv+l/6X/
+pv+m/6b/pP+k/6j/q/+r/6z/r/+z/7b/uP+9/8D/xv/M/9D/0//V/9b/2v/c/97/4v/h
+/+D/4f/i/+L/4//j/+L/4f/h/+P/5f/k/+P/4v/j/+D/3v/f/97/3v/f/+H/4f/h/+D/
+3//f/97/3//f/+D/4v/i/+D/4P/i/+L/4//j/+H/4f/h/9//3//i/+H/4f/g/9//3//h
+/97/3P/c/93/2//c/97/3//c/9z/3f/a/9j/1//Y/9j/1//X/9b/1P/V/9b/1P/T/9T/
+1P/T/8//zv/Q/9H/z//M/8z/zP/L/8n/yf/J/8n/yv/K/8r/yf/I/8j/yf/K/8r/yf/I
+/8f/x//H/8j/x//H/8f/x//H/8b/xv/G/8b/x//H/8X/x//H/8b/x//H/8f/x//G/8b/
+xf/F/8b/x//H/8j/yf/J/8j/yf/J/8j/xv/H/8n/yv/L/83/zf/M/9H/2v/g/+H/4f/l
+/+f/6P/s/+//7v/v/+7/7f/z//j/8//r/+X/6v/u/+//8f/y//H/9f/3//v/BAAMABIA
+HAAlAC0ALwAwADcAPwBLAFQAVwBaAF0AYgBrAHMAfQCLAJ0ArAC3AMgA5QALATkBbAGj
+Ad4BHgJPAmkCfAKVAr0C0gLUAtcCxQLDAtcC3QLhAsYChQIcAqkBRQHrAKMAbgBPADgA
+EQDv/+P/2v/O/8j/xP++/7r/tf+y/6//rP+o/6b/o/+h/5//oP+e/57/nv+e/57/n/+f
+/57/oP+h/6D/oP+g/6D/of+k/6T/o/+l/6f/pv+o/6v/q/+r/6v/qv+q/6n/qv+t/6//
+r/+w/7D/sP+x/7L/s/+0/7T/tf+3/7f/tv+1/7b/tf+2/7f/t/+2/7j/t/+3/7f/t/+1
+/7T/s/+y/7T/s/+x/6//rv+r/6j/p/+l/6X/pv+l/6T/ov+j/6P/of+h/6D/n/+h/6b/
+p/+p/6z/rv+0/7b/uf+8/77/w//H/8v/zv/Q/9L/1f/X/9j/2//c/93/3P/d/93/3f/c
+/9z/2//b/9z/3f/b/9v/2f/Y/9n/2v/Y/9j/2f/Z/9n/2f/a/9r/2f/Z/9n/2v/a/9r/
+2v/c/9v/2f/Y/9r/2v/a/9v/2//a/9r/2//a/9n/2v/Z/9v/3f/d/9v/3P/a/9j/1//X
+/9f/2P/Y/9n/1v/W/9f/1v/U/9P/0v/V/9X/0//T/9X/1P/T/9L/0P/O/87/zv/Q/8//
+zf/N/87/zf/O/83/zf/M/83/zP/M/8r/yf/I/8j/yP/J/8j/yP/I/8f/x//I/8n/x//F
+/8j/yP/H/8f/x//H/8X/xf/G/8b/xv/F/8b/x//I/8f/xv/F/8X/xv/F/8T/xP/E/8X/
+xP/E/8T/xP/E/8P/xP/G/8b/xv/I/8f/x//K/8v/yv/I/8r/0//Z/97/4P/j/+X/6P/q
+/+//8P/v/+//6//s//H/9P/v/+b/5f/q/+z/7//w//D/8P/y//n//f8HAA0AFAAhACsA
+LAAwADYAOgBCAEkATwBSAFQAWQBfAGYAcQCAAJUApAC1AMwA5AD/ACcBXQGSAdMBHAJT
+AncCgQKRAqsCugLOAtYC4ALrAvICBAMOA+4CtgJ0AhUCrAFAAeQApABlACcA+v/p/93/
+z//L/8r/wv+8/7b/sv+r/6j/pf+h/57/nP+a/5b/k/+S/5T/lf+U/5b/lv+T/5T/lv+W
+/5f/mv+a/5n/mv+a/5z/nv+c/5n/l/+a/53/nf+g/6P/of+h/6H/o/+k/6f/qf+q/6n/
+qv+q/6r/rf+t/63/rP+u/6//sf+z/7P/s/+z/7L/sv+y/7P/tP+z/7P/tf+1/7L/tP+2
+/7X/tf+1/7H/rf+q/6r/qf+o/6r/q/+q/6n/qf+r/6v/qf+o/6n/q/+r/67/sP+y/7X/
+t/+7/77/wv/F/8f/zf/S/9T/1//Y/9r/3v/e/97/4v/l/+P/4f/i/+P/4v/i/+L/4f/h
+/+D/4f/i/+L/4v/k/+L/3//e/93/2//c/9v/3P/e/9//3v/e/93/3P/b/9z/3v/f/93/
+3P/e/97/3P/d/97/3v/d/97/4P/f/97/3v/e/97/4P/f/9//3//e/93/3v/d/9r/2v/c
+/9v/2//b/9v/2f/Z/9n/2f/Z/9j/1//Y/9n/2P/X/9b/1v/U/9T/1f/T/9L/0f/Q/9D/
+0P/P/9D/0v/Q/87/0P/P/8//z//O/8z/zf/P/8//zf/N/83/zv/P/8//zv/N/83/zP/O
+/8//z//P/8//z//O/83/zv/O/87/z//N/87/zv/P/8//zP/N/8//zv/N/87/zv/L/8z/
+zv/P/87/zv/O/87/zv/N/83/zf/M/83/y//M/8z/zf/M/87/zv/N/8v/y//L/8v/y//L
+/8z/zf/N/8z/yv/M/8v/yf/L/8r/yP/L/8r/y//M/87/zv/P/9L/2f/e/+D/4v/k/+f/
+6f/q/+//7//s/+3/7v/v//H/8v/t/+P/5P/q/+3/7v/z//X/9P/1//r/AAAGAAsAEgAd
+ACYAJwAoAC4ANQA9AEUASgBLAFAAUgBYAGAAaAB2AIsAnACtAMIA3AD8ACgBXgGSAc0B
+FgJPAm8CegKHAqYCvQLNAtUC2ALcAukC9QL3AtQClwJCAt0BfwEaAcQAhgBTACwABQDr
+/93/0f/M/8j/wv+8/7f/sP+s/6n/pf+h/57/nP+c/5r/mf+a/5n/mP+Y/5r/nP+d/5z/
+mf+X/5f/mP+c/53/nv+f/5//n/+h/5//oP+h/6P/o/+k/6b/pv+n/6n/qv+r/63/rf+u
+/6//sP+w/6//sP+w/7L/s/+y/7T/tP+1/7b/tP+2/7b/tv+2/7j/t/+1/7X/tv+1/7T/
+s/+z/7X/tv+1/7P/sP+w/6//rf+r/6z/rf+r/6r/qf+q/6v/qf+q/6n/qv+t/6//sP+y
+/7X/uf+8/8D/xf/J/8z/z//U/9n/3P/e/9//4f/i/+P/5f/o/+r/6f/o/+f/5//o/+b/
+5P/n/+j/5f/l/+X/5P/j/+X/5P/j/+T/5P/j/+L/4//j/+H/4f/k/+T/4//j/+P/5f/l
+/+L/4v/k/+T/4v/i/+P/4//j/+P/5f/k/+L/4v/k/+L/4//j/+L/4P/h/9//4P/g/97/
+3//d/93/3f/c/93/3f/e/93/2f/X/9r/2f/Z/9n/2f/Y/9f/1v/V/9X/1f/W/9b/0//S
+/9P/0//T/9H/0v/S/9L/0v/Q/9H/0f/Q/8//z//N/87/zv/Q/8//zv/P/8//z//Q/87/
+z//P/87/zv/O/9D/0P/Q/87/zv/P/8//z//O/87/0P/P/87/zf/O/87/zf/N/83/z//O
+/83/zv/O/9D/0f/P/83/z//T/9T/1v/Y/9j/3P/k/+r/7P/t//H/8v/y//X/+f/4//f/
+9P/0//v//v/7//T/7v/y//f/9//5//v/+//8////AwAKABEAGAAhACsALwAuADEANwA/
+AEYATgBTAFYAWABeAGcAcAB9AI4AowCzAMcA3gD8ACEBVAGJAb4BBAJEAm4CfQKCAp0C
+uwLMAtQC0wLVAtsC5wLyAt0CoAJSAvABkwE1AdkAmABkAD0AFQD2/+X/3P/V/8//yf/E
+/77/uf+z/7L/r/+v/6r/pv+l/6X/o/+j/6T/o/+h/6L/o/+h/6D/of+j/6T/pP+k/6X/
+pf+m/6P/of+i/6T/qP+r/67/rP+q/6r/rP+r/67/r/+v/67/sv+0/7P/s/+0/7H/sP+z
+/7b/t/+4/7b/t/+5/7v/uf+3/7f/tv+3/7j/uf+2/7T/s/+y/7D/sP+w/7D/sf+x/6//
+rv+s/6j/p/+k/6T/o/+j/6P/ov+h/6L/ov+h/6D/n/+h/6X/p/+n/6j/qv+u/7L/tf+6
+/8H/x//J/8v/zf/Q/9T/1//Z/9r/3P/f/+D/3//f/9//3//h/+L/4f/g/9//4P/g/9//
+3//f/+D/4f/g/+D/4P/i/+L/4f/f/+H/4v/f/+D/3//f/+H/4v/i/+L/4P/g/+D/4P/g
+/+L/4f/h/+L/4f/g/+H/4P/g/+L/4f/h/+L/4v/f/9//3//e/+D/4P/f/97/3f/d/9z/
+2f/a/9r/2v/Z/9r/2v/Z/9f/1//W/9f/1v/W/9b/1P/S/9P/0//U/9X/1P/S/9L/0v/T
+/9P/0//S/9L/0f/Q/9D/0P/P/9D/0f/R/9L/0f/Q/9D/0f/R/9H/0P/R/9L/0v/Q/9D/
+z//P/9D/0P/P/8//0P/R/9H/0f/R/9D/0f/R/8//zv/Q/8//z//P/9D/0P/Q/9D/0P/Q
+/9D/0f/R/9H/zv/P/9D/z//Q/9H/0P/P/8//z//P/9D/0P/P/87/z//P/83/zv/R/9D/
+z//Q/9D/z//P/9D/z//O/8//0f/R/9P/1P/V/9f/3v/i/+b/5//r/+7/8v/z//T/9//2
+//f/9f/1//v/+//3/+//7P/z//f/+P/5//r/+//9/wEABgANABMAGAAfACkALQArAC4A
+NQA+AEkATwBQAFUAWABeAGcAcgB9AI8AowCyAMIA2wD7ACEBUwGIAb0BAQJCAmoCegKH
+AqYCygLWAt4C3ALXAuUC9AL3At4CpQJQAucBiwEuAdQAkQBfAD4AHgD8/+n/3v/U/87/
+yf/D/7v/tP+x/67/rP+o/6P/n/+e/57/m/+b/5z/nP+c/5z/m/+a/5r/m/+b/5z/nv+e
+/57/n/+f/57/n/+i/6L/o/+k/6P/pP+m/6f/p/+o/6n/qf+o/6r/q/+r/6v/rP+s/6v/
+rf+u/6//sP+w/6//sf+y/7H/sP+w/7D/sP+w/6//sP+w/7D/rv+s/6z/rP+q/6v/qv+o
+/6b/pP+i/6L/ov+h/5//nv+d/6D/oP+e/5//nv+g/6H/oP+h/6L/pP+n/6v/rv+x/7b/
+uf+9/8P/yf/L/87/0//V/9f/2v/c/9v/3f/f/97/3v/f/+D/4f/i/+H/3//e/9//3v/c
+/93/3f/b/9r/2//a/9r/2//a/9n/2f/a/9r/2f/Y/9j/2P/Z/9n/2P/Z/9j/1//Z/9r/
+2f/a/9n/2P/Y/9j/2f/W/9b/1//X/9j/2P/W/9X/1v/V/9X/1f/V/9T/0//T/9P/0//R
+/9H/0v/R/8//zf/M/83/zv/O/8z/yf/J/8r/yf/I/8n/yf/I/8f/xv/E/8P/xP/E/8P/
+xf/G/8X/w//D/8P/wf/B/8H/wf/C/8L/wf/B/8D/v//A/8H/wf/A/8D/w//D/8D/wf/C
+/8L/wv/C/8H/w//G/8f/yP/J/83/1v/d/9//3//g/+P/5P/o/+r/6v/r/+n/5//r//H/
+8f/p/+L/4//o/+z/7//w/+//8P/y//T//f8FAAkADQAYACEAIgAlACwAMwA9AEUASwBN
+AFMAVwBfAGYAcQCFAJwArQC9ANUA8AASAUQBeAGrAeoBMgJkAnoChQKbArwCzgLZAt0C
+2QLZAuYC8QLjAqcCWwL3AZUBPAHfAJoAYgA4ABMA8f/b/9H/xf/B/7z/uP+z/67/qf+n
+/6T/ov+d/5n/mP+Y/5X/lP+U/5T/lf+V/5X/lf+T/5T/lP+U/5X/mP+X/5f/mP+Z/5r/
+m/+a/5v/m/+b/5v/nv+g/5//n/+f/6H/ov+j/6P/o/+k/6b/p/+n/6b/pf+m/6j/qP+m
+/6j/qv+p/6r/rP+s/6v/qv+q/6r/q/+r/6r/qP+n/6X/pP+k/6T/of+h/5//oP+e/5r/
+mv+c/5r/mP+Y/5f/lv+X/5f/lf+W/5f/mP+Y/5z/n/+h/6P/p/+r/63/sP+y/7f/u//B
+/8T/xv/I/8r/zP/O/8//1P/W/9X/0//V/9b/1v/V/9X/1P/V/9X/1P/U/9b/1//W/9X/
+1P/S/9T/1v/W/9T/1f/V/9T/1P/V/9X/1f/W/9b/1f/V/9X/1//W/9T/1//Y/9X/1f/W
+/9f/1//X/9f/1//W/9b/1v/V/9X/1//X/9b/1f/U/9T/1f/W/9X/0v/S/9L/0v/R/9D/
+0f/P/83/zv/Q/9D/0P/O/83/zf/O/87/zP/M/8z/zP/L/83/zP/L/8v/zP/L/8z/yv/K
+/8r/yf/J/8n/yf/J/8n/yf/J/8n/yP/K/8n/yf/J/8n/yP/J/8n/y//K/8r/yP/G/8b/
+yP/J/8n/yP/J/8n/yv/L/8z/zf/P/87/0P/V/97/5P/m/+X/6P/q/+z/7//y//H/8v/y
+/+//8//4//T/7v/o/+z/8P/w//T/+P/1//f/+f/7/wMACwATABkAIgAqACoALAAyADoA
+RABMAFIAVgBYAF0AaABxAH0AkACmALcAzADjAP8AIQFSAYgBuwH8AUMCcAKBAoUClwK2
+AskC1QLYAtQC1ALhAuoC2QKdAlIC8QGTAT4B5wChAGgAQAAdAPn/5f/b/8//yP/F/8H/
+uv+2/7P/sf+t/6j/pP+k/6P/ov+e/57/nf+b/57/oP+d/57/ov+i/6D/of+g/6L/pP+m
+/6T/pP+j/6P/o/+m/6b/pv+l/6j/rP+t/6v/q/+s/63/rv+v/7D/sf+v/7D/sf+y/7L/
+s/+y/7P/s/+0/7T/tf+2/7X/tP+2/7X/tf+0/7T/s/+0/7L/sf+w/6//rv+t/63/rP+r
+/6r/qP+n/6T/pP+k/6L/o/+n/6f/pv+l/6b/pP+l/6b/pf+o/63/r/+0/7n/vf/B/8X/
+yf/M/87/0v/X/9r/2//d/+D/4v/k/+T/5f/n/+b/5v/n/+f/5f/m/+X/5v/m/+j/5v/j
+/+T/5P/j/+X/5P/l/+b/5v/l/+X/5v/m/+T/4//h/+T/5P/l/+j/6P/n/+b/5v/m/+f/
+5v/m/+j/5//m/+j/6P/m/+b/5//o/+b/4//l/+f/5//k/+D/4P/h/+H/4P/h/9//3f/f
+/+H/3f/d/97/2//c/+D/3v/a/9j/2f/Y/9n/2v/V/9T/1f/Z/9n/2P/X/9f/1v/U/9P/
+1P/V/9T/1v/W/9X/1f/W/9f/1v/U/9X/1P/U/9P/1P/U/9T/1v/X/9j/1//V/9b/1v/V
+/9X/1P/W/9X/1f/V/9X/1P/V/9f/1v/X/9b/1P/U/9X/1f/U/9L/0v/S/9X/2P/X/9f/
+1f/T/9X/1f/U/9X/1v/V/9T/1P/U/9X/1v/S/9H/0//T/9L/1P/X/9b/1v/Z/9//5//r
+/+v/7v/y//P/8//2//r/+P/2//T/9v/8/////v/2//H/9v/6//z///8AAAEAAgADAAUA
+DgATABcAHwAoAC4ALgAvADUAQQBNAFMAVwBbAF4AZQBuAHcAhACWAKoAugDLAN4A+wAf
+AVABhgG8Af0BPgJmAnYCfAKPArACwALGAsMCswK5AssC1ALCAo0CPALTAXkBKwHWAJEA
+YQBGACsABADs/+P/1//Q/8z/xv/B/73/tv+z/7D/r/+t/6j/pv+m/6X/o/+j/6L/ov+k
+/6T/o/+g/6H/oP+h/6L/pP+j/6T/p/+p/6f/pv+o/6f/pv+p/6r/q/+t/6z/qv+r/6v/
+rP+w/7H/sv+y/7P/s/+x/7H/sP+y/7X/tP+y/7P/s/+1/7T/tP+1/7X/tv+1/7X/tf+2
+/7b/s/+x/67/rf+u/67/rf+r/6n/qf+o/6X/ov+h/6P/pf+j/6L/pf+j/6D/of+i/6H/
+pP+l/6f/qv+s/7D/tP+4/7r/vv/D/8b/yP/P/9b/2f/Y/9r/2//d/+D/4f/g/+P/5P/j
+/+L/4//j/+L/4v/h/+H/4P/g/+D/3//d/93/3f/d/93/3v/f/9//3f/c/93/2//c/93/
+3f/e/97/3f/d/9//3v/c/93/3f/d/97/3P/c/93/3f/b/9v/2f/Z/9f/2f/b/9v/3P/Z
+/9n/2//a/9f/1f/S/9T/0v/S/9L/0v/Q/9D/z//O/87/z//O/8z/yv/L/8r/yf/I/8n/
+yv/J/8f/yf/H/8X/xf/H/8f/xv/F/8T/xP/H/8b/xP/D/8P/xP/E/8T/xf/E/8P/wf/D
+/8X/xv/G/8f/xf/E/8T/wv/C/8T/wv/D/8b/x//F/8b/xf/F/8b/xP/E/8j/y//J/8r/
+0v/c/93/3v/j/+X/4v/k/+j/6//v/+7/6//u//T/9f/x/+j/4v/o/+v/6//u/+//8P/v
+//H/9v8CAAkAEAAVAB0AIwAjACYAMAA5AEMATABRAFcAWwBhAG0AdwCCAJQAqAC1AMIA
+1wD1AB0BTgGAAbMB8QErAk8CXgJnAoECoAKjAqQClgKDAo8CmQKkAqYCeAIjArMBSgH0
+AKkAcABMADYAGADw/9r/0v/E/77/uv+0/7D/rf+p/6b/pP+i/5//nP+a/5j/lv+W/5f/
+mP+X/5b/lv+V/5b/mf+Y/5n/m/+a/5n/nP+d/5v/m/+e/5//n/+h/6H/of+h/6T/pf+l
+/6b/pf+k/6X/pv+m/6j/qf+p/6r/q/+q/6r/rP+w/7H/sP+v/67/r/+v/6//sf+z/7L/
+sf+x/6//rv+u/63/q/+s/6z/q/+o/6X/pv+l/6P/ov+i/5//n/+f/57/n/+e/53/nf+d
+/5v/m/+d/5//oP+k/6j/qv+t/7D/tf+5/73/w//F/8j/zv/R/9P/1P/Y/9v/3f/d/9//
+3//e/9//4P/f/+D/4v/h/9//3//f/+D/3//e/93/3f/d/93/3f/e/9//4P/h/9//4P/h
+/9//4P/h/+H/4f/h/9//3//g/9//3//g/+L/4f/h/+H/4f/h/+H/4P/f/97/3v/f/9//
+3//f/9//4P/f/9z/3P/a/9z/3P/d/9z/2//a/9v/2v/a/9n/2P/a/9j/1v/X/9b/1f/V
+/9X/1f/T/9P/0//T/9H/0f/R/9L/0v/R/9D/0P/R/9D/z//Q/87/zv/Q/9D/z//P/87/
+zf/N/83/zf/M/8z/zf/O/83/zP/M/83/zv/N/8//z//N/83/zf/O/8//z//N/8z/zP/O
+/8//zf/N/83/zf/O/83/zf/O/8//z//S/9L/0//X/93/5P/o/+r/7P/w//P/9f/6//f/
+9P/0//P/9P/3//b/8P/p/+z/8f/y//X/+P/5//n/+/8BAAYAEAAVAB0AJwAvADEANgA+
+AEUASwBTAFkAXQBeAGMAaQBwAH4AjgCgAK4AvwDVAO0ADQE/AXQBqwHwATICYQJ6AoMC
+mwK3AsgC2QLgAuoC7AL5AgcDAQPRApkCQgLcAXYBCwG9AIEASgAWAPj/6f/a/87/z//L
+/8P/vP+4/7H/rP+o/6f/pf+i/57/nf+d/5z/m/+b/5v/mv+a/5r/m/+a/5r/mv+Y/5n/
+n/+f/53/nv+e/57/oP+h/6H/of+i/6X/p/+m/6b/p/+o/6f/qf+q/6v/q/+t/67/sP+w
+/7D/r/+v/7D/sv+y/7T/s/+0/7H/sf+y/7P/sv+0/7T/s/+x/7H/r/+u/6v/q/+r/6v/
+rP+r/6n/p/+l/6X/pv+l/6P/o/+j/6P/o/+k/6T/pv+n/6n/q/+s/67/s/+3/7v/vv/C
+/8f/y//Q/9X/1f/Y/9r/3f/g/+D/4v/j/+T/5f/l/+X/5P/k/+P/4v/h/+L/4f/h/+H/
+4f/g/+D/3v/f/9//3v/f/9//3v/d/97/4P/f/97/3v/e/9v/3P/f/+H/4P/g/9//3//f
+/9//4P/f/93/3v/f/97/3f/d/93/3v/e/9//3//e/93/3f/d/9v/2//b/93/3P/Z/9n/
+2v/Z/9j/1//V/9X/1f/X/9f/1//V/9T/1P/V/9X/0f/R/9D/0v/S/9D/z//O/87/0P/S
+/9H/0f/Q/8//z//P/87/zv/O/83/zv/P/87/zf/P/8//z//P/8//zf/N/87/z//P/9D/
+0P/Q/87/zv/P/8//zv/Q/9H/0v/S/9H/0v/S/9H/0f/Q/8//z//Q/87/zv/Q/9L/0v/O
+/87/0f/Q/87/z//R/9H/0f/Q/87/0f/R/9D/z//P/9D/z//P/8//z//R/9L/0P/Q/9H/
+0f/Q/8//zv/O/87/z//N/8//0f/P/8//z//O/87/0P/R/9L/0//W/9n/2f/Z/9v/4v/o
+/+r/7P/r/+z/7P/r/+z/6//q/+n/6P/l/+X/5v/p/+//8P/u//L/8//y//f/+v/8//3/
+/P8EAAwAEgAVABkAJAAsACoALAAxADEAMgA9AEkATgBVAFUAVQBcAGQAbgB8AI0AmwCz
+AM8A5AD+ACMBUQGGAcUB/QEoAj0CQAJJAk0CWQJoAnwCnAKtArkC0ALfAtUCoAJiAhYC
+rQE4Ac8AigBGAAgA8P/p/9v/1f/U/9D/yP/D/7r/tv+y/63/qv+p/6f/pv+k/6L/oP+f
+/5//oP+g/6D/of+e/57/n/+g/6D/of+i/6L/o/+n/6f/pf+i/6T/pf+o/6v/rf+r/67/
+r/+v/w==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V1</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>1682117425</LeadDataCRC32>
+         <WaveFormData>
+5v/n/+j/6P/q/+r/6v/q/+n/6P/q/+n/6f/p/+r/6f/n/+r/6v/m/+j/6f/q/+r/6f/o
+/+f/6v/q/+b/5P/l/+j/5//o/+j/5f/m/+f/5f/l/+b/5v/k/+b/5v/m/+X/4//i/+L/
+4v/h/+L/4f/f/9//4P/g/97/3//e/93/3v/e/97/3//d/9z/3P/d/9v/2//b/93/3P/b
+/9v/2//b/9z/2//a/9n/2//b/9v/2v/a/9r/1//V/9n/3P/b/9r/2v/b/9j/1f/Y/9j/
+2f/Z/9j/2P/W/9j/2P/W/9X/1f/W/9b/1v/X/9b/1v/V/9T/1P/W/9X/1v/X/9X/1P/V
+/9f/1//W/9T/1f/V/9f/1//W/9X/1//V/9X/1//X/9b/1v/W/9j/2f/Z/9j/2f/W/9X/
+1f/W/9f/1//X/9X/1v/Y/9j/3P/e/97/3//j/+T/5v/r/+z/7v/v/+//7v/o/+T/4P/Z
+/9X/1v/R/8z/yv/I/8z/0f/V/9X/2P/Y/9r/0//Q/9X/1v/R/87/zP/E/8T/zf/j//T/
+9v8PADwAZQCKALcA9wAyAWUBpwHvATICZwJ+AnYCYQIzAgwC3gGMARABoQAxAMz/af/o
+/j/+h/3z/IP8L/zo+7j7jPtu+037M/sq+0j7kvvm+1T85vx1/eT9Mf5+/sj+Af85/3T/
+n//B/9j/7P/6/wEADAAXAB0AJwAuADYAOwBDAEkAUABTAFgAWgBeAF8AZQBoAGsAbQBv
+AHIAdgB2AHgAewB+AIAAggCEAIcAiQCLAI8AkgCUAJcAmwCeAKIAowClAKoArACvALYA
+vADAAMUAygDPANcA3ADjAOsA8wD7AAMBDQEVAR0BJwEzATsBRgFRAVoBZAFvAXsBhAGQ
+AZsBogGpAa8BtgG8AcABwAG+AbsBtwGwAaYBmwGOAX4BbQFdAUsBNQEgAQgB8QDcAMUA
+rwCaAIcAdgBiAFEAQwA1ACcAGwARAAcAAQD7//X/8f/s/+j/5//l/+P/4f/h/+D/3v/h
+/9//3//g/9//4P/i/+P/4v/h/+L/5f/k/+P/4v/i/+L/5P/k/+X/5f/l/+b/5f/n/+j/
+5//n/+n/6v/r/+v/6v/o/+r/7P/t/+z/6//t/+v/6//t/+z/6//u/+7/7v/t/+z/7P/s
+/+z/7P/t/+v/7P/u/+3/7P/r/+v/7f/r/+r/6v/p/+v/6//q/+n/6f/p/+r/6f/p/+n/
+6v/q/+j/6P/n/+b/5v/j/+X/5P/k/+L/4f/j/+L/4f/g/+L/4v/i/+H/3//e/97/3v/c
+/9z/3f/d/93/3f/b/9v/2//b/9v/3P/a/9r/2v/b/9z/2//b/9v/2P/X/9j/2f/Z/9j/
+2f/X/9j/1//X/9j/2f/Z/9f/1v/Y/9j/1//X/9b/1f/V/9f/1v/X/9b/1v/V/9X/1v/X
+/9b/2P/W/9b/1v/W/9f/2P/V/9X/1//X/9b/2P/Z/9n/2//c/9z/3v/h/+P/5f/o/+n/
+6P/q/+v/7f/q/+P/3f/d/93/2v/Z/9f/0v/S/9b/2v/Z/9f/1P/S/8//xf+//7r/t/+6
+/8H/yv/j//P/CgA7AG4AnwDRAAYBQAGHAcgBDwJZAoMCmAKcAocCVQIZAuwBrQE+AbgA
+IgCp/03/vP79/Vn90PxO/OD7kPte+zz7HvsM+xn7V/u1+x/8nvwq/bD9Df5N/pH+zP4F
+/z7/dP+j/8P/2v/o/+//+f8BAAkAEgAYACAAKgAvADUAOwBAAEMARQBHAEsATgBRAFYA
+WQBaAFwAYABgAGIAZABoAGgAawBwAHIAcwB2AHgAegB9AIAAgACEAIoAjQCOAJEAkwCW
+AJoAnQCiAKUAqwCxALgAvQDAAMUAzwDWAN4A5QDuAPYAAQEGAQ4BGAEjASsBNAFAAUoB
+UwFeAWgBcQF4AYABiQGQAZMBlAGWAZcBlQGRAYoBfgF0AWgBWQFLATkBKAETAf0A5wDP
+ALoApwCSAH4AbQBcAEoAOwArAB4ADwAGAAAA+f/w/+j/4//f/9v/2P/T/9D/0f/R/8//
+zf/O/8//zv/N/83/zf/P/9H/0P/S/9L/0f/R/9H/0v/U/9P/0//V/9f/1v/W/9P/1f/X
+/9j/1v/X/9b/1//a/9r/2P/X/9n/2//c/97/3v/d/93/2//b/9z/3v/d/9z/3v/h/+L/
+3v/c/9v/2//c/9v/3P/c/9v/3P/e/93/3P/c/93/3f/d/9z/3v/e/9v/3P/c/9v/2//b
+/9r/3P/d/9z/3f/b/9v/2P/Y/9r/2//b/9n/2//b/9r/2P/X/9X/1f/V/9T/1f/V/9X/
+1f/U/9P/0//T/9L/0v/S/9H/0f/R/9L/0P/R/9D/0P/Q/9D/0P/S/9H/0P/S/9L/z//P
+/9D/0f/R/9H/z//O/8z/zv/O/8//0P/P/9D/0P/P/8//0P/Q/9D/0//S/9D/zf/J/8v/
+zf/O/8r/yv/M/83/zP/O/87/zv/O/83/zP/N/83/zf/O/8//z//T/9L/1P/W/9X/2f/a
+/9v/4P/g/+D/4//n/+X/5f/m/+T/3//Y/9X/1//Y/9X/1//X/9P/0v/X/9n/1v/R/8v/
+xv/A/7b/sP+r/6n/rv+y/8D/1//j////MwBqAJsA0wALAUUBjgHLAQ8CXAKNAqkCtAKj
+AnUCMwLyAbUBSAG8AB4AoP85/5j+0f0o/aX8Nfzd+577cftG+y/7Mftd+7L7Gfya/Cj9
+qP0H/kn+i/7F/vf+Lv9p/5j/vP/W/+b/7f/2//7/BwAMABUAGwAjACkAMQA4AD0APwBD
+AEQASQBKAEsATgBTAFcAWgBcAF4AXgBhAGAAYwBlAGoAbQBwAHEAcwByAHQAdwB6AHwA
+fwCDAIcAiwCMAI8AkACVAJkAoACmAKgArwC0ALgAvgDGAM0A0gDaAOIA6gDzAP0ABgEN
+ARcBIAErATQBPwFIAVEBWgFkAW4BdQF8AYMBhwGNAZABkgGQAYwBhgF/AXYBawFeAVIB
+QgExAR0BCAH0AN8AygC2AKMAkAB/AG0AWwBLAD0ALwAkABcADgAJAAEA+f/2//T/7f/o
+/+X/5P/h/+L/4f/i/9//3//f/97/3v/d/9//3v/f/+D/4f/h/+D/4P/g/+H/4v/j/+X/
+4//k/+X/5f/m/+T/5f/n/+r/6v/o/+r/6v/o/+n/6f/r/+//7v/u/+3/7P/t/+3/7P/t
+/+3/7f/u/+//7//v/+7/7P/s/+v/7P/u/+//7v/u/+//7//u/+7/7f/t/+3/7f/u/+7/
+7f/s/+z/6//t/+z/7v/t/+v/7P/t/+z/7P/s/+r/6v/r/+n/6v/q/+n/6P/m/+b/5f/k
+/+f/6P/m/+X/5P/j/+P/4//i/+L/4v/j/+L/4v/j/+H/4f/g/+H/4f/g/+H/3//f/9//
+3//e/97/3v/c/93/3v/d/9z/3P/c/9n/1//a/9z/3P/b/93/3f/e/+H/4v/k/+T/5f/m
+/+T/5f/n/+X/3//Z/9j/2f/X/9X/0//S/9D/z//T/9T/0v/R/87/yv/E/7r/sf+q/6f/
+qv+t/7r/0f/c//L/IQBRAH4AtADpAB4BXQGTAc4BEAI/Al4CbAJiAjYC8gG0AYQBIwGt
+ADQAw/9T/7n+9/05/a38Svz3+7D7evtO+y77KPtD+4X74PtV/Oj8cf3f/Sf+aP6n/tz+
+Ff9R/4D/pv/E/9X/3//k/+3/9////wQACwAUABkAIAAoACwALwAyADQANQA5ADwAPgBA
+AEUARwBKAEwATQBPAE8AUQBWAFcAWABbAF4AYABhAGEAYgBlAGcAawBuAHEAdQB3AHoA
+fgCBAIUAiQCOAJMAmACeAKMAqQCvALEAugDFAM0A1gDfAOgA8QD6AAEBDAEWASABKQE0
+AT4BSQFSAVkBYAFoAW4BdQF5AXwBfAF8AXgBcQFqAWABVQFIATkBKAEWAQQB8ADcAMcA
+swCeAIoAeABlAFMARgA4ACcAGgATAAgAAQD4/+7/6f/l/+H/3P/a/9f/1f/U/9T/1P/W
+/9T/0//T/9L/0v/S/9P/1P/W/9b/1f/W/9b/0v/U/9X/1f/V/9f/2P/Y/9j/2P/W/9f/
+2f/Z/9r/2//c/9v/3v/e/9v/2v/e/97/3//h/+P/4v/k/+D/4v/i/+H/3//i/+P/4v/l
+/+P/5P/j/+P/4//j/+X/5f/l/+b/5P/k/+P/4//k/+T/5f/m/+X/5P/l/+T/5P/k/+T/
+5f/j/+P/5f/j/+P/4f/h/+H/4f/g/+H/4f/i/+L/4//i/+H/3//e/9//3v/f/+D/3//f
+/97/2//c/9//3//f/+D/4f/g/9//3f/d/9v/3v/e/93/3P/f/9z/2//c/9z/3P/c/9z/
+3v/e/97/3f/e/97/3f/c/93/3P/c/9z/3f/e/+D/4f/i/+H/5P/p/+r/7P/v/+//7P/t
+/+3/6//m/9//4P/f/93/2//Z/9f/2f/c/9//3f/Y/9f/1v/T/83/xP/B/7//wP/F/9D/
+5v/y/wYANABmAJcAxwD5ADMBcwGxAfYBOAJYAmcCYQJHAhAC0QGnAWoBFQGzAEkA/P+X
+/+D+/P1L/cn8Vfz0+6r7c/tR+zT7HPsX+z77jvvk+1P83/xx/ef9Lf5x/rn++f4v/2n/
+nv/A/9T/6f/2////CAARABsAIgArADMAOQA/AEMASABNAFIAVgBZAFwAXgBhAGYAZgBq
+AG0AbgBwAHEAdQB4AHkAewB9AIAAgwCIAIkAhwCLAI4AjwCVAJkAnACfAKEApQCoAKwA
+sQC1ALsAwADHAMwA1QDcAOAA5QDuAPYA/wAIARIBGgEjAS0BNgFAAUsBUwFfAWgBcAF5
+AYMBjAGQAZgBmwGdAaABnwGfAZkBlAGMAYIBdQFnAVcBRQEzAR8BCwH2AOIAzgC5AKUA
+kQB7AGoAWQBJADoALQAiABYADgAGAP3/+P/0/+7/6//p/+X/5P/i/+H/4f/g/+D/3//f
+/9//3//e/+D/3v/g/+H/3//h/+L/4P/f/97/3//g/+L/4f/h/+H/4f/h/+L/4v/i/+P/
+5v/l/+T/5P/n/+j/5//m/+b/5P/n/+j/6P/p/+n/5v/n/+b/5//m/+j/6P/n/+j/6f/m
+/+b/5f/m/+X/5v/m/+b/5f/l/+T/4//k/+P/4v/j/+X/5f/k/+L/4P/h/+P/5P/l/+f/
+5//l/+L/5P/m/+T/3//b/9j/2P/a/9v/2v/c/9r/2//Z/9n/2P/Z/9f/1//Y/9n/1//W
+/9b/2P/Y/9j/1f/V/9X/1v/X/9X/1P/V/9X/1f/U/9P/0v/U/9P/0v/S/9L/0v/T/9P/
+0//T/9H/0P/S/9D/0f/R/9H/0//U/9H/1P/U/9P/0P/S/9H/0f/R/9P/0//R/9L/0//S
+/9L/zv/N/8//0f/P/9D/0v/R/9D/0P/Q/9L/0v/V/9X/1P/T/9f/2f/c/9v/3f/g/+D/
+3v/h/+L/4f/c/9b/1P/V/9X/0v/R/87/z//S/9L/0//S/87/yv/I/8D/uf+2/7P/tP+5
+/8L/2//o//n/JABWAIcAuADpAB8BYgGfAeABJAJMAmICZwJUAiMC5wG3AYEBLQHMAGIA
+BQCi/wD/Jv5n/dX8V/zu+577avtE+yr7Hvsj+1L7nvv3+2/8//yO/fb9Of56/rX+8P4q
+/2P/lf+2/8v/2f/l/+v/9f8BAA0AHAAiAB8AFwAeACkAMAA2ADsAQgBFAEQARQBHAE0A
+UABSAFcAWgBbAFoAXABhAGIAaABuAG0AbQBxAHQAdwB1AHUAegCBAIQAhgCKAI0AkQCT
+AJcAnACgAKcArgC0ALoAwADFAMsA1ADaAOEA7AD2AP0ABQEQARkBIgEtATkBQQFIAVMB
+WgFlAW8BeAF/AYMBhgGKAZIBlAGPAY0BjAGEAXgBbAFiAVQBRAExAR0BCgH3AOIAzgC5
+AKUAkAB9AGsAWwBLADsAKwAeABUACgABAPv/9f/x/+v/6P/k/+D/3P/Z/9j/3v/d/9v/
+2P/Z/9j/2f/Z/9r/2v/c/97/3P/a/9z/3v/c/9z/3f/j/+b/4f/d/97/4P/g/97/4v/l
+/+T/4v/j/+P/4//j/+T/4//j/+X/5f/o/+f/5v/n/+b/5f/m/+v/7P/o/+f/5//m/+f/
+5//m/+j/6f/r/+j/6P/m/+b/5//o/+b/5f/k/+T/5//q/+r/5//l/+X/5v/n/+b/5v/n
+/+b/5f/k/+T/5P/l/+b/5P/h/+D/4P/h/+P/5P/l/+D/3v/e/9z/3f/f/9//3P/d/97/
+3P/g/+P/3//a/9n/2f/b/9r/2//a/9r/2v/a/93/3//d/9v/2f/a/93/3P/Y/9n/2//a
+/9n/2P/Z/9n/1//Y/9f/2P/a/9z/3P/d/9//4P/j/+X/5v/n/+n/6v/s/+v/7P/n/97/
+2//b/9j/2f/Y/9T/1P/Y/9r/2P/U/9H/z//P/8r/wv+9/7n/t/+//8T/1P/n//P/FgBL
+AHwAqwDeABMBUwGTAc4BGgJSAm4CeQJsAkECAgLHAZcBRgHnAHwAGgDD/zz/b/6i/Qr9
+h/wR/Lb7evtQ+y/7GPsP+yn7ePvV+z78xfxY/dL9Hv5d/p7+3P4W/07/gv+q/8X/2f/l
+/+3/9v/9/wUADAATAB4AJgApAC8ANgA8AD8AQwBGAEgATABPAFEAVQBZAF0AXwBeAF0A
+YABkAGgAagBuAHAAcgBzAHQAdwB5AH0AfwCDAIYAiQCNAJAAkgCWAJoAnQCjAKoArwC1
+ALoAwADGAMwA1ADaAOMA6wD2AP8ABwERARoBIwEuATcBQwFMAVYBYAFpAXABeQF/AYUB
+igGQAZQBlQGUAY8BiQGCAXcBaQFdAVABPwErARoBBwHyAN4AxwCyAKEAjgB5AGcAVwBH
+ADcAKQAcABQACwABAPv/9v/u/+n/5f/i/97/3P/Z/9r/2f/X/9b/2P/Y/9f/1v/V/9b/
+2P/X/9j/2P/X/9X/1v/Y/9j/2P/Y/9b/1//Z/9r/2v/b/9z/2v/Z/9z/3f/d/97/3f/e
+/93/3f/d/97/3v/e/+H/4f/e/9//4P/g/+D/4P/h/+H/3v/f/+D/3//e/97/3//e/93/
+3v/d/93/3f/e/9//3v/d/97/3v/f/93/3//f/93/3//e/9z/3P/d/9z/3P/d/93/3P/c
+/9r/2//c/9z/2v/b/9v/2//a/9r/2v/Z/9r/2v/b/9v/2f/Z/9n/2//Z/9r/2P/Y/9r/
+2//a/9v/2P/Y/9n/1//Y/9f/1//Y/9f/1//X/9f/1//a/9n/1//X/9j/2//Z/9f/1v/Z
+/9j/1//X/9b/1//X/9b/1//Y/9b/1v/X/9b/1v/U/9X/1//Y/9f/1f/U/9X/1P/T/9X/
+1f/U/9P/1f/U/9T/1v/U/9X/1//a/9v/2v/a/93/3v/f/+L/4f/l/+f/5P/l/+b/4//f
+/9v/2//a/9j/1//V/9D/0v/W/9n/2f/X/9P/zv/M/8b/v/+5/7P/tf+9/8P/2P/q//X/
+GABKAHgApgDaAAwBSgGLAccBDgJJAmUCdwJwAksCFALcAbMBZgECAZQAJgDN/0z/h/68
+/SH9mvwj/MH7g/tW+zX7IPsh+0v7oPsC/Hn8BP2Q/fj9PP59/rr+8P4r/2T/lP+3/9D/
+4f/r//H/+v8BAAsAEgAaACEAKAAuADQAOAA+AEMAQgBFAEoATABNAFEAVABVAFkAWQBb
+AF0AYABhAGUAaABpAGoAbABuAHAAcwB0AHYAeQB9AIEAhACHAIgAjACPAJMAmACcAKEA
+pgCsALIAuAC/AMMAywDUANsA5ADrAPMA/gAFAQ4BFgEgASoBNQE/AUkBTwFZAWIBagFx
+AXgBfwGCAYQBhwGGAYQBggF6AW8BZgFaAUwBPwEtARsBBwHyAN8AywC4AKMAjwB8AGwA
+WgBIADkALAAfABcADAAFAPr/8//v/+v/5f/i/+H/3v/c/9z/2//Z/9r/2f/Y/9j/2P/Y
+/9j/2v/Z/9j/2//c/9r/2v/b/9v/3P/d/93/3v/f/97/3v/e/97/3//g/+H/4v/h/+L/
+4//k/+X/5f/l/+T/5v/n/+f/5v/p/+j/5v/n/+j/5//n/+j/6f/o/+j/5//o/+f/5v/o
+/+f/5//n/+f/6P/o/+n/6f/o/+b/5f/m/+j/6P/n/+X/5f/l/+T/5P/l/+b/5P/l/+T/
+4//i/+L/4//j/+D/4v/j/+L/3v/d/97/3//e/93/3v/f/93/2//b/93/2v/a/9r/2P/a
+/9v/2f/Z/9r/2//c/93/3v/f/+H/5f/l/+f/6P/p/+j/6f/p/+r/5v/f/9z/3f/b/9b/
+1f/T/8//0f/W/9j/1v/T/8//zf/I/8D/uP+1/7L/tv++/8T/2f/m//7/LgBjAJAAwQD0
+ADABcwGtAfMBNwJbAm8CbgJRAhYC2gGtAWgBDgGnADsA6f99/8L+6f1E/bv8N/zM+4P7
+VPs3+xz7DPsd+2b7wfsm/Kr8OP27/RD+UP6U/tD+Cv9E/3n/pv/A/9T/5P/s//b/AAAI
+AA8AFwAgACgALAAyADgAPgBBAEUASABKAE0AUABTAFYAWgBbAF4AYQBkAGYAaABoAGcA
+bQByAHMAdQB4AHgAeQB7AH8AgQCHAIsAjACRAJcAlwCYAJ8AowCoALAAtwC9AMEAyQDP
+ANQA2wDlAOwA9gD/AAgBEQEbASQBLgE3AUMBSwFWAWEBagFxAXkBgAGGAYsBjwGQAZIB
+kQGNAYYBfQFyAWUBVwFGATUBJAERAf4A6QDUAL4AqgCVAIMAcABgAFAAQAAzACgAGgAO
+AAYA///3//L/7f/p/+X/4v/d/9v/3f/c/9r/2v/Z/9n/2v/Y/9f/1//Y/9r/2P/Y/9r/
+2//c/9n/2v/a/93/3P/c/93/3P/d/9//3v/e/97/3//f/9//4P/g/+L/4f/h/+L/4v/h
+/+H/4v/g/+H/4v/j/+L/4f/i/+L/4f/i/+P/4f/h/+H/3//g/+H/4v/h/+H/4f/g/+L/
+4v/g/+D/3v/f/+H/4f/f/93/3v/g/9//3//e/93/3f/d/9z/3v/d/97/3v/c/9r/2//c
+/9z/2//b/9v/3P/b/9r/2v/a/9j/2v/Z/9n/2P/Z/9j/2f/X/9j/1//X/9f/2P/Z/9f/
+1v/X/9f/1//W/9X/1P/W/9j/3P/c/97/3f/f/+X/5//n/+j/6v/r/+z/7P/s/+f/3//d
+/93/3P/Z/9j/1P/S/9X/2P/Z/9f/1v/T/9D/yv/B/7r/t/+0/7n/vv/K/9//7P8GADoA
+bgCbAM4ABAFCAYkBxQEPAlICcwKEAn4CWwIkAukBwAF3ARMBmQAYALj/T/+k/uD9R/3D
+/D/80fuL+137Pfsk+xT7JPtt+8n7MPyy/ED9xP0W/lT+mv7V/g7/SP9//6z/yP/c/+z/
+9f/9/wQADAAVAB4AJgArADEAOQA/AEMASABJAEwAUABSAFQAVgBaAFwAXgBiAGQAZQBn
+AGoAbQBvAHEAcwB0AHkAegB7AH4AgQCDAIcAigCOAJEAlQCYAJ0AnwCmAKsArgCzALoA
+wADIAM4A1gDbAOIA7AD0AP4ABQEPARoBIwErATQBQAFKAVUBXgFoAXEBewGCAYcBjQGQ
+AZUBlQGVAZMBjgGIAX8BdAFnAVgBSAE3ASUBEQH+AOoA1AC/AKsAlwCCAHEAYABQAEEA
+NAAnABsAEAAHAP//+f/0/+7/6v/m/+P/3//d/97/3v/c/9v/2v/Z/9n/2P/Y/9j/2P/X
+/9f/1//Z/9j/2f/Z/9f/1v/Z/9n/2v/Z/9n/2v/Z/9n/2v/Z/9n/2v/b/9z/3P/a/9v/
+2//a/9z/2//b/9z/3P/c/93/3f/c/9z/2v/e/97/3//e/97/3//d/97/3v/d/93/3f/d
+/93/3//e/97/3f/c/97/3v/c/9v/3P/d/93/3P/c/9v/3P/c/93/3P/c/9z/2//b/9v/
+2v/Z/9r/3P/a/9j/2P/Y/9j/2P/Z/9j/1//Y/9j/1//Y/9b/1f/W/9f/1v/W/9T/1v/V
+/9X/1v/U/9X/1f/V/9X/0//V/9T/1P/U/9P/0//R/9L/1P/U/9T/0//T/9L/0v/Q/9H/
+0v/R/9L/0v/S/9L/0v/S/9T/0v/T/9P/0v/S/9L/0v/T/9X/1f/X/9f/1f/Y/9v/3v/g
+/+D/5P/i/+H/4f/k/+b/4f/a/9j/2v/W/9b/1v/T/87/z//V/9b/1P/R/8v/yv/F/7n/
+s/+w/6z/sf+2/8j/3//p/wMANgBoAJYAygACAUABgwG+AQcCSwJxAosCjgJ1AkICBALU
+AYsBDgF+AOn/ef8X/3n+v/0f/Zv8KPzJ+4X7Wfs3+x77Gfs/+5L79/ts/PX8fP3r/TL+
+cv6y/un+JP9d/4z/tP/O/9//6f/x//z/BAALABMAHAAiACcALgA1ADoAPgBBAEUARgBK
+AEwATgBSAFUAWABaAFsAXABeAGAAYgBjAGcAagBsAG8AcAByAHUAeAB6AHsAgACFAIYA
+iACLAI8AkgCVAJoAngCkAKsAsgC3ALoAwADJANEA2ADfAOgA8AD3AAABCQESARoBJAEu
+ATgBQQFMAVYBXwFnAW0BdAF5AX4BggGEAYQBhAGBAXoBcwFpAV8BUgFCATABHwEOAfsA
+5wDSALsAqACVAIMAdABiAFEARAA0ACYAGgAPAAQA/v/4//L/7//p/+f/4//f/97/3f/Z
+/9j/2//a/9r/2f/a/9r/2v/Z/9n/2f/c/97/3v/d/9z/3v/e/97/3//g/+D/4P/f/+H/
+4f/f/+L/5P/k/+X/5v/l/+f/6P/o/+f/6f/p/+f/5//p/+v/6f/o/+n/6P/p/+r/6v/q
+/+r/6v/r/+r/7P/r/+v/6v/p/+r/6v/q/+v/6//p/+n/6v/r/+r/6f/q/+v/6v/q/+r/
+6f/q/+n/6f/o/+n/6f/p/+n/5//m/+f/5v/k/+X/5v/m/+f/5f/k/+P/4//k/+P/4v/h
+/+L/4v/h/9//4f/g/+D/4f/e/97/4P/g/97/3f/f/93/3v/d/93/3v/h/+P/4//l/+f/
+6P/p/+v/7v/u/+7/7v/v/+//7P/o/+L/4f/i/97/3v/c/9j/1v/Y/93/3v/b/9j/0//N
+/8b/uv+0/6//sP+3/7v/zf/g/+v/DQA/AGwAmADQAAYBQAF9AbcB/AE4AlsCawJnAkgC
+CgLCAYwBOwHGAFMA1P9l/+z+R/6L/e78f/wr/Nz7m/tv+0f7NPs7+2b7uPsf/KX8NP2z
+/Q/+UP6R/s3+Bv9D/3z/p//H/93/6v/y//r/BAANABIAGwAiACYALgA1ADoAPwBCAEQA
+RwBKAE4AUQBTAFUAVwBZAFsAXQBeAGEAYwBkAGcAagBsAG4AcABxAHQAdgB3AHoAfgCA
+AIMAhwCKAI0AkQCUAJgAnAChAKYAqwCwALUAvQDDAMkAzwDXAN4A5gDvAPcAAAEKARMB
+HAEkAS0BNwFBAUsBUwFcAWUBawFxAXcBewF/AX4BfAF7AXYBbgFlAVwBTwFBATEBHwEN
+AfoA5gDRALwAqgCWAIUAdABiAFEAQgA0ACYAGgAQAAgA///4//L/7v/p/+T/3//d/9v/
+2v/Y/9b/1//W/9X/1f/V/9P/0v/S/9P/0v/T/9X/1P/U/9T/1P/U/9X/1f/X/9j/1//V
+/9f/2P/Y/9n/2//b/9v/2v/c/9z/3P/e/9z/2//d/93/3v/d/93/3//f/9//3v/f/+D/
+4v/g/97/3//g/9//3//f/93/3v/g/9//3v/f/+D/4P/e/+D/3//e/97/3v/e/93/3f/e
+/97/3f/e/9z/3f/e/93/2//b/93/3v/b/9r/2v/b/9r/2P/Y/9n/2f/Z/9r/2P/V/9b/
+1v/X/9f/1//W/9b/1f/V/9b/1//X/9f/1//W/9b/1f/U/9b/1f/U/9b/1v/V/9T/1f/W
+/9T/1P/U/9T/1P/U/9T/0//T/9X/1f/W/9n/2f/b/93/4P/i/+P/4//i/+L/4//l/+P/
+3f/Z/9j/1v/U/9L/0P/N/9H/0//T/9X/0//Q/87/y//D/73/u/+5/73/w//P/+X/7v8F
+ADcAagCZAMkA+gA1AXQBrwH1ASoCQgJJAj0CGgLkAbUBkgFKAfkAlAA7APP/eP+i/r79
+Jf2r/Dv84fue+237Uvs2+yX7Lvtw+8X7Ivyh/DT9uf0S/lP+l/7Y/hL/R/9+/6z/xf/Y
+/+j/8f/6/wMADQAUABsAIgAqADAAOAA+AEEARQBJAEwAUABSAFUAWABcAF8AYgBkAGcA
+ZgBoAGoAbQBuAHIAdAB4AHoAfQB+AIIAhACGAIkAjACRAJQAlwCbAJ4AowCnAKsArwC2
+AL0AxADKANIA1wDeAOYA7QD1AAABBwEQARkBJAEqATUBPwFHAVABXAFkAW0BdQF+AYMB
+iQGNAY8BkAGTAZABjAGDAXsBcAFlAVcBRgE0ASUBEgH9AOkA1AC/AK0AlwCEAHIAYQBT
+AEQANQAnABoAEgAJAAIA+P/1//D/7P/p/+b/4//f/97/3v/e/+D/4P/g/97/3v/f/9//
+3f/e/9//4P/f/9//3v/h/+H/4f/i/+P/4v/h/+L/4//j/+P/4//k/+T/4//k/+X/5v/m
+/+b/5f/n/+f/5v/l/+f/6P/p/+j/5//p/+n/5//n/+j/5//n/+n/6f/p/+j/5//o/+j/
+5v/m/+f/6P/o/+j/6P/p/+j/5//o/+j/6P/n/+f/5//o/+f/5v/m/+X/5f/k/+X/5v/l
+/+X/5P/k/+L/4//j/+P/4v/i/+D/3//g/+D/3//c/97/3//f/97/3//e/97/3P/c/9z/
+3f/c/93/3P/c/9z/3f/c/9r/2//b/9v/2//d/9v/2v/b/9n/2f/Z/9r/2f/Z/9j/1//X
+/9f/1//X/9f/1//X/9b/1//Y/9n/1//X/9f/1//X/9j/2P/W/9b/1//X/9b/1//Y/9f/
+1v/Y/9j/2P/Y/9n/2P/Y/9j/1//Z/9j/1v/Y/9n/2v/a/9n/2//d/9//4//j/+P/6P/s
+/+//7v/t/+3/6v/o/+X/4//e/9n/1f/S/8z/yv/K/8z/zP/Q/9P/1f/V/9X/0f/L/8//
+0f/L/8b/yP/I/8v/z//Y/+f/6//9/ycAUgB6AKcA2gAJAT0BcwG6Af4BKAJAAjwCKwIC
+As4BqwF4ASUB1QCDADoA3v85/2T+p/0c/ab8RPz1+7z7kvt6+1/7Q/s4+1v7qfsE/HP8
+BP2U/f39Qv6L/tD+CP9A/3v/o//A/9X/6P/w//r/AwANABYAHwAlAC0AMwA8AEEARQBH
+AEwAUABTAFYAWgBcAF8AYQBjAGYAaABpAGwAbQBvAHEAdQB6AHoAewB+AH8AgQCEAIYA
+iACNAA==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V2</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>3700862539</LeadDataCRC32>
+         <WaveFormData>
+yf/L/8r/y//L/8z/y//N/83/zv/P/8//zf/N/8z/zf/N/9D/z//Q/8//z//O/87/zf/M
+/8v/zv/O/83/yv/M/8v/yv/K/8r/yP/L/8r/yf/I/8j/xv/F/8P/xf/E/8b/w//D/8L/
+wf+//7//vP+8/7z/vP+9/73/u/+8/7n/uf+5/7n/uv+6/7n/u/+7/7j/tv+3/7f/t/+4
+/7f/t/+5/7j/t/+0/7T/tf+2/7b/tf+3/7n/tf+x/7T/tv+0/7T/tf+3/7b/tP+2/7b/
+tv+1/7X/tP+z/7X/tf+z/7P/sv+z/7P/tf+1/7X/tP+z/7P/sv+x/7D/sv+x/6//sf+y
+/7L/sv+y/7D/r/+v/7D/sP+y/7H/sv+w/7D/sf+x/67/r/+u/7D/sv+0/7P/s/+w/67/
+rv+w/7D/sf+x/7H/sv+z/7P/uP+3/7j/u/++/7//v//B/8L/w//F/8X/w/+//7v/uf+3
+/7j/vf+9/7n/tv+2/7f/u/+8/7n/u/+8/77/u/+5/7b/s/+u/67/rP+n/6b/q/+8/83/
+0v/n/wYAJQBEAGcAjwCvAMIA4QAXAVcBlgHVARQCRwJzArYCBQNfA9kDggRYBWIGXgeu
+ByMHNwYyBdoDJwJrAO7+mP2b/Cf86vvD+6D7mvu7+xX8qfxI/bH97v0z/nn+rP7k/iD/
+Sf9l/3X/gf+G/4b/i/+S/5X/nP+g/6T/pf+q/6//tP+0/7n/uv+8/7z/v/++/8D/wv/D
+/8P/x//H/8j/yf/L/8v/y//M/83/z//S/9X/1v/X/9j/2f/b/93/3v/f/+P/5P/k/+r/
+7f/v//P/9v/6////BQALABIAGQAhACgAMgA7AEEATQBcAGcAcwCDAI8AnACsAL0AzQDf
+APMABQEXASgBPAFPAWMBcgGAAY4BnAGmAawBrwGxAa0BpwGhAZUBhAF0AV8BSAEvARcB
+/gDkAMwAtACbAIQAbwBaAEMAMQAgABAAAwD3/+z/4//b/9P/zP/H/8H/vP+5/7f/s/+0
+/7L/sv+y/7H/sP+v/7D/sP+w/7L/tf+z/7P/sf+x/7D/tP+0/7b/uP+5/7n/uv+9/73/
+u/+9/7//wf/D/8T/wv/B/8P/xf/F/8b/xv/F/8f/x//I/8n/yf/L/8r/y//K/8v/yv/L
+/8r/y//K/8n/yv/L/8v/y//L/8v/zP/K/8r/yP/F/8n/yP/G/8b/xv/H/8b/wv/C/8P/
+w//C/8D/wf/C/8D/v/+8/73/uv+7/7n/uf+6/7j/uP+3/7f/tf+1/7T/sv+x/7H/sf+x
+/7D/r/+v/6//rv+s/6v/rP+t/63/rP+o/6j/qP+q/6n/qf+p/6n/pv+m/6b/p/+n/6f/
+pf+l/6X/pP+k/6b/pf+l/6L/o/+l/6X/pv+j/6P/ov+i/6P/o/+j/6L/of+i/6L/o/+i
+/6L/o/+i/6L/ov+j/6P/pP+h/6H/o/+j/6P/pf+n/6j/q/+q/6v/rv+z/7X/tP+y/7L/
+sf+x/7f/vP+8/7b/tP+1/7X/t/+4/7j/s/+w/6//tP+2/7X/sv+v/6r/of+d/5r/mP+e
+/6T/qP+6/8j/2//+/yUATQBvAJUAuwDgAAQBNQFwAa4B6wEvAmkClwLWAi4DlQMGBLAE
+hAVjBlIHbweQBoIFVQTnAjMBhv8r/gD9G/y3+6T7vfvR+xL8ivwV/Z/96f0T/kX+c/6t
+/un+HP9J/2b/c/92/3j/ev99/3//hf+J/43/k/+V/5b/m/+d/5//oP+k/6j/qP+o/6z/
+rf+t/67/sf+x/7P/tP+1/7b/t/+4/7n/uv+8/77/wP/D/8P/wv/C/8b/yf/K/8v/zv/T
+/9X/1//b/93/4f/l/+r/7//y//n/AQAHABAAGAAgACkANAA7AEYAUwBfAGoAeACJAJcA
+pQC2AMkA2QDqAP0AEQEjATMBQgFSAWMBcAF8AYUBiAGLAY4BigGEAXoBcAFgAU0BOgEk
+AQsB8wDaAMAAqgCTAHsAZwBSAD8ALAAdAA8AAADz/+f/3v/V/87/yP+//7r/uP+0/7H/
+r/+v/67/rv+s/6z/rP+t/6v/q/+t/67/rP+v/6//r/+v/6//r/+y/7L/sv+z/7X/tv+3
+/7j/uf+5/7n/vP++/8D/v/+//8H/xf/E/8f/yf/K/8j/yf/J/8z/zf/L/8r/y//O/8//
+zf/L/8z/zP/L/8z/zf/M/8z/zP/O/87/zv/O/87/zv/N/8v/yv/M/8v/zP/L/8n/yf/I
+/8f/x//H/8f/xv/G/8b/xf/D/8T/xv/D/8D/wf/A/8H/wP+//7v/vf+7/7n/uf+7/7z/
+uv+6/7r/uP+5/7j/tv+1/7b/tv+0/7b/tf+0/7T/sv+x/7T/s/+y/7D/sv+0/7P/sP+u
+/6//sP+y/7H/r/+v/67/rv+v/7D/r/+u/6//sP+w/7D/sP+v/7D/sv+y/7L/rv+u/7D/
+sf+x/7D/r/+v/67/rf+w/7H/sf+x/7D/sP+x/7D/r/+w/7D/sP+z/7X/tv+4/7j/uP+4
+/7v/wf/C/8L/wP+//73/vf/C/8X/wv+9/7z/vv/B/8T/x//G/8H/uv+9/8T/xv/C/77/
+uv+z/6j/pP+f/57/ov+i/6j/uv/B/9T/+f8fAD4AYgCHAKsAzQDpABUBSgGIAcsBEAJG
+AnsCvgIPA3kD6gOFBEoFNAYiB2sH+wY1BhgFwwMXAkQAyv6C/XL8BfwK/B/8T/zF/FL9
+x/0Y/kP+bf6P/rL+7f4r/1P/cf+E/4j/hP+C/4X/iP+K/4//k/+V/5f/mf+c/5z/nf+f
+/6D/pP+m/6X/pf+l/6n/qP+n/6n/qf+r/6z/rv+v/7H/sv+x/7L/tP+1/7X/uP+4/7r/
+vP+//7//wf/C/8b/x//M/9D/0//X/9n/3P/h/+X/7f/z//v/AwAJABAAGQAfACsAOQBE
+AE8AWwBqAHkAiACWAKQAtgDIANsA6wD8ABEBJQE1AUcBWAFlAXMBfgGFAYwBjwGNAYoB
+ggF2AWYBVwFGATABGwEEAesA0wC8AKEAigB1AGAASgA6ACcAGAAMAAAA8//p/+P/3P/R
+/8r/yf/F/7//vf+8/7n/t/+4/7j/t/+1/7T/s/+y/7D/tP+3/7f/t/+3/7b/t/+4/7n/
+tv+3/7v/vP+8/73/vf++/7//wP/B/8P/xP/F/8b/x//I/8r/yv/L/8j/yv/M/83/zP/O
+/87/zv/O/8//zv/N/8//z//Q/9L/0f/P/8//zv/O/9D/z//O/8//zv/O/8z/y//L/8v/
+zP/L/8v/yf/H/8f/yP/G/8L/wv/D/8L/w//D/8L/wP++/7v/u/+8/7v/u/+7/7v/uP+2
+/7f/t/+3/7f/tf+1/7b/tf+0/7b/tP+z/7P/sv+z/7P/s/+y/7P/s/+y/7H/r/+v/7D/
+sv+x/7H/sf+w/6//r/+v/63/rv+v/6//rv+x/7L/tP+0/7b/tv+3/7z/wP/C/77/vf+8
+/7n/uf+9/8D/wP+8/7r/vP+8/7z/vP+7/7j/tv+3/7r/vv++/7z/uP+y/6X/oP+b/5r/
+nP+d/6T/sv+5/8j/6/8OAC4ATwB2AJkAtgDQAPUAIwFdAZwB4gEcAlACkALeAj8DoAMq
+BOMEwwXBBm8HcwfpBuMFnwQSA14Bxv8y/tz8RPwj/Bv8LvyL/Bz9ov0C/jH+W/6F/qr+
+5f4f/0f/Zf94/33/ev93/3n/fP9//4H/hf+H/4n/i/+N/4//j/+R/5L/kP+U/5b/lf+T
+/5T/kv+U/5X/lv+V/5f/l/+Z/5f/lf+V/5b/l/+Y/5f/mP+X/5n/mf+a/5n/m/+c/5//
+ov+l/6b/qf+r/6z/rv+0/7r/v//D/8b/zf/X/9z/5f/s//b/AQAMABYAJQA0AEAATQBc
+AGsAfACNAJ8AsQDDANYA5wD4AAkBGAEpATYBQAFJAU4BUQFQAUwBQwE5AS0BHgEOAfoA
+5wDPALgAoQCJAHUAYgBOADoAKAAaAAsA///w/+L/2P/Q/8n/xP+//7n/tf+w/67/rP+q
+/6j/pv+m/6b/pv+l/6X/pf+m/6T/pf+l/6X/pP+m/6X/pf+l/6f/pv+n/6n/qv+r/67/
+rv+u/7D/sP+w/7L/s/+0/7T/tv+4/7n/uf+7/7v/vf++/7//wP/B/8H/wf/D/8L/w//F
+/8X/xv/F/8X/xv/H/8X/xv/H/8b/x//H/8f/xf/F/8X/xP/F/8T/xP/F/8T/xP/E/8P/
+w//A/8H/wf/A/8H/v/++/77/vv+8/7v/uv+6/7r/uf+4/7j/tv+2/7b/s/+z/7T/s/+0
+/7P/sf+y/7T/s/+x/7L/sv+w/7D/sf+w/7D/sv+y/6//rv+w/67/rv+v/67/rv+u/63/
+rf+u/63/rf+t/6//r/+u/7H/sP+v/7H/sf+y/7X/tv+2/7f/u//C/8H/v/++/73/uv++
+/8L/xf/C/77/vf+9/7z/vv+9/7z/uv+4/7v/vv+8/73/uv+3/7D/q/+q/63/sP+4/8H/
+0//g//D/EwA6AGIAhgCuANYA+AAeAVQBlQHRAQsCTgKKAsICDANjA8UDRQTsBLQFkQZq
+B4oH9gYpBhsFmwO4Afv/d/4i/Wn8D/zT+9b70fvc+zX8vfxZ/cj99/0o/mj+pf7Y/hD/
+QP9e/2r/df95/3v/fP+C/4b/iv+N/5P/lv+X/5r/nP+d/6H/o/+l/6f/qf+p/6v/q/+u
+/6//sP+x/7L/tP+2/7X/tv+4/7r/uv++/7//vv+//8T/xf/G/8f/yv/O/9D/0v/W/9n/
+3f/f/+L/5//s//H/+/8BAAYACwAUAB0AJQAvADoARQBRAF4AbAB5AIYAlQCkALMAwwDV
+AOgA/AANAR4BLwE/AU8BXQFsAXcBfwGHAYoBigGFAX4BdQFoAVgBRwEzAR8BCgHzANkA
+wQCoAJIAewBlAFAAPQArABkACwD+//H/5v/f/9X/z//K/8P/vv+5/7f/tP+y/7D/sP+v
+/67/rv+t/63/rP+u/6//q/+u/6//r/+v/6//sP+x/7L/s/+y/7T/tf+3/7j/uP+5/7v/
+u/+8/7z/vf/B/8L/wf/C/8L/wf/C/8P/xP/F/8b/x//H/8j/yf/I/8j/yf/J/8r/y//K
+/8r/yv/K/8r/y//K/8r/yv/J/8r/yv/J/8f/x//I/8n/yf/I/8X/xf/G/8b/xv/I/8j/
+x//F/8T/xf/G/8T/wf+8/7n/uf+6/7r/uf+5/7n/uf+2/7b/tv+1/7P/tP+0/7X/tP+x
+/7H/s/+x/7D/rf+s/6z/rv+v/63/rf+t/67/rf+s/6v/qv+s/6v/q/+r/6v/q/+r/6v/
+q/+q/6r/qf+q/6n/qv+p/6n/qf+p/6n/q/+q/6r/qP+o/6j/p/+o/6r/qv+o/6n/qv+p
+/6r/p/+l/6b/p/+m/6b/qP+o/6j/p/+n/6r/q/+t/6//r/+w/7T/uP+9/7z/t/+2/7f/
+tP+3/77/wf++/7v/uf+4/7n/u/+7/7f/tf+0/7X/uf+7/7j/tP+x/6n/o/+k/6P/pf+r
+/7L/xf/T/+L/AQAqAFIAdQCcAMMA6wAMATsBdgGyAe0BLwJrAp4C4gI4A5oDDwS1BIIF
+WAZAB4QH5wYPBvUEiAPAAfb/ff4v/Uv88fvP+9T70/v1+2L88vyL/ef9D/46/mn+pf7f
+/hX/Rv9h/23/cf9x/3L/dv99/4b/kf+U/4z/gf+D/4z/kP+R/5j/nv+f/57/nf+d/5//
+oP+h/6T/pv+n/6f/qP+r/6r/rv+y/7D/r/+z/7X/tf+0/7T/tf+5/7v/vf/A/8H/xf/G
+/8r/zf/P/9P/2f/d/+H/5//t//P//P8BAAYAEAAaACMAKwA4AEUAUgBhAHAAewCFAJQA
+pAC1AMkA3ADuAP0ADQEcATEBQgFOAVsBagFyAXUBeAF5AXYBbwFjAVYBSQE4ASYBEQH7
+AOMAygCwAJkAgwBtAFgAQwAxACEAEQABAPX/6v/g/9b/0v/M/8b/vv+4/7T/tP+x/7D/
+rf+s/6z/rP+r/6r/qv+r/63/q/+q/6z/r/+v/6//sf+2/7j/tP+x/7P/tf+1/7b/uf+9
+/7z/uv+7/73/vv+//8L/wf/A/8L/w//G/8f/xv/G/8f/yP/L/8//0P/M/8n/yf/J/8v/
+y//M/83/zv/P/87/zf/M/8z/zf/O/8z/yv/J/8r/y//O/83/yv/H/8f/x//I/8f/yP/H
+/8b/xv/E/8T/xP/F/8X/wf+//73/vf+8/77/v/+//7v/uP+4/7f/tv+3/7b/tP+0/7X/
+tv+3/7r/t/+x/6//r/+v/7D/sf+x/7D/sP+w/7L/tP+z/7D/rf+t/7H/sf+s/63/rv+t
+/63/rP+t/6//r/+u/67/sf+x/7P/tf+2/7f/uv+//8H/v/+9/73/vf/A/8P/yP/H/8H/
+wP+//77/wf/B/7//vP+8/7z/wP/C/7//u/+4/7L/qP+n/6j/qf+y/7j/xP/V/+H/+/8i
+AEwAcQCWAMAA6gALATEBbAGsAeoBKQJqAp0C1QIiA4ED7gOBBEgFIgYSB6sHKgc8BjMF
+4wM7Al8Az/57/XD88Pu7+7f7zPve+zD8sPxK/cT9+P0g/lH+i/7J/gD/Mv9W/2n/c/93
+/3j/ev9//4H/hf+L/5D/k/+U/5b/mv+e/6D/ov+l/6f/qP+o/6n/qv+r/67/sv+w/7D/
+s/+z/7X/tv+3/7n/uv+8/7v/vf+//8H/wv/E/8b/x//J/8z/zv/R/9b/1//a/93/3//k
+/+r/8P/2//z/AwAJABAAGQAiACwANQBDAFEAXgBqAHcAhQCUAKIAswDEANYA5wD6AAsB
+HAEtAT4BTQFcAWcBcQF6AX0BfQF9AXgBbwFhAVUBRQE0AR8BCQHxANsAwwCqAJIAfABm
+AFEAPQAuAB4ADgD+//L/5//e/9X/zv/H/8P/vf+4/7b/s/+w/63/rf+u/6z/rf+r/6r/
+qv+p/6r/qv+t/6z/rP+v/6//r/+u/63/rv+y/7T/tv+4/7r/uP+3/7j/uv+6/7z/vf++
+/7//wP/A/8H/v//A/8P/xP/E/8b/xv/G/8j/yf/I/8f/xP/F/8f/yP/G/8f/x//F/8X/
+xv/E/8X/xv/H/8f/x//E/8P/wv/E/8H/wv/C/8H/wf/B/7//vf++/7z/u/+9/7z/u/+7
+/7v/u/+5/7j/tv+2/7b/tf+1/7X/tf+0/7P/s/+y/7L/sP+u/6//sP+v/6//rf+r/6z/
+rf+t/67/rP+s/63/qv+q/6r/qv+q/6r/q/+r/6v/q/+s/6v/qf+o/6n/qv+s/6n/qf+s
+/6v/qv+o/6j/qP+p/6n/qf+q/6r/qv+q/6j/qP+n/6j/qv+q/6j/p/+n/6j/pv+m/6j/
+qP+n/6j/qf+o/6j/p/+n/6n/qv+u/7D/sf+z/7b/tf+7/7v/t/+3/7n/tv+4/7z/vv+9
+/7n/uP+6/7z/vP+8/7j/tf+2/7f/u/+8/7r/tf+w/6n/o/+g/57/of+o/6v/uv/K/9T/
+7f8VADkAXACBAKgAzQDtABQBSQGFAcIBAgJEAnQCrAL4AlkDwANLBBIF8AXoBpgHMAdC
+BiwF3QNIAnIA3P6P/Xn85vu9+8f72Pv++2r89PyF/ef9Fv5E/m/+of7h/hf/Q/9k/3T/
+ev96/3r/ff+B/4X/iv+O/5H/k/+W/5f/mv+g/6P/n/+i/6X/pv+k/6f/qf+p/6v/rP+s
+/6z/rv+v/7D/sf+x/7H/sv+z/7T/tv+1/7f/uf+5/7z/vv/A/8H/xP/G/8j/y//O/9L/
+0v/X/93/4f/n/+7/9P/7/wIACwARABwAJwAxADkARwBSAF4AbAB9AIoAlwCqALsAywDe
+AO8AAAEQASEBMQFBAU4BWwFjAWkBbQFuAWoBZgFeAVIBRAE0ASABDQH4AOAAyACxAJkA
+hABsAFgARAAzACQAEwAFAPb/6P/h/9n/0v/K/8X/wP+6/7b/tP+v/67/rf+t/6z/rP+r
+/6v/qv+q/6j/qv+r/6z/rP+t/6z/rv+u/7D/sP+z/7P/s/+z/7b/t/+4/7j/uf+6/7v/
+vv/A/8H/w//D/8T/w//F/8T/xf/H/8n/x//J/8j/yf/I/8r/yf/K/8r/y//M/8v/yf/K
+/8f/yP/G/8j/yf/L/8v/y//J/8f/w//E/8T/xP/D/8L/wv/A/8D/v/+9/77/vP+8/7v/
+u/+6/7r/uv+6/7T/tv+3/7b/sv+x/7L/sf+w/7D/r/+v/6//rf+t/67/q/+q/6r/qf+r
+/6r/qv+q/6v/rv+v/7D/sP+y/7X/uf+7/7j/tP+2/7P/tf+4/77/vv+6/7j/uP+5/7j/
+uP+4/7P/sv+x/7X/t/+2/7T/sf+r/6L/nP+b/5v/pP+q/7L/xf/R/+T/CQA1AFkAfACm
+AM8A8gATAUoBiAHLAQwCTgKHAr0CBANfA8cDTgQLBeQFywabB1sHYAZYBRkEiAK5ABT/
+vP2Z/PL7sfuk+7/7y/sO/Ir8G/2j/eX9D/5B/nT+sv7w/iT/T/9j/27/c/9z/3X/ev9/
+/4T/if+N/5D/kv+T/5j/mv+d/5//of+j/6T/pf+n/6b/qP+q/6z/rf+y/7T/tP+x/7H/
+tP+2/7f/uv+6/7v/vv+//8D/wv/E/8X/xv/L/8//0f/S/9b/2P/d/+H/5//s//H/+P//
+/wUADQAWAB4AJgAxADsARgBSAGEAbgB7AIkAmQCmALgAyQDbAOsAAAERASQBNAFDAVAB
+XgFqAXUBeQF+AX8BfAF0AWsBXQFPATwBKAERAf0A5QDMALUAnQCEAG4AWQBIADUAJAAS
+AAQA9//r/+H/1//O/8j/wf+9/7j/t/+0/7H/r/+t/6r/qv+p/6r/qv+q/6v/qf+o/6n/
+q/+s/6r/rP+t/7D/sP+x/7D/sf+z/7X/tv+3/7f/uf+5/7r/u/+7/73/vv+//8P/w//D
+/8P/w//C/8P/w//E/8P/xf/F/8b/xf/F/8T/w//C/8P/wf/D/8T/xP/D/8P/wv/A/8H/
+wf+//8D/vv+//8D/vv+8/7r/uv+7/7r/uv+5/7j/t/+2/7X/tf+1/7T/tP+1/7L/sv+y
+/7H/sP+u/63/rv+v/67/rf+t/6r/q/+p/6n/p/+o/6f/qf+n/6f/pv+n/6X/p/+n/6X/
+pf+m/6X/pv+m/6X/o/+l/6j/rP+u/7D/rv+x/7j/u/+3/7P/s/+1/7X/uf+//7//uv+6
+/7j/uP+5/7v/t/+2/7T/tP+2/7r/uf+2/7H/q/+i/5//n/+f/6b/rP+z/8X/0v/n/w0A
+OQBdAIEAqgDUAPYAGgFSAY8BzgEPAlAChAK6AgQDXgPFA0sECAXgBckGmQdIBzUGGwXa
+A1ECigD5/rL9mfz0+7L7pPvD+9H7FfyR/CL9qP3n/RD+Rf54/rj+8v4n/1L/af9z/3j/
+ev9//4H/h/+M/5D/lf+X/5n/nf+f/6L/pf+n/6j/q/+s/6z/q/+u/6//sP+x/7P/tf+2
+/7j/uP+3/7r/u/+7/77/v/+//8H/xP/E/8b/x//K/8v/zf/R/9X/1v/b/97/3//i/+j/
+7f/y//n/AAAHAA0AFQAdACcAMAA7AEYAUwBfAGsAegCHAJcApgC2AMkA2gDqAPwADgEe
+ATABQAFOAVwBaAFxAXgBfAF9AXoBdAFtAWEBUgFBAS4BGgEFAe4A1gC9AKUAjgB5AGMA
+TwA9ACsAGgALAP7/8f/n/9//1v/Q/8v/xP+//7z/uf+2/7L/sv+w/6//rv+u/67/rf+r
+/6v/q/+u/67/sP+w/6//rP+v/7D/sf+x/7D/sv+0/7T/tP+1/7X/tf+3/7j/uP+4/7r/
+uv+6/7z/vP+8/77/v/+9/7//v/+9/77/vv/B/8D/v/+//77/v/++/77/vv+9/7z/u/+7
+/7r/u/+7/7z/u/+6/7v/u/+3/7b/tv+2/7f/tv+2/7b/t/+0/7P/sv+w/7D/r/+v/6//
+rv+u/63/rP+r/6n/qP+o/6n/qf+p/6n/pf+l/6X/pP+j/6T/ov+j/6P/ov+h/6H/n/+f
+/5//oP+g/57/n/+g/5//nf+c/5z/nf+d/5z/nf+c/53/nv+c/53/nP+b/5z/nP+c/53/
+nf+b/5z/nP+b/5v/nf+d/5//nf+d/53/n/+d/57/n/+f/6D/of+m/6f/o/+n/6v/sP+z
+/7H/sP+t/6z/rf+z/7n/tf+y/7D/sf+y/7T/tv+z/67/rP+u/7L/tf+y/6z/qP+i/5b/
+kv+R/4//k/+V/5//rv+5/83/8/8bADsAXgCFAK4AzgDuACIBWQGYAd0BIQJVAoYCywIm
+A4wDAQSyBIQFbgZVB1IHiAZ+BUcE3AIdAWn/B/7U/Pj7r/u9+9z7APxi/On8cP3X/Qr+
+N/5i/o/+0v4O/zj/Xv9x/3X/dP91/3f/e/99/4T/iP+L/4r/jv+Q/5T/lv+Y/5v/nP+d
+/5//nv+g/6D/ov+j/6P/o/+l/6X/p/+n/6r/qf+q/6z/rv+v/7L/s/+0/7L/tv+3/7j/
+uv+9/8H/wv/G/8v/zP/P/9P/2v/d/+H/6P/v//b///8EAA0AFgAeACcAMwA/AEwAWgBo
+AHcAhQCSAKMAtADHANcA6gD7AA0BHwEvAT4BTwFcAWYBbgF2AXoBeQF1AWwBYAFUAUUB
+MwEgAQoB8gDaAMIAqwCRAHoAZgBRAD4ALwAeAA0A/f/y/+b/3v/U/87/x//D/77/uv+2
+/7H/r/+v/6//rP+u/6//rv+t/63/q/+s/67/rv+u/7D/sf+w/7L/tP+z/7T/tv+2/7b/
+uf+7/7z/vv+9/73/vv/A/8P/w//F/8f/x//H/8f/x//H/8r/y//L/8z/zP/L/8z/zP/L
+/8z/zP/M/8v/zv/P/83/zP/N/87/y//M/8v/yv/K/8r/y//M/8n/x//I/8j/x//F/8T/
+xf/F/8X/w//B/8D/v/++/7//vf++/73/u/+6/7n/uv+7/7r/uP+4/7j/t/+4/7b/tP+0
+/7X/tP+y/7L/tP+y/7L/s/+w/7D/sf+x/7D/sP+x/7D/sf+x/7H/sf+1/7j/tv+4/7r/
+v//D/8X/wP+8/73/u//A/8X/x//D/77/vv+//77/wf/C/8H/u/+6/73/w//D/8H/u/+2
+/6z/of+e/5z/mv+e/6D/qv+3/8H/2v8BACQAQQBnAIwArwDJAOoAHAFRAZAB0gEXAkwC
+hALNAicDiQP+A6kEdgViBj8HbgcEBy4GBwWiA9gBFwCM/hv9Pfz8+/n7BPwy/K78Qv29
+/Qv+NP5g/or+vf7//jL/WP9z/3//gf9+/3//gf+G/4b/if+M/4z/kP+U/5b/mP+a/5v/
+nP+d/5//n/+f/6D/oP+g/6D/of+i/6P/pP+k/6T/pP+k/6b/qP+q/6v/rP+t/67/r/+v
+/7D/tP+1/7n/vP++/8H/xP/I/8z/zv/U/9j/4P/m/+7/9f/9/wUADgAWACEALAA4AEUA
+UgBeAGwAegCKAJoAqwC8AM4A4ADyAAUBFgEnATYBQwFRAVwBZQFqAWsBawFmAV8BVQFH
+ATgBJQERAfsA5gDQALgAowCLAHQAXgBMADkAJwAXAAwA///y/+f/3//X/9D/yP/D/7//
+vf+5/7X/s/+v/7D/sP+v/6z/qv+s/63/q/+s/63/rf+t/67/rf+v/7D/sP+x/7T/sv+y
+/7P/tf+3/7j/uf+7/7z/vf++/73/v//D/8P/wv/D/8T/xf/G/8b/x//I/8n/yP/J/8r/
+zf/L/8r/yv/M/8v/y//K/8r/yv/M/8z/yv/L/8z/y//L/8r/yf/J/8n/yP/H/8f/x//G
+/8b/xf/E/8T/xf/D/8H/wP+//8H/w/+9/7v/vf++/7v/uv+5/7r/uv+6/7j/tv+0/7X/
+tP+3/7X/tf+0/7T/sv+y/7L/sv+x/7P/s/+y/7H/sf+w/7H/sP+w/7D/sP+v/63/r/+x
+/6//r/+u/63/rP+u/6//rv+v/7H/sv+z/7f/uP+6/7//w//B/7//vv+7/7z/wP/F/8b/
+wf++/77/vv++/7//vf+5/7r/uf+8/8L/xf/B/77/u/+y/67/rv+v/7b/vf/K/97/6v/+
+/yMATgB1AJsAxQDvABIBOgF3AbkB9QEvAnECqgLmAjcDkQP2A4MENQUEBuUGiQdBB4QG
+ngVtBMEC1QA3/8T9w/xM/Pv73fvr++H7EPyH/CD9q/3y/Rv+Tv6M/sX++f4t/1f/af9y
+/3f/eP95/33/hP+I/4r/jf+Q/5T/lv+Y/5n/mf+c/5//ov+i/6T/pf+l/6f/qP+p/6r/
+rP+u/67/rv+w/7D/r/+y/7P/tf+3/7n/uv+7/7v/u/+//8L/xP/H/8r/zf/Q/9L/1v/Z
+/9//5P/q//L/9//+/wYADAAVAB0AJgAvADsASABUAGEAbwB8AIoAmQCpALkAywDdAO8A
+/gAPASABLwE/AUwBVgFdAWUBaQFpAWYBXwFXAUwBPgEsARoBBgHzAN4AxwCwAJkAgQBt
+AFkARgA0ACUAFgAIAPv/7f/k/9z/1P/O/8j/xP+//7z/uf+2/7X/s/+y/7H/sv+z/7L/
+sf+x/7D/sP+x/7H/sv+3/7f/tv+5/7r/uP+3/7r/u/+7/7z/v//A/8L/wf/B/8L/xP/F
+/8b/xf/I/8j/yP/J/8v/yv/L/8z/zf/O/8//zv/O/8//zv/O/8//0P/P/9D/0P/R/9H/
+z//O/8//0P/Q/9D/0P/R/8//zv/Q/8//zP/M/8z/y//M/8z/zP/M/8v/yv/I/8j/yf/I
+/8j/x//G/8X/xf/E/8P/w//B/8D/v//C/8H/v/+9/77/vf+9/7v/vP+8/7z/uv+6/7r/
+uv+5/7j/uP+4/7r/uv+5/7j/uf+4/7f/t/+5/7f/tv+4/7f/t/+3/7X/tf+2/7X/tP+0
+/7X/tf+2/7f/tv+0/7P/tP+1/7X/tv+2/7X/tv+2/7X/tP+0/7X/tv+2/7X/tv+2/7T/
+s/+2/7T/tP+1/7b/tf+2/7f/tf+1/7X/tf+1/7b/t/+2/7f/uf+7/73/wf/A/8D/wv/F
+/8f/xv/G/8f/xv/C/8D/vv+8/7v/u/+7/7b/tP+1/7j/uP+6/7v/uv+4/7z/vv+8/7v/
+uP+v/63/sf+2/7r/vf/F/9P/2v/p/wgAKwBNAHUAngC8ANEA6AAbAVoBlQHPAQoCQQJy
+ArEC/QJbA9cDgARYBVcGTAePB/gGGgYcBcED+QExALb+Yv2I/Cn84/u2+5f7nfvM+yr8
+xfxn/cr9/f05/oD+t/7v/in/Uf9m/3P/ff9//4H/h/+L/5L/l/+Z/57/of+k/6j/qf+q
+/6//s/+0/7X/tv+3/7b/t/+5/7r/vP+9/73/vv++/77/vv/B/8H/wv/E/8b/x//G/8b/
+x//H/w==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V3</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>2857355264</LeadDataCRC32>
+         <WaveFormData>
+1//Y/9n/2f/a/9j/2P/Y/9j/2P/b/9r/2f/a/9n/2P/Y/9n/2f/Y/9j/2P/Z/9n/2f/W
+/9b/1v/X/9X/0//S/9X/1f/V/9P/0v/S/9P/0f/R/9H/0f/R/9H/z//Q/9D/zv/M/83/
+zP/M/8z/y//I/8n/yP/I/8j/yf/J/8f/yP/I/8b/xv/E/8T/xf/J/8b/xf/G/8f/xP/E
+/8P/xP/F/8X/xf/F/8T/xf/F/8T/wv/E/8b/w//B/8X/x//G/8T/xf/F/8X/w//E/8f/
+xv/G/8b/xf/D/8T/xP/D/8L/xP/F/8X/xf/E/8X/xf/E/8P/xP/F/8T/xv/G/8P/xP/E
+/8X/xf/F/8P/xP/E/8X/xf/F/8T/xf/D/8T/xf/G/8X/xf/D/8X/xv/G/8b/x//F/8P/
+xP/F/8b/xf/E/8T/xf/F/8X/yv/M/8v/zf/Q/9H/0P/S/9X/1f/W/9j/2P/U/8//zf/N
+/8//0v/U/9L/0v/S/9P/1f/S/8//0f/R/9X/0//U/9H/zf/K/8z/z//Q/9X/3v/w/wEA
+CgAcADMASQBhAHwAmwCyAMIA2wAGATUBZQGZAdMBBAIsAl0CmQLiAkMDvgNoBEIFDwZ0
+BloG/QXBBU8FhgSeA8gC+wFPAdIAeAAxAK//I//S/rj+7f4z/zr/If8g/yP/Kv9S/3r/
+lP+n/6z/rf+n/5//nP+a/5f/mP+U/5T/k/+U/5P/lP+R/5L/kf+R/47/j/+M/43/i/+M
+/4z/jf+K/4r/iP+H/4X/hP+C/4L/gP+A/3//gP9//33/fP97/3n/d/91/3b/c/9z/3P/
+cf9w/3D/bP9t/2z/bP9s/27/bf9t/27/cf9w/2//cv92/3f/fP+B/4L/hv+N/5L/l/+g
+/6n/r/+5/8H/zf/Y/+T/7P/3/wIADQAZACIALAA1ADwARABMAFIAVQBXAFoAWgBZAFgA
+VwBUAFAATgBIAEIAPQA5ADEAKQAjABwAFQAQAAsABQD///z/9//0//D/7f/o/+X/4f/g
+/97/3f/c/9n/2P/Z/9b/1f/U/9T/1v/V/9T/0v/S/9L/0v/S/9P/0//T/9X/1v/X/9j/
+1//X/9f/2P/Z/9n/2P/X/9n/2//b/9r/2f/a/9r/2v/c/9v/3f/e/93/3f/d/93/2//c
+/97/3P/d/9z/3f/d/9z/3f/c/9z/3v/a/9v/2f/Y/9r/2f/Y/9j/2P/Y/9f/1v/W/9b/
+1f/U/9P/1P/T/9P/0v/R/9L/0P/P/87/zv/P/83/zf/L/8z/zP/N/8v/yP/I/8j/yf/G
+/8X/x//F/8b/xf/D/8P/wv/D/8T/xP/C/8H/wv/C/8P/wf/C/8P/wP++/8D/wP/A/8D/
+v/++/7//vv++/7//wP/A/77/vf+//73/vv+9/77/vf+9/77/vv+9/73/vP+8/7z/vv++
+/77/v/+9/7z/vP+9/73/v/+9/7z/v//A/8D/v//A/8L/w//D/8P/xv/L/83/zf/M/8z/
+zP/M/9H/2P/X/9T/0//R/9P/1//Z/9f/0//O/8z/0P/U/9X/0f/N/8v/xv/G/8r/0P/X
+/+H/6f/4/wYAFQAtAEoAZwB9AJYAsADIAOQADAE4AWoBnwHYAQgCMAJkAqYC/QJgA+cD
+kgRHBQsGVwYpBt0FeAX5BDIEPANdAp0B9wB/AEcAGQCg/1P/Yv9+/5b/gf9e/0L/K/9A
+/17/dv+W/6v/r/+p/6D/mP+T/4//jP+J/4r/if+H/4f/if+F/4H/f/9//4D/gP9+/3//
+f/99/3v/fP96/3b/dP92/3b/dP9z/3T/cf9v/2//bP9t/2z/af9p/2r/a/9o/2b/Zf9j
+/2H/Yv9j/2D/Yf9h/2H/Xv9b/1r/XP9f/17/X/9g/2P/ZP9h/2L/Zf9o/2v/b/93/3r/
+fv+E/4v/kf+a/6L/rf+4/8H/yP/S/9z/5//w//j/AQALABYAHQAlACoALgAxADMANAAz
+ADQANAAyAC8ALQAoACMAIAAbABUAEAAMAAoABAD+//f/8v/v/+v/5//j/9//4P/d/9r/
+1f/W/9X/0//Q/9D/0P/Q/8//z//O/87/zf/O/8z/zP/O/83/zv/Q/8//zv/O/87/zf/Q
+/9L/0v/T/9T/1P/U/9P/0//T/9X/2f/Y/9j/2v/Z/9j/1v/V/9f/2v/a/9j/2v/d/9z/
+2P/X/9f/1//X/9j/2P/Y/9n/2P/Z/9j/2P/Y/9n/2f/Z/9f/1//X/9b/1v/V/9P/1f/S
+/9H/0v/S/9L/0f/O/87/zv/O/8z/zv/N/8v/y//K/8r/yf/H/8X/x//G/8X/xf/E/8P/
+w//D/8L/wf/C/8D/wP/A/7//vv+9/77/vf+8/73/vf+9/7//vP+6/7j/uf+8/7z/uv+4
+/7n/uf+6/7r/uf+5/7b/uP+5/7n/uv+6/7r/uf+4/7j/uf+5/7n/uv+7/7r/tf+2/7j/
+uP+4/7b/tf+3/7f/tv+4/7j/uP+2/7f/t/+4/7n/uP+5/7r/uP+6/7v/vP++/77/wP/A
+/8T/x//K/8n/yP/K/8j/yP/N/9H/z//M/8r/zP/Q/9P/1v/V/9D/y//M/9D/0v/Q/83/
+y//G/7//wf/G/8j/z//U/9r/6P/z/wYAHwA9AFUAagCBAJwAtADLAPAAHQFQAYcBvQHp
+ARMCSAKMAuYCUgPeA4oEWAUnBpgGogZNBsUFKAU6BCYDSQKUAd0AWAAUALf/T/9E/23/
+g/96/1z/RP8l/xz/R/9z/4r/o/+x/63/ov+a/5T/kf+N/4v/if+I/4n/iP+H/4b/hP+C
+/4D/gP9+/33/f/9//4D/gf99/3z/e/96/3j/ev95/3r/ef95/3X/cv9v/2//bf9t/2z/
+bP9s/27/a/9m/2T/Y/9j/2X/Zf9k/2L/Yf9f/1z/Xv9f/1//YP9i/2H/Y/9m/2f/af9r
+/23/b/93/33/g/+I/4//lf+e/6b/rf+1/8L/zv/b/+f/9P/+/wgAEgAcACcAMQA9AEYA
+TABSAFQAVQBXAFkAVwBWAFQAUQBOAEcAQgA6ADIAKwAmAB4AFwAUAA8ACgAEAAAA/P/z
+/+7/7f/q/+f/5f/l/+H/3f/d/9v/2f/Y/9j/1//V/9T/1P/U/9T/1f/U/9X/1v/X/9f/
+1v/X/9b/1v/W/9b/2P/Z/9v/2//b/9z/3P/c/9z/3P/f/+H/4P/i/+D/4P/i/+D/4P/i
+/+P/4//j/+T/4//h/+L/4f/h/+D/4f/h/+D/3//g/+H/3//d/9//3f/d/9z/3P/b/9v/
+2//Z/9j/1f/V/9b/2P/V/9P/0//S/9H/0P/Q/9D/zv/M/8z/zP/K/8r/y//J/8f/xv/G
+/8f/xv/G/8b/xf/E/8T/w//C/8T/wv/D/8T/wv/C/8H/wf/A/8H/wv/A/8D/wP/C/8H/
+wf/A/8D/wf/B/8D/wP/B/7//v/+//7//vf+//8L/xP/E/8X/xv/H/8v/zv/Q/83/zP/N
+/8r/y//Q/9T/1P/R/9D/0f/T/9b/1f/T/9D/y//M/8//0v/T/9L/z//K/8T/xf/G/8n/
+z//V/9z/6P/y/wAAGwA5AE4AYgB7AJQAqgDAAOIACAE4AW0BpAHQAfwBMwJ2As8CMwO6
+A2cEOwUkBtQGGwfkBkkGlQWxBMED6AIPAjkBkgAjAJz/A//j/h//Uf9a/0P/Mf8j/yD/
+Sf9x/4b/nP+o/6X/nv+V/43/iP+G/4L/gf+C/4D/f/9+/37/ev96/3b/c/91/3X/dP9x
+/3H/bv9u/2v/af9m/2b/Zv9m/2T/Yf9f/1z/Wv9Y/1T/U/9U/1L/UP9O/0z/Sf9I/0f/
+RP9E/0T/Q/9C/z//Pv88/zv/PP85/zf/Of87/zv/Pf89/z3/QP9C/0L/Rv9M/1H/VP9b
+/2D/Zv9t/3X/ff+H/5H/m/+l/7L/vP/F/8//2P/j/+3/9//+/wcADgATABYAGQAbAB0A
+HwAeABwAGgAYABUAEgAPAAkABAADAAAA/P/5//L/7//q/+b/4//g/93/2//Y/9f/1f/U
+/9H/zv/N/83/y//L/8z/zv/O/87/y//L/8r/yf/J/8r/yv/L/8v/zP/K/8r/y//K/8v/
+zf/N/8//z//P/87/0P/P/87/zv/S/9H/0f/T/9T/0//U/9P/0//U/9T/1P/X/9X/1f/V
+/9X/1f/U/9T/1//W/9b/1//X/9X/1v/V/9X/1f/W/9T/1v/W/9T/0v/U/9H/0P/R/9P/
+0v/Q/8//z//N/83/yv/L/8v/y//K/8n/yP/I/8b/x//F/8T/w//F/8T/wv/E/8X/w//E
+/8L/wP/B/8P/wv/B/8L/w//C/8L/v/++/77/wf/B/7//v//C/77/vf+9/7z/vv++/77/
+vv/A/7//vf+9/73/vf++/8D/wP/A/8H/wP/B/8T/xP/D/8X/y//R/9H/0P/P/87/y//N
+/9H/1P/U/9P/1P/T/9P/1f/U/9H/z//O/9H/1P/T/9T/0f/O/8v/yv/N/9T/3v/r//f/
+BwAUACAAOABTAG8AhwChALsA0gDuABgBSAF7AbAB7QElAlkClQLeAjoDqwM7BPEEtQV7
+Bs8GswaDBiEGcwWLBKIDxgLyAVgB4gCDADIAjP/9/vD+E/9V/2n/Sf8s/yf/Nf9P/3P/
+kv+j/6f/p/+i/5n/k/+R/47/jP+K/4n/iv+I/4b/g/+D/4P/gv+C/4L/gf+B/4H/f/9+
+/3//fv98/3r/ff98/3r/ef94/3X/c/90/3T/cP9x/3H/bv9u/23/av9r/2n/aP9n/2j/
+Zv9l/2X/Zv9j/2P/Zv9l/2P/ZP9j/2X/Z/9p/2n/bP9w/3L/df97/37/gv+J/4//lP+c
+/6P/rP+z/77/x//P/9r/4//u//f/AAAKABQAHQAjACoALwAyADUAOwA7ADwAPQA+ADsA
+OQA3ADMALgApACMAHwAaABQAEQANAAYAAgD+//j/9f/y/+3/6//m/+X/4//h/93/3P/b
+/9r/2P/X/9b/1v/W/9b/0f/R/9L/0f/O/87/0P/S/9H/0f/Q/8//0P/R/9L/1P/T/9P/
+0//T/9L/0v/U/9T/1P/U/9P/0//U/9X/1f/V/9T/0//U/9b/1v/W/9b/1v/W/9j/1//W
+/9b/1v/X/9f/1//X/9b/1f/U/9T/1P/V/9P/1P/T/9P/0//R/8//zv/O/9D/0P/R/9L/
+0f/O/8z/zP/N/8v/yP/E/8P/wv/E/8T/wv/B/8H/wP/A/8D/v/+//77/vP+8/7z/u/+6
+/7v/vP+8/7v/uP+2/7b/tv+4/7b/tv+3/7n/uP+3/7T/tP+1/7X/tP+0/7X/tf+2/7b/
+s/+0/7L/sf+x/7P/s/+z/7P/tP+z/7L/s/+0/7P/sv+y/7L/sf+z/7T/tf+x/7L/tf+1
+/7T/sv+x/7P/s/+y/7L/s/+y/7P/s/+z/7X/tv+4/7n/uP+4/73/wf/E/8X/w//D/8L/
+wv/E/8r/zf/M/8n/yP/J/83/zf/M/8f/xv/G/8b/yv/N/8r/x//F/8D/wP/E/8r/0f/b
+/+T/9v8CAA8AJQBCAGAAeQCQAKsAxADdAAUBMAFgAZQBzgEDAjECagKvAgcDcAP4A6YE
+XQUiBoYGcgY8BtUFRwV4BIADngLOASoBuwByAC0AnP8u/zD/Vf+J/4X/Xv84/yL/Nf9U
+/3H/kf+i/6T/n/+X/47/i/+I/4n/jv+L/3//cf9x/3b/df90/3X/dv93/3P/cP9x/3H/
+cv9w/3D/b/9u/23/a/9s/2z/bf9w/2z/Z/9m/2X/ZP9i/1//YP9h/2H/Xv9d/1r/Wv9X
+/1j/V/9Y/1j/Wf9W/1b/VP9U/1P/Vf9U/1T/V/9Y/1j/WP9a/1z/YP9m/2z/b/9w/3T/
+ef+C/4j/kv+a/6D/pv+w/7//yf/Q/9r/5f/v//X///8IABMAGgAdACAAJQAoACoALAAt
+ACwALAApACgAJgAiAB4AFwASABAACwAIAAQAAAD6//f/9f/y/+3/5//j/+L/4//f/9z/
+2v/X/9f/1v/U/9P/0v/T/9T/0P/N/87/0P/P/87/z//W/9f/0//P/8//0P/P/8//0v/V
+/9X/0v/T/9P/1P/S/9T/0v/T/9X/1v/Y/9n/1v/W/9f/1v/Y/93/3v/a/9n/2f/X/9n/
+2v/Z/9r/2v/d/9r/2v/Y/9n/2v/b/9j/1v/V/9f/2P/b/9r/1//V/9P/0v/V/9T/1P/T
+/9T/0v/P/8//z//P/9D/zf/L/8v/y//J/8v/y//N/8j/xf/G/8b/xP/G/8X/wv/D/8T/
+wf/F/8j/xP+//7//vf++/7//wP++/77/vv+//8H/xP/C/7//vP+9/77/v/+8/7z/vf++
+/73/vf+8/73/vv+//7//wP/B/8T/xv/F/8b/yv/N/8//z//O/9D/z//S/9T/2//Z/9b/
+1P/U/9X/2//a/9b/0//T/9L/0//U/9X/0v/R/83/yf/L/9H/1v/i/+v/+f8JABQAKABE
+AGMAewCSAK0AyADfAP4ALQFeAZMBywEDAjACXwKaAuoCTAPFA2gEHQXkBXkGbgY0BuMF
+bAXABNAD4QIGAlIB0gB7AEYA6f9i/zz/U/+A/5D/bf9I/yf/Kv9I/2P/gv+d/6f/pv+g
+/5j/j/+L/4b/hf+E/4X/hf+A/3//f/99/3v/ev98/3z/fP96/3r/ev96/3r/eP9z/3P/
+dP90/3X/c/9z/3P/cP9t/2v/a/9r/23/a/9q/2n/Zv9l/2P/YP9g/2P/YP9h/2H/YP9e
+/1z/Wv9b/1v/W/9b/1z/XP9h/2L/Yv9l/2j/av9v/3X/ev9+/4P/iP+N/5T/nf+m/67/
+tv/B/8z/1f/e/+f/8f/6/wIACgATABsAIAAkACcAKQAsAC4ALAAsAC4ALQApACYAIQAc
+ABcAEgAOAAwACQAEAAAA/P/2//H/6//p/+f/5P/g/9//3f/Z/9b/1f/T/9H/z//P/8//
+z//O/87/zf/M/8n/yv/M/8//zv/M/8v/zf/O/83/zv/P/8//zv/O/8//0f/S/9L/0P/Q
+/9H/0f/S/9P/0v/T/9X/0//T/9T/1P/V/9b/1v/Y/9b/1P/U/9T/1f/T/9L/1P/U/9L/
+1P/T/9L/0f/T/9L/0f/Q/9D/0P/Q/87/z//N/8z/zf/M/8v/yv/K/8r/yf/I/8f/xv/F
+/8X/xv/G/8b/w//D/8H/wP/C/8H/wP/A/8H/wf/B/8H/vv+8/77/vv+8/77/vf+8/7z/
+vP+8/7z/uv+5/7r/uv+6/7n/uf+4/7n/uf+4/7j/uP+5/7n/uP+4/7j/uf+4/7b/tf+3
+/7j/uP+4/7j/uP+3/7X/t/+4/7n/uP+5/7j/uf+2/7f/uf+5/7j/tf+2/7j/t/+2/7f/
+t/+2/7f/t/+4/7j/uf+5/7r/uv+9/77/v//A/8P/xP/K/8r/x//H/8r/yP/G/8v/0P/Q
+/9D/z//P/9P/1P/T/87/yv/K/83/0P/T/9H/zP/J/8X/wv/D/8j/0P/b/+T/8P///wkA
+GgA3AFEAaQCBAJ0AtgDNAO0AFgFDAXcBrQHjAQ4CPgJ4AsYCIgOYAzcE7AS2BVcGZAYr
+BsQFUAWwBL4DygL6AUYBuABkADQAz/9e/1X/d/+Y/5X/cv9V/zf/Nv9b/3T/jv+o/67/
+q/+i/5n/lf+P/4z/iv+K/4n/iP+G/4T/gv+C/4H/fP97/33/fP95/3r/e/94/3f/df91
+/3P/c/9x/3H/cf9w/23/av9p/2f/aP9n/2b/Zv9k/2P/Yv9g/1z/XP9b/1r/Wv9Z/1j/
+Vv9V/1X/Uv9S/1H/Uf9S/1H/U/9T/1T/WP9X/1f/Wf9c/2D/ZP9q/2//c/94/3//hP+M
+/5X/nv+n/7D/vf/F/87/2f/h/+j/8//8/wMACgARABUAGgAdAB4AIAAjACIAIgAgAB8A
+HgAYABQAEQAOAAwABwAGAAAA+//4//T/8P/t/+r/5v/k/+H/4P/d/9r/2P/W/9X/1P/T
+/9P/0f/R/9D/0P/R/9D/zv/N/83/0P/Q/9D/0P/R/9D/0P/Q/87/0P/T/9L/0//T/9L/
+0v/V/9X/1f/V/9f/1v/Y/9f/1v/X/9j/1v/X/9j/1//X/9j/2f/Z/9f/1//X/9X/1f/X
+/9X/1f/T/9P/1P/U/9X/1f/T/9D/zv/Q/9D/0P/P/83/y//K/8r/y//K/8v/yf/J/8j/
+xv/E/8T/xf/G/8L/w//E/8L/v/+9/77/vv++/77/vf++/73/uv+6/7z/uf+5/7r/uP+5
+/7r/uf+6/7r/vP+9/77/vv/A/8P/x//I/8b/w//F/8T/xf/I/87/z//L/87/zf/M/87/
+0P/O/8r/yf/I/8n/zv/O/83/yP/E/8D/wf/F/8r/1v/i/+r/+v8HABcAMgBSAG0AggCc
+ALcAzgDoABMBQgF5AbMB7wEgAk4CiALRAisDmgMyBOQEogVbBnYGMwbrBX8F5QQHBBMD
+NwJ3AeoAiABQAAwAf/9B/1D/cv+L/27/S/8t/x//Ov9Z/3T/lv+i/6P/n/+X/4//iv+G
+/4P/gv+C/4L/gf+A/4D/fv99/3z/ev95/3f/d/96/3n/eP92/3X/df92/3b/df9y/2//
+cP9y/2//bP9q/2j/Zv9n/2j/Z/9m/2X/Yf9h/2P/Xv9c/13/XP9b/1z/Xv9b/1n/Wv9a
+/1j/Wf9b/13/X/9h/2P/ZP9m/2n/bf9y/3j/ff+E/4r/kP+X/53/pv+v/7z/xf/M/9j/
+4//r//X//f8FAA0AFgAcACEAJgApACoAKQAoACYAJQAjACMAHgAaABcAEgAOAAoABAD/
+//v/9//y/+7/6//l/+H/3v/c/9n/2f/X/9X/0//R/8//zv/O/83/zP/M/83/zP/L/8v/
+zP/M/8r/yf/K/87/zf/N/87/zf/N/87/zv/P/8//0f/S/9L/1P/T/9P/1P/T/9T/1P/V
+/9b/1//W/9f/1v/X/9X/1f/W/9f/1//Y/9n/1v/V/9X/0//U/9P/1f/V/9X/1P/T/9T/
+0//Q/9D/z//Q/9H/z//P/83/zf/M/8v/y//K/8n/yf/I/8f/yP/H/8X/xf/E/8L/xP/F
+/8P/w//C/8D/wP/A/73/vf++/73/vv++/73/vP+8/7r/vP+8/7r/uf+7/7n/vP+7/7f/
+tv+4/7j/uf+5/7n/uf+5/7v/v/+//8D/v//C/8j/y//J/8j/x//J/8n/y//Q/9H/0P/R
+/9H/0v/S/9T/0v/N/8v/y//O/9D/0//S/83/x//E/8T/yP/O/9r/4//s//z/CAAZADUA
+VgBvAIcAoQC8ANUA8AAaAUgBfAGzAewBHQJKAoECywIlA5ADIwTSBI8FQQZXBhIGwAVb
+Bc0E8gMEAy4CcwHjAH8ATgAZAJT/Vv9k/37/kv9y/0//Nf8o/0L/Xf95/5j/qP+p/6T/
+nf+W/5L/jv+L/4r/if+H/4b/h/+G/4P/g/+A/3//fv9+/3z/e/97/3r/eP93/3X/df9z
+/3X/c/9y/3D/cP9s/27/a/9q/2n/aP9l/2X/Zf9k/2H/Xv9c/1z/Wv9b/1r/Wf9X/1f/
+Vf9V/1X/Vf9U/1X/Vv9X/1j/WP9Z/1z/YP9h/2P/af9t/3P/ef9+/4X/i/+S/5v/pf+t
+/7b/wv/L/9T/3f/n//D/+f8EAAwAEgAYAB4AIQAkACYAJgAnACUAJAAiACAAHQAZABYA
+EQANAAkAAwD+//z/+P/1//H/7f/o/+b/4v/f/97/3P/Z/9n/2P/U/9P/0v/R/9D/0f/Q
+/87/zv/P/87/zv/P/87/y//M/83/z//P/87/zv/P/8//z//Q/9H/0v/T/9P/0//S/9P/
+0//T/9T/1P/V/9f/1//W/9b/1v/U/9X/1f/X/9f/1//X/9f/1//V/9X/1f/U/9P/1P/U
+/9P/1P/S/9L/0f/Q/9H/0f/P/83/zf/O/83/zP/L/8z/zP/L/8v/yP/H/8f/xv/G/8T/
+w//D/8P/xP/D/8H/wf/A/8D/wP+//7//vv+9/77/vf+8/7v/uf+5/7r/uf+6/7n/uf+5
+/7j/uf+3/7b/tv+3/7f/tv+2/7b/t/+2/7T/tf+0/7P/tf+2/7T/s/+0/7T/tP+z/7P/
+tP+0/7P/tf+0/7T/tf+0/7b/tv+1/7b/tv+2/7b/tv+4/7j/uP+6/7v/uP+9/8L/xv/J
+/8j/x//E/8T/xf/M/9H/z//P/83/zv/P/9L/1P/S/8z/y//M/9D/0v/Q/8z/yf/F/7//
+wf/F/8j/z//W/+D/7v/4/woAJQBFAF0AcwCMAKgAvwDZAAIBLgFiAZsB0wH/ASoCXgKl
+Av0CZwP4A6YEbgUwBm0GRQbaBWAF0wToA98C+wFEAaIAOAAOAMr/WP84/1j/cf9z/1f/
+Pv8i/xv/Rv9m/4D/nv+p/6T/nv+X/5L/i/+I/4b/hv+G/4T/g/+E/4P/gf9//33/fP97
+/33/ev95/3r/e/94/3b/df9y/3D/cf9w/3D/cP9v/27/a/9o/2j/aP9o/2T/Zf9l/2L/
+YP9f/2D/XP9a/1z/W/9a/1r/Wv9Z/1f/Vv9U/1b/WP9X/1f/W/9Z/1n/XP9e/2D/Zf9q
+/27/c/95/4D/hP+M/5X/nP+j/67/uf/D/87/2f/i/+3/9f/+/wkAEgAaACEAJgArADAA
+MwA0ADEAMgA0ADAALgArACUAIgAcABoAFAAQAAoABQACAP//+v/1//L/7v/p/+f/5f/i
+/9//3//d/9v/2P/Z/9j/1//W/9f/1//Y/9f/1v/V/9X/1f/V/9b/2P/Y/9j/2v/Y/9n/
+2P/Y/9r/2//a/9v/3f/d/97/3//e/93/3v/f/9//3//g/+H/4f/i/+D/3//g/+H/4P/g
+/+D/3//e/97/3//f/9//3P/c/9//3P/c/9n/2f/X/9f/1//X/9T/1f/V/9T/0f/R/9D/
+0P/Q/8//zv/O/87/zP/J/8n/yf/H/8f/xf/E/8b/xv/H/8b/w//D/8P/w//E/8L/wv/B
+/8H/wP++/77/wP+//7//wP+//7//v/++/7//vv+//73/wP+//7//wP/D/8b/xP/F/8f/
+zP/R/9L/z//O/8//zv/Q/9T/1v/W/9P/0v/W/9n/2//a/9f/0v/Q/9L/1v/Z/9j/1f/R
+/8n/w//D/8n/zf/U/9v/5//x//v/EAAuAEkAXgB2AJEAqAC8ANkAAwEuAWABmAHOAfgB
+KAJkArACCwN9AxkE1gS1BYYG4wbaBl0GuAXyBOUD4QIEAjUBgwAKALj/Nv/B/tD+Df80
+/zP/Hf8T/wf/HP9R/3P/jf+i/6j/ov+a/5T/kP+O/4j/iP+I/4T/h/+I/4b/hf+D/4L/
+gf+A/3//gP9+/33/fP97/3r/eP93/3b/df90/3P/cf9w/2//bf9s/2v/aP9n/2b/Zf9j
+/2H/Yf9e/17/Xf9b/1r/W/9Z/1j/V/9X/1P/Vf9V/1X/Vf9Y/1j/Wf9a/1r/Xf9g/2P/
+Zv9q/3H/df96/4D/h/+O/5b/n/+n/7T/vf/G/9L/2f/l//D/+f8BAAkAEwAbAB8AJAAn
+ACkAKgAqACkAJwAmACUAIgAdABgAEgAOAAkABAD///z/+f/0//D/7v/q/+T/4P/c/9r/
+2f/V/9P/0v/P/87/zv/N/8r/yP/J/8n/yf/K/8r/yf/I/8j/yP/J/8j/yP/L/83/y//K
+/8v/y//M/87/z//O/8//0P/R/9D/0f/T/9P/0f/S/9T/1v/V/9X/1//X/9b/1v/X/9f/
+2v/Y/9f/1//Y/9f/1//W/9X/1v/X/9f/1f/V/9b/1f/T/9X/1P/S/9L/0v/R/9H/0P/P
+/87/zf/M/8z/zf/M/8v/yv/I/8n/yv/G/8b/x//H/8b/xf/E/8T/xP/F/8X/wf+//7//
+wv/D/8P/wf/A/8D/v//A/8D/v/+//8H/wf/A/77/vf++/77/vf+9/8D/wP++/7z/vf++
+/73/vP+8/7z/vP++/77/vv++/7//v//B/8T/xP/H/8v/z//O/8z/y//K/8z/z//U/9f/
+1P/T/9L/0f/T/9T/0v/O/8z/zP/P/9X/1v/V/9L/0P/L/83/0P/Y/+L/7v/7/w0AGQAo
+AEMAYAB8AJQArwDKAN8A/wAuAWABlQHLAQcCOgJuArAC/gJfA9gDdgQwBfYFoAa3BpIG
+UwbVBRYFJwRIA20CugE4AcgAeQATAGH/Df8g/1T/gf9w/0z/M/81/0v/Z/+G/6H/qf+p
+/6X/nP+U/5D/jf+J/4j/h/+F/4T/hP+C/4D/ff98/3n/ev96/3n/ef94/3f/d/91/3X/
+cv9x/3D/cP9u/27/bP9r/2n/af9o/2b/Zv9k/2H/Yv9h/1//Xf9c/1n/Wf9Z/1j/Vv9X
+/1b/VP9T/1T/Uv9T/1T/VP9U/1b/V/9X/1r/XP9d/2H/Zf9p/27/dP96/3//h/+P/5b/
+nf+n/7D/uf/H/8//1v/f/+j/8v/6/wMACQAOABUAGgAbAB4AIAAhACQAJAAkACIAIAAf
+ABwAFgATAA8ADQAKAAUAAQAAAPr/9v/z//D/7P/p/+b/5P/i/+P/4P/e/9z/2//a/9r/
+2P/Z/9j/1//W/9X/1P/X/9f/2P/Y/9r/2f/Y/9n/2f/Y/9n/2f/b/9v/2v/b/93/3P/b
+/9v/2v/c/93/3f/d/93/3v/e/93/3f/e/97/3f/f/97/3v/f/+D/3//e/97/3v/e/+D/
+3v/d/9//3//d/93/3P/a/9v/2//b/9v/2//Z/9b/1//X/9b/1v/W/9b/1//V/9T/1P/T
+/9L/0f/S/9D/0f/Q/9H/0P/N/8z/y//L/83/zf/K/8n/yf/I/8f/yP/H/8f/xv/I/8f/
+xv/H/8f/xf/E/8X/xv/F/8X/xP/G/8f/xv/F/8P/wv/E/8P/xP/E/8X/xf/D/8P/wf/A
+/8H/w//F/8T/xP/D/8H/wf/D/8L/wf/C/8T/w//D/8T/w//B/8H/wf/B/8L/w//E/8L/
+w//E/8L/wv/B/8H/wv/D/8T/w//D/8L/wP/C/8L/w//E/8T/xP/H/8r/zf/L/83/zv/R
+/9L/0v/T/9X/1f/S/83/zP/K/8v/zP/N/8j/yP/M/8//zv/P/87/zP/K/87/0//U/9L/
+zP/G/8j/z//V/9z/5P/x/wAACQAXAC4ASABiAIAAnQC0AMIA1wD/AC4BXAGNAcQB+AEi
+AlICigLYAjsDuANmBDkFBwZlBj0G7wWzBTcFZgR7A6YC3AE4AcMAYgAOAIf/Av/B/rT+
+8P40/zv/G/8N/xr/L/9T/3v/lP+j/6b/pf+b/5b/k/+P/47/j/+M/4z/jP+M/4n/iP+F
+/4f/hv+F/4T/g/+D/4L/gP9//3//fv99/3z/e/96/3j/eP93/3P/cv9x/2//cf9w/2z/
+bP9q/w==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V4</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>2035836949</LeadDataCRC32>
+         <WaveFormData>
+2//d/97/3f/d/9v/2//a/9z/3P/e/97/3f/b/9v/2//b/9v/3P/a/9r/2v/b/9n/2f/W
+/9b/1//Z/9f/1P/U/9f/1f/W/9b/1P/V/9X/1P/U/9X/1P/U/9X/1P/U/9T/0//S/9P/
+1P/S/9L/0f/Q/9D/z//R/9H/0f/S/9H/0P/P/8//0P/P/8//0P/S/8//z//P/8//zv/N
+/8z/zv/O/9D/z//O/83/z//R/9D/zf/Q/9L/z//M/9D/0v/R/9D/0f/R/9H/0P/R/9L/
+0//T/9P/0//R/9H/0v/R/8//0P/T/9L/0//T/9L/0f/R/9D/0P/R/9L/0f/Q/87/z//O
+/9H/0f/Q/8//0P/P/8//0P/Q/8//0P/P/8//z//Q/87/zv/O/8//0P/R/9D/0f/O/83/
+zP/M/8//z//O/83/z//P/8//0v/S/9L/0//V/9b/1//X/9r/2f/b/9v/2//a/9f/1f/W
+/9j/2v/c/9v/2//d/93/3v/e/9r/2v/b/9//3v/f/93/2//Z/97/5f/p//D//P8OAB0A
+JwA3AEgAWABrAIAAlwCoALIAwgDeAAABHwFCAW4BkwGuAcwB8AEaAlACkALtAmcD2wMt
+BGQEmAQBBVYFigWzBdcF6gXwBQkGJAY1Bg4GwAVYBckEUQTDA/QCKQJyAbcATQBFACkA
+IwAtACMAEgD//+j/1//G/7b/qf+d/5T/if+B/3z/dv9u/2n/Zf9g/1v/Wf9T/1H/Tv9L
+/0r/SP9D/0D/Pv88/zr/N/8y/zL/MP8s/yv/Kf8m/yP/IP8e/xr/F/8T/w7/Cf8F/wP/
+//77/vj+8v7u/uj+4/7f/tv+1v7S/s7+yf7D/r7+uv61/rH+rf6q/qT+n/6e/pr+lv6W
+/pX+k/6R/pD+k/6W/pj+lv6a/p3+of6m/qz+sf64/r/+xf7Q/tr+4P7q/vT+/v4L/xf/
+Jf8z/0P/U/9f/23/fv+L/5X/nv+q/7L/u//B/8j/zf/R/9X/2f/b/93/3P/c/93/2//b
+/9r/2v/Z/9j/2P/Y/9f/1//V/9X/1//V/9T/0v/S/9P/0//S/9P/0f/S/9T/1P/U/9X/
+1P/V/9X/1v/X/9j/1//W/9f/2v/a/9r/2f/Z/9r/2v/a/9n/2v/c/9z/3f/d/9z/2v/b
+/9r/2v/c/9r/2//b/9r/2v/Z/9n/2//Y/9j/1//W/9f/1v/W/9f/1f/V/9X/1f/U/9T/
+1P/U/9L/1P/U/9L/0v/Q/9L/0f/Q/9H/0f/R/8//0f/O/9D/0f/R/9D/z//P/8//0P/P
+/87/0P/P/9D/z//P/87/zv/P/9H/z//N/83/zf/O/8//z//P/8//zP/K/8z/zf/O/83/
+zv/M/8z/y//M/83/zv/O/8v/y//N/8v/y//K/8v/y//J/8v/zP/M/8v/yf/J/8r/zP/M
+/8v/y//K/8r/y//K/8v/zf/K/8n/y//L/8z/zf/N/8z/zv/N/87/0f/U/9f/1//Y/9b/
+1v/V/9n/3//g/+D/3//d/9//4//k/+T/4P/b/9n/3P/g/+P/4P/c/9z/2//e/+X/7v/4
+/wQADQAbACYAMwBDAFYAawB5AIYAlAChALQAzgDrAA8BMgFWAXYBkAGwAdUBDAJNAqEC
+CANxA+ADLgR8BNQEFQVoBaUFtgW/BckF0gXpBR0GRQb5BYsFPgXDBAUEMANyAqkB7ACW
+AG0AOQAhACQAHwAOAPn/5v/T/8D/tP+n/5r/j/+H/37/dv9v/2j/Yf9e/1z/Vv9R/1H/
+Tv9I/0b/Rf8//zz/Of83/zX/M/8x/y7/K/8n/yT/If8g/xv/Fv8U/xL/D/8L/wb/Av8A
+//3++P72/vD+7f7o/ub+4P7a/tX+1f7Q/sv+yf7F/r/+vP60/rD+qv6m/qD+nP6d/pj+
+k/6Q/o/+jf6L/o3+jv6P/pD+kP6P/pP+lv6a/p3+ov6n/q/+tf69/sP+zP7U/tz+5/7x
+/v3+C/8Z/yb/NP9C/1D/X/9s/3v/iP+T/5//qP+v/7X/vP/C/8j/zP/N/9D/1P/V/9X/
+1v/X/9f/2P/Y/9b/1//Z/9j/1P/X/9b/1P/V/9X/1P/X/9X/1f/V/9f/1f/V/9X/1P/U
+/9f/1//X/9X/1//X/9X/1P/V/9f/2f/Y/9r/2f/Y/9f/1f/U/9f/2P/Y/9b/1//X/9n/
+1f/U/9T/1f/U/9X/1f/T/9L/0//V/9P/0v/V/9X/1f/U/9L/0P/S/8//0P/P/8//0P/N
+/8v/zf/N/83/zP/L/8r/y//M/8z/zv/N/8n/y//L/8z/y//H/8X/yf/J/8b/xf/H/8f/
+xv/G/8b/xv/F/8T/xP/E/8P/w//D/8T/xP/C/8L/w//D/8P/w//D/8H/wf/C/8H/wP+/
+/7//v//B/8L/wf/B/8D/v//A/7//v//A/8H/wv+//7//wP/A/8H/w//D/8P/v/+//8L/
+wv/A/7//v//B/7//v//B/8H/wP/A/8H/wf/B/8D/v//A/8H/wP/D/8P/wv/E/8L/xP/F
+/8f/zP/Q/8//zv/Q/83/zf/S/9X/1P/T/9H/0v/Y/9z/3v/d/9n/1P/U/9r/3f/d/9n/
+2P/W/9T/2v/i/+n/8v/8/wUAEAAZACcAOQBPAF8AawB4AIUAlACkALsA2gD/ACIBRAFh
+AXoBmQHBAf0BSAKmAhADiwMFBH0E+wROBZIF5gUOBhIGIQY/Bj4GPgZRBh4GlQUqBcwE
+GwQ1A2UCqwHnAHAAYwBTADEAJwAnABcA/v/t/9v/yP+6/63/of+X/4z/g/97/3X/bv9n
+/2P/YP9b/1f/U/9Q/07/S/9I/0X/Qf9B/z3/Pf87/zr/N/80/zD/LP8p/yb/JP8h/x//
+HP8a/xn/Ff8O/wz/CP8F/wL/AP/8/vX+8v7v/uf+5P7h/t7+2f7U/s/+zP7H/sP+v/66
+/rj+sv6v/q7+rf6p/qf+p/6n/qf+pv6m/qn+rP6w/rT+uf68/sH+x/7O/tf+3/7p/vL+
++/4F/w7/GP8m/zP/QP9O/1z/av94/4T/kf+d/6j/s/++/8f/zf/V/93/4v/m/+v/7//u
+/+7/8f/x//L/8f/y//D/7v/w//D/7v/t/+//7v/q/+r/6//r/+v/6//r/+v/7P/t/+v/
+6v/r/+v/6//r/+v/7P/u/+7/7f/t/+7/7v/u/+7/7v/w//L/8v/y//D/8P/w//H/8P/w
+//D/8v/x//L/7//s/+z/7f/u/+z/6//u/+z/6v/q/+z/6v/p/+r/6f/o/+n/5//l/+b/
+5v/l/+T/4//i/+L/5f/h/9//3//e/9z/3P/e/9//3P/a/9j/2f/Z/9n/2P/Y/9j/1//U
+/9b/1f/V/9X/1f/S/9T/1P/T/9T/0//S/9L/0f/S/8//0P/Q/9D/0f/S/9H/z//Q/9H/
+0P/O/8//z//O/87/z//O/8z/zf/N/83/zP/N/83/0P/O/9D/0P/R/9T/2P/a/9n/1//Z
+/9f/1f/Z/93/3v/c/9z/3f/e/+L/4f/e/9v/2P/X/9n/3//g/97/3P/Z/9f/2//h/+n/
+8v/8/wYAEQAZACQAOABNAFsAZQBzAIIAjACZALAAywDuABABMgFPAWoBigGzAewBMwKQ
+AgIDhAMQBKIEQAWrBeoFOAZtBokGngauBqQGiwZ7BigGbQXOBGcEzAPlAhACZAHIAGAA
+VwBKACkAGwASAAEA7P/X/8X/tf+m/5f/i/+C/3b/bf9m/2D/Wf9S/03/Rv9F/0L/Pf84
+/zT/Mf8v/yv/Kf8l/yT/Iv8g/x3/GP8U/xL/D/8N/wn/Bv8E/wD//P76/vT+8v7v/uv+
+5/7j/uD+3f7W/tH+zf7H/sP+wP67/rL+sP6t/qb+ov6c/pj+lv6R/ov+if6G/oL+f/59
+/nr+ev55/nn+ev55/nz+ff5//oX+h/6L/pD+lf6b/qP+qf6w/rf+wP7J/tX+3v7r/vj+
+Bf8Q/x3/K/85/0j/Wf9m/3L/fv+L/5b/ov+o/63/s/+6/77/w//H/8n/zP/O/87/z//R
+/87/z//Q/9D/0P/Q/9L/0v/T/9H/z//P/8//zv/R/9D/0P/Q/9D/z//Q/9D/0P/Q/9L/
+0v/S/9P/0//T/9L/0//U/9L/0//V/9X/1f/X/9f/1//Y/9f/2f/X/9f/2P/a/9f/1//Y
+/9j/2v/a/9n/2v/a/9n/2f/Y/9j/2P/Z/9r/2P/Z/9j/2P/Z/9f/1//W/9X/1f/W/9b/
+1//T/9T/1P/S/9P/0v/S/9L/0v/R/9D/0P/Q/9D/z//O/8//zv/O/8//zP/N/83/zP/O
+/8z/yf/K/8v/zP/L/83/zP/M/8r/yv/J/8r/y//L/8j/yP/L/8f/xv/I/8b/yP/H/8f/
+xv/H/8f/x//F/8f/xv/G/8b/yP/I/8j/yP/I/8r/y//L/8z/0P/V/9X/1f/V/9X/0//V
+/9j/3P/d/9v/2//b/93/4P/e/9z/2f/Y/9r/3v/d/9//3f/c/9z/3f/k/+//+/8IABQA
+IgAtADgASgBdAG8AfgCLAJcAnwCvAMoA6gALATEBWgF/AaEBxAHsASMCZwLBAjEDqwMs
+BIsE5wRnBcIFCgZEBmQGdgZ2BoMGmgarBqcGOQaOBQwFhQTuAyIDUgKPAd8AeQBaAEUA
+JgAiABsACgD1/+L/zf+9/63/n/+R/4j/gP91/23/Zv9f/1n/Vv9S/07/Sf9H/0T/QP8/
+/zv/N/82/zT/Mf8v/yz/K/8o/yT/Iv8h/x//Gf8V/xT/EP8O/wv/B/8E///+/f74/vX+
+8P7q/uj+4/7e/tr+1v7S/sz+xf6//rv+uP6y/q7+qf6k/qD+nP6Z/pX+kf6P/o3+iP6H
+/of+hv6E/oT+hP6E/of+iP6M/o/+k/6Y/p3+pP6r/rL+uP7A/sr+1f7e/ur++f4F/xP/
+I/8x/z//Tv9d/2z/ev+G/5D/nP+m/6//t/+//8P/yP/M/8//0//U/9b/1//Y/9j/2P/Y
+/9j/2P/Y/9n/1v/W/9j/1P/V/9X/1f/S/9L/0//U/9P/1P/T/9P/0//U/9T/1f/V/9b/
+1f/V/9T/1f/W/9b/1f/V/9T/0//U/9X/1P/U/9T/0//S/9T/1P/T/9P/1P/T/9T/0//S
+/9P/0//T/9L/0v/R/9H/0f/Q/8//z//R/8//0P/R/9P/0//S/8//zv/P/8//0P/S/9P/
+0//Q/8//0P/R/8//zP/J/8f/xv/I/8n/yP/I/8f/x//G/8f/xv/F/8T/xP/F/8T/w//C
+/8L/xf/E/8P/wf/A/8D/wP/B/8D/wP/B/8L/wP/A/8D/v/+//7//vf++/7//v/+//8D/
+vv++/7z/u/+8/7z/vf+8/7z/vf+9/73/v/++/7z/vP+9/7z/vP+9/73/vv+7/7z/vf+9
+/77/vP+6/7z/vP+7/7z/vf+8/7z/vP++/7//vv/A/8L/v/+//8P/yP/M/8z/y//M/8v/
+yv/L/8//1P/T/9T/0v/S/9b/2P/Y/9P/0P/P/9D/1P/Y/9f/1f/U/9P/1f/d/+f/8P/8
+/wgAFgAhACwAOgBNAGIAcQB9AIoAmACnAMAA3gD/ACIBRwFrAYsBrQHWAQoCTgKiAgsD
+dAPqA0kEqQQcBWYFuAUABhcGJQYpBjsGWAZ5BocGKwadBToFxQQXBDoDbgKbAdgAgwBl
+AEEAJwAiABwABwDv/9z/y/+8/7H/qv+b/4b/cP9o/2P/YP9Z/1b/U/9Q/0n/Q/9B/z3/
+Ov83/zf/NP8z/y//LP8r/yn/K/8s/yb/I/8i/yD/Hf8Y/xP/FP8S/w//Cv8H/wL///77
+/vb+8v7v/uv+6P7i/t/+2P7S/s7+y/7E/r7+vP62/rH+q/6n/qP+nv6d/pv+lP6N/ov+
+h/6G/oX+hv6E/oH+f/6A/oX+iP6I/ov+kP6V/pf+nP6j/q3+tf67/sP+zP7Y/uT+8P7/
+/gz/Gf8n/zb/R/9X/2X/cv+A/47/m/+n/7H/uf/C/8n/z//U/9j/2P/Z/9z/4P/i/+L/
+4P/f/+L/4v/h/+D/4f/h/+L/4P/f/9//4f/g/9//3//m/+b/4f/d/93/3f/e/97/4P/i
+/+L/3//f/+H/4f/f/+H/4P/f/+H/4v/i/+L/4f/h/9//3//h/+T/4f/d/9r/2v/a/9z/
+3P/d/97/3f/f/97/3f/c/9z/3f/d/9z/2v/Z/9v/3v/g/+D/3P/a/9j/2f/a/9r/2v/b
+/9n/2P/X/9j/1f/X/9n/1//V/9X/1f/V/9f/2f/Y/9T/0v/R/9D/zf/O/87/zP/N/87/
+z//R/9b/0//P/83/zf/O/8//0P/Q/8//z//Q/9L/1P/S/8//zf/N/9D/0P/M/83/zv/N
+/83/zf/O/87/zf/O/87/0P/Q/9P/1f/W/9T/1//c/97/3v/d/+D/4v/j/+T/6P/o/+j/
+5//m/+j/7v/w/+3/6f/o/+j/6v/s/+v/6v/q/+j/6f/u//b/AAANABkAJQAxADwASgBd
+AHIAgQCOAJ0ArAC2AMkA6QAKAS8BVAF4AZYBswHVAQUCQgKMAu4CWQPRAzUEeQThBDoF
+ggXVBfoFAwYHBhEGKwZLBnQGXgbkBX0FGQWCBLAD3AITAjsBrQB7AFQALAAmACYAGwAF
+APH/3f/L/7r/rP+f/5f/jf+D/3f/cv9t/2b/Yf9g/1v/Wf9U/1H/Tv9L/0r/R/9C/z//
+Pv88/zv/Ov83/zP/L/8s/yf/Jf8l/yP/IP8e/xj/FP8R/wv/Bv8E/wP//P75/vf+7/7r
+/ub+4f7c/tn+0/7O/sr+xf7A/rv+tv6z/q/+q/6o/qX+of6d/pr+l/6U/pP+kv6S/pH+
+kf6S/pb+l/6Z/pv+n/6j/qb+q/6z/rv+wv7H/s/+2P7j/u7++v4G/xb/Jv8y/0D/T/9d
+/2v/ef+J/5f/o/+t/7j/wf/H/83/0v/W/97/4f/h/+b/6P/o/+j/6//r/+r/6v/r/+z/
+7P/s/+3/6//r/+n/6f/r/+3/7P/r/+r/6//s/+3/7f/u//D/7v/t/+//7//t/+3/6//r
+/+r/6f/q/+n/5v/l/+P/3//e/93/2//a/9f/1//W/9P/zP/K/8n/yP/F/8L/wf/A/77/
+vv+7/7f/tv+2/7X/s/+v/67/rP+s/6f/pv+l/6P/of+f/57/nf+c/5r/mP+W/5X/lP+S
+/5L/kv+R/5D/jf+L/4r/iP+H/4X/hv+D/4L/g/+D/4D/ff97/3z/fP96/3r/ef94/3f/
+dv93/3b/c/9x/3P/cv9x/3L/dP94/3v/ff9+/4H/hv+L/4z/jf+P/5H/lP+U/5P/lf+a
+/5n/m/+c/53/nv+g/6D/of+k/6X/pf+n/6j/qP+n/6n/qv+r/6v/qv+q/63/rf+t/63/
+r/+u/67/sf+w/7H/s/+z/7T/tP+3/7f/t/+6/7z/vv/D/8X/w//D/8f/xf/D/8j/zf/O
+/8//0P/R/9T/1f/V/9D/z//P/9D/1f/Y/9j/1P/S/9H/0//X/9//6v/4/wUAEAAbACUA
+MgBGAFgAaQB2AIUAkwCeALQAzwDvABIBNgFbAXcBlAG3AeUBIQJrAs0CNwOsAxQEaATO
+BBQFXwW0BdgF5gXzBQEGDwYwBlwGNAa4BV8F/wRQBHADqALpARsBoQCBAFUALwAoACMA
+FQAAAO3/2v/H/7j/q/+e/5P/iv+A/3f/cf9q/2T/Wv9W/1T/UP9L/0n/Rv9D/0H/Pf86
+/zr/N/81/zL/Mf8u/yn/Jf8j/yD/IP8a/xj/Ff8R/w7/C/8G/wH//v79/vf+8/7v/ur+
+5P7f/tv+1v7R/s3+yf7E/sD+u/61/rH+rP6l/p/+m/6Y/pT+kf6O/or+hf6F/oH+f/6A
+/n7+fv5+/n/+gv6G/on+jP6P/pP+mP6e/qX+rf60/r3+x/7P/tr+6P73/gT/E/8h/y//
+P/9O/1z/bP98/4v/l/+k/6z/s/+//8f/y//Q/9f/2v/c/97/4f/h/+L/4//i/+L/4//j
+/+L/4v/h/+D/4P/g/9//3//e/93/4P/h/9//3f/f/93/3f/e/97/3//e/97/3v/d/97/
+4P/f/+D/4f/g/9//3v/g/9//3v/h/+D/3v/e/9//3f/e/97/3f/e/9z/2//d/9z/2v/b
+/9v/2v/X/9f/1//Y/9n/2f/X/9X/1P/T/9T/1P/S/9H/0f/Q/8//z//P/8//z//O/87/
+zP/L/8v/zP/L/8n/y//M/8r/x//G/8f/yP/I/8f/yP/I/8j/x//I/8j/xv/G/8f/xf/H
+/8f/xv/H/8j/yv/K/8v/zP/O/9D/0//W/9T/0v/T/9L/1f/W/9v/3P/c/93/3f/e/97/
+4P/g/9r/2f/Z/9v/3v/f/97/3f/a/9v/3f/l/+//+/8JABUAIwAsADkATABjAHQAgQCM
+AJsApwC3ANIA8QAaAUEBZgGIAaQBxQHwASoCbQLJAjMDpQMXBGAEtgQVBVwFrwXhBewF
+8wX6BREGMgZdBmUG+QWPBTcFrQTfAwEDPwJrAbwAeQBWACgAGwAaABIAAADr/9j/x/+2
+/6j/nP+Q/4b/fv90/27/af9i/1v/Wf9U/0//S/9M/0f/Rf9D/z//PP8+/zr/Nv8z/y//
+K/8t/yr/Jv8g/x//G/8W/xT/E/8P/wv/Bf8D/wD/+/70/vD+7f7q/uX+4v7c/tb+0f7N
+/sf+wf6+/rn+s/6v/qn+pf6g/p3+mf6T/pH+kP6L/or+iP6F/oL+hf6E/oT+hv6H/oj+
+jP6R/pT+lv6d/qH+p/6t/rb+vv7G/s/+2P7h/u3++v4G/xX/JP8y/0H/Uf9f/23/ev+G
+/5H/nP+m/63/tP+7/7//w//J/83/0f/V/9f/2P/Y/9n/2P/Y/9r/2f/a/9z/2//a/9v/
+3P/b/9j/2v/b/93/3f/e/93/3f/e/9//3v/f/97/4f/g/+H/4f/i/+L/4f/f/+D/3//g
+/+H/4v/g/+H/3//h/+H/4v/i/+P/4v/h/+H/4f/g/9//3v/f/97/4P/f/9//3f/d/97/
+3f/a/9z/2f/b/9v/2v/Y/9b/1v/X/9T/1f/V/9P/0//U/9L/1P/T/9L/0v/U/9H/0f/R
+/9P/0f/R/9D/z//P/8//zv/P/83/z//N/87/zP/M/8v/zv/L/8v/zP/N/8r/zf/M/8n/
+yf/L/8v/yv/L/8v/yf/L/83/0P/O/9H/0P/T/9j/2//Y/9f/2P/Z/9j/2//h/+L/3//h
+/+H/5P/l/+b/4//i/9//3//f/+T/5v/k/+L/4P/f/+P/7P/0/wAADgAYACUAMAA8AE8A
+aAB5AIUAkwCjAK4AwADcAPgAHAFDAWkBigGpAcsB9QEvAnMCygIwA6EDDgRNBJwE8AQy
+BYYFtgXDBcgFzQXdBf0FNAZQBvMFkAVCBbkE8AMVA1gCiAHZAJAAYAAwACIAIgAcAAoA
++f/m/9P/w/+1/6j/nf+Q/4n/gP94/3L/bf9m/2L/Xf9Z/1T/UP9O/0r/SP9E/0H/Pv87
+/zr/N/80/zL/MP8s/yv/J/8j/yD/Hf8Z/xX/E/8P/wn/BP8B//z++f70/vD+6/7j/t/+
+2v7W/tL+zP7F/sH+vP63/rL+rP6o/qP+nv6Y/pP+kv6N/or+h/6E/oL+gP5//nz+e/58
+/n7+f/6C/oT+hv6J/o7+k/6Z/p/+p/6t/rX+vf7G/tD+3P7q/vT+BP8R/x//L/8+/07/
+XP9r/3v/hf+R/53/pv+u/7T/u//B/8X/yf/M/9L/1f/U/9T/1v/V/9X/1f/W/9b/1v/U
+/9P/1P/V/9T/1P/U/9P/0P/S/9L/0//S/9H/0v/S/9H/0v/S/9L/0//T/9P/0//S/9L/
+0//S/9T/0//T/9T/1f/T/9T/1f/T/9T/0//V/9T/1P/T/9P/0//S/9H/0v/R/8//z//O
+/83/zv/O/83/zP/L/8z/y//J/8f/x//F/8P/xP/E/8P/xP/E/8T/wv/C/8H/v//A/8D/
+vv++/7//v/++/73/vf+9/73/vv++/7//vv+9/73/vf+9/7v/u/+7/7r/u/+8/7v/uv+7
+/7r/uv+6/7r/uf+6/7v/uv+5/7j/uv+7/7r/u/+5/7n/vP+8/7v/uv+7/7r/uv+4/7j/
+uv+7/7v/u/+7/7v/u/+9/7//vf++/77/vv++/7//vf++/8D/wf/E/8X/wf/E/8n/zv/P
+/8//0P/P/9D/z//T/9j/2f/Z/9n/2v/c/97/4P/d/9n/2P/Z/93/4f/g/93/2//Z/9f/
+3P/l/+3/+P8DAA0AGQAjADAARQBbAGsAeACHAJcAowC1ANEA8AAVAToBXgF8AZYBtgHh
+ARoCYgK8AiMDlwMHBFsEvAQABUEFmQW+BcAFwwXWBeIF/AUvBioGuQVVBQMFXwSCA7cC
+AAI0AaEAfABWADIAKgAlABkAAwDw/9//zf+7/67/o/+X/4v/g/97/3X/bv9n/2D/XP9Y
+/1T/T/9O/0r/R/9D/z//Of85/zT/Mv8x/y//LP8q/yj/JP8g/x7/G/8Y/xT/Ev8N/wv/
+Bv8C//7++f70/vD+7f7q/uT+4v7c/tX+z/7J/sX+wP68/rj+s/6r/qb+ov6c/pf+lf6S
+/o7+jP6G/oP+gf6A/n/+fv59/n3+gf6D/oP+h/6M/o/+kv6Y/qH+p/6u/rX+vv7H/tP+
+3f7n/vX+A/8S/yL/Mf8//07/Xv9q/3j/h/+V/5//qf+z/7r/wv/I/83/0f/U/9f/2//c
+/9z/3f/e/9//3f/e/+D/4P/f/9//3//d/97/3v/d/93/3v/d/97/3//g/9//4P/f/97/
+3v/g/+D/4f/g/+L/4v/g/+L/4v/i/+L/4v/i/+L/4//i/+P/4//i/+H/4f/h/+H/4v/h
+/+H/4P/e/9z/3v/f/9//2//d/97/2//c/9z/2v/X/9n/2f/Y/9f/1//W/9X/1f/V/9L/
+0//T/9P/1P/T/9H/0f/Q/8//zv/P/87/zf/N/87/zf/Q/8//zP/L/8z/zP/N/8v/y//M
+/8v/y//I/8f/yv/K/8v/y//L/8r/y//L/8r/yP/K/8j/yv/L/83/y//M/8//zv/P/9P/
+1//Z/9z/2//Z/9v/2//c/+D/4v/i/+H/4//m/+b/6v/q/+f/4f/h/+H/5f/r/+v/5//l
+/+L/3//k/+3/9f8BAAwAFwAgACkAOgBOAGEAbwB7AIkAlwChALYA0wDyABYBOQFeAXgB
+lAG4AeYBIwJxAtcCTQPUA1oE2QRaBZ8F4gUsBkEGRgZPBlYGTQZIBjsGyQUXBZ4ENgSE
+A6MC3wE8AZsAUgBTADwAJwAhABcABgDw/9//zv+//6//o/+Y/4r/hP99/3T/b/9p/2L/
+Xv9a/1b/Uf9N/0j/RP9D/z//Ov84/zj/M/8v/y3/Kv8l/yP/If8c/xv/Fv8T/w//Df8H
+/wP/Af/9/vj+9/7x/u3+6f7l/t/+2f7W/tD+y/7H/sL+vf66/rT+rf6p/qT+oP6b/pj+
+lP6P/o3+if6F/oL+gP6A/n/+f/5+/n/+gf6F/oX+h/6N/pL+l/6d/qX+qv6w/rn+wP7K
+/tX+4P7q/vf+BP8R/yD/MP88/0j/Vv9l/3L/f/+L/5b/of+n/67/tf+6/77/wf/G/8n/
+y//N/83/z//N/83/z//O/83/z//P/87/zv/N/83/zf/M/8z/zv/N/87/zf/R/9D/z//N
+/87/zv/R/9H/0//S/9L/0f/T/9L/0//X/9f/1v/V/9X/2f/X/9b/1//Y/9f/2P/X/9f/
+2f/Z/9b/1v/Y/9j/1//W/9X/1f/W/9b/0//T/9P/1P/T/9T/0//S/9L/0f/Q/8//0P/Q
+/9D/z//N/8z/zf/O/8z/y//K/87/zv/K/8v/y//M/8v/y//I/8r/y//M/8r/yf/I/8f/
+yP/J/8j/yP/I/8j/x//I/8j/x//I/8j/yP/I/8f/x//G/8j/x//E/8b/yP/F/8P/xf/H
+/8X/xf/F/8T/xP/G/8X/xP/F/8X/x//I/8r/yf/M/87/0v/T/9P/0//S/9H/1f/Z/9v/
+2//b/9n/2//c/97/3f/Y/9f/1v/W/97/4f/g/93/3v/c/97/5//y//3/CgAXACgAMQA7
+AE0AYgB0AIMAjwCcAKYAugDXAPgAHQFCAWoBjAGtAdEBAAI7AoQC6AJcA9cDTgSfBA8F
+hAXRBRsGSAZeBmYGawaCBpMGowaGBvQFWwXkBFsEnwPCAvwBOAGlAGoAVAAzACEAHwAU
+AP7/6f/W/8P/s/+l/5j/iv+B/3r/cf9o/2L/Wv9U/1D/Tv9J/0b/RP8//z3/Of82/zP/
+MP8w/yz/Kv8o/yX/I/8h/xz/Gf8Y/xT/EP8N/wr/Bf8B//7++P7z/u/+7v7p/uX+4f7c
+/tn+1P7Q/sr+xf7B/rv+tv6y/q7+qf6j/qD+m/6W/pX+kf6N/on+hv6D/oL+gP59/n3+
+fP56/nz+fv6A/oL+hP6F/on+j/6V/pz+o/6r/rT+vf7G/s/+3P7r/vv+C/8b/yz/O/9M
+/13/av94/4f/lf+i/6v/s/++/8X/yv/P/9L/1v/Z/9v/3f/f/9//4P/h/9//3v/g/9//
+3f/g/+H/3v/e/97/3P/e/+D/3//e/+D/4P/c/93/3v/f/93/3//e/+D/3v/g/+D/4P/g
+/+D/3//i/+H/4P/h/+P/4f/i/+L/4f/g/+L/4P/h/+P/4//i/+L/4v/h/9//4v/h/+H/
+4P/g/9//4P/f/9//3v/f/93/3f/e/9//3f/d/93/3P/b/93/3P/c/9z/3v/c/9z/3f/a
+/9r/2//a/9n/3P/c/9r/2v/X/9b/1f/Y/9j/1v/V/9j/1v/W/9X/1v/V/9f/1v/V/9b/
+1f/S/9P/0//S/9T/1f/U/9L/1P/T/9L/0v/T/9L/0P/T/9L/0v/T/9P/0v/R/9H/0P/Q
+/9H/0P/R/9T/0//Q/9D/0f/R/9H/0v/R/9H/0P/Q/9L/0P/P/8//0P/Q/9D/0P/T/9H/
+0f/S/9L/0f/P/9H/0f/R/9L/0f/R/8//z//Q/9D/0P/Q/9D/0v/T/9P/1//X/9f/2f/c
+/93/3f/c/97/3//d/9v/2f/X/9j/2f/Z/9j/2P/b/9//3f/d/93/2//Z/97/4//k/+P/
+3//d/+D/5//x//v/BgAVACIALQA3AEcAWwBuAIUAmgCoALIAvQDXAPcAGAE6AWQBigGp
+AcUB5QERAkgCjALtAmID2AMsBGIEpwQVBWkFngXDBecF9wX7BRYGKwYwBv0FqQU9BakE
+KASJA7oC7gEtAZYAUABCACcAIgAnABwABwDz/9//zv+8/7D/o/+W/4z/hf97/3T/bP9m
+/2H/Xv9Z/1P/UP9N/0j/Rv9D/z//Pv89/zn/N/80/zL/L/8w/yz/Kv8n/yX/I/8e/xn/
+GP8S/w==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V5</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>2409329904</LeadDataCRC32>
+         <WaveFormData>
+2f/Z/9r/2//b/9f/2P/Y/9n/2P/Z/9r/2f/Y/9j/1//X/9n/2f/Y/9v/2//c/9z/3P/a
+/9j/2f/a/9j/2f/Z/9v/2//c/9z/2f/a/9r/2f/a/9z/2//b/93/3P/c/9z/2//a/9v/
+2//b/93/3f/Z/9r/2f/b/9z/3f/d/93/3f/d/93/3P/b/9z/3f/g/97/3f/c/97/3v/e
+/9r/3f/e/97/3v/d/9v/3f/d/93/2//c/97/2//Z/9z/3v/d/9z/3f/e/93/2v/c/97/
+3f/d/93/2//Z/93/3v/b/9v/3P/c/9v/3P/c/9z/3P/Z/9n/2v/a/9r/3P/b/9n/2f/Z
+/9r/2v/a/9j/2f/Y/9r/2f/Y/9f/2P/W/9f/2P/Y/9b/1//V/9b/2v/Z/9j/2P/W/9X/
+1P/W/9b/1f/V/9T/1v/X/9X/2P/Z/9j/2P/Z/9v/2v/c/93/3f/f/9//4P/d/9r/2v/a
+/9v/3//h/+D/4f/j/+T/5P/i/+D/4P/h/+b/5v/o/+j/5f/o/+z/8v/6/wMADQAcACgA
+MQA6AEMATQBYAGIAbgB3AHkAgQCQAKAArwDCANsA7wD9AAsBHQExAUkBYgGOAcYBAQI7
+An0CzAJBA7wDPQTFBEsFvgUiBpIG9AY7B3YHnQd9BwgHYAZlBUkESwNeAqoBTAEKAbEA
+fgBjAD0AGwAIAPf/4//Q/73/rf+f/5P/hv99/3b/b/9l/17/Wf9T/03/TP9H/0T/Qf8/
+/zv/Ov82/zP/Mf8v/y7/LP8p/yf/JP8i/yD/H/8b/xj/F/8U/xD/Df8I/wX///77/vn+
+9f7x/uz+5/7j/t3+2P7T/s/+yv7G/sH+vf62/q3+qP6l/p7+mf6V/o/+iP6E/oD+ev52
+/nP+bf5r/mf+Z/5m/mf+Zv5l/mb+aP5s/m/+dP56/n/+h/6S/pr+of6s/rb+wv7Q/t/+
+7/4A/xL/Jf81/0b/Wf9q/3j/iP+V/6L/rv+4/8D/yf/O/9T/2v/f/+L/5f/m/+f/5v/o
+/+n/6v/o/+f/6P/o/+j/5//l/+T/5v/k/+P/4f/h/+H/4v/h/+P/4v/i/+P/5P/l/+X/
+5f/m/+X/5v/n/+X/5P/l/+b/5//n/+f/5f/l/+T/5f/l/+X/5v/p/+j/6v/p/+j/5f/n
+/+f/5f/l/+T/5v/m/+b/5v/l/+b/5//l/+b/4v/h/+T/5f/k/+P/4//k/+P/4//j/+T/
+5P/j/+L/5f/l/+T/5P/j/+T/4//j/+P/5P/l/+T/5P/j/+X/5f/m/+X/5f/l/+b/5v/l
+/+T/5v/n/+j/5//m/+b/5v/o/+f/6P/m/+X/5f/n/+f/5//m/+f/5f/k/+T/5v/m/+b/
+5//l/+X/5P/l/+b/5v/n/+T/5P/l/+X/5P/i/+P/4//i/+L/4v/j/+L/4f/g/+L/4f/j
+/+H/4v/j/+D/4f/h/+P/4//h/+L/4//k/+P/5P/k/+P/5v/l/+T/5v/p/+3/7P/u/+7/
+7P/u//D/9P/2//f/9f/z//b/+//6//v/+P/y//H/8//3//z/+f/4//n/+v///wcADwAb
+ACgAMQA6AEIASABPAFYAYgBpAGwAbwBxAHcAhACRAKQAtADHANoA6QD2AAYBHQE+AWwB
+pAHeASECZwLHAjkDqAM1BMgESwXEBTQGoQYEB2MHsQe1B3QHBwdNBi4FGgQjAzkCpAFf
+AR0BvgB7AFgAOwAhAA8A/f/t/9r/yf+6/67/ov+X/4z/hP98/3X/bv9p/2X/Yf9b/1r/
+WP9T/1H/T/9K/0b/RP9E/0D/Pv88/zv/OP80/zL/Mf8x/yz/Jv8k/yT/If8c/xn/Ff8S
+/w//Dv8J/wP///77/vj+9P7r/uX+5P7g/tr+1v7R/s3+yP7A/rj+sf6s/qb+oP6f/pj+
+kv6O/ov+hv6C/oH+gv5+/nz+ev55/nn+e/5+/n/+gP6G/ov+kP6Z/qD+p/6x/rv+xv7R
+/uD+7f79/g3/Hv8t/z7/UP9f/3H/gv+Q/5//qf+x/7n/w//J/9D/1//b/9z/4v/l/+b/
+5v/o/+n/6f/p/+n/6f/t/+r/6P/q/+n/6P/o/+f/5//o/+j/6f/q/+r/6P/p/+j/6P/q
+/+3/6//s/+v/7P/s/+z/6//r/+3/8P/u/+//8f/v/+//7v/t/+//8P/v/+7/8P/x//D/
+7f/t/+3/6//r/+r/6v/o/+j/6P/q/+j/6P/q/+v/6f/o/+b/5f/l/+b/5v/k/+X/5//j
+/+P/5P/k/+P/4//h/+L/4v/k/+P/4//j/+D/4P/h/+H/4P/g/97/3v/f/97/3//f/9//
+3//f/9//3//e/97/3v/d/9z/3v/d/93/3P/d/93/3//e/93/3f/f/9v/3P/f/97/3P/b
+/93/3P/c/93/3f/d/9z/3f/d/9z/3P/d/9z/3P/b/9v/2v/c/9r/3P/d/9z/1//Y/9r/
+2f/Y/9n/2P/Y/9f/2P/Y/9r/2v/Z/9r/2//a/9r/2v/a/9n/2P/Z/9n/2//e/9z/3P/c
+/97/4//k/+X/4v/j/+P/4v/k/+f/5//o/+f/5//q/+3/8P/t/+j/4//k/+j/6v/q/+n/
+6f/o/+j/8P/5/wMACwAWAB4AJAApADEANwBCAEoATABNAE4AUgBXAGAAcACBAJAAnwCt
+ALYAwwDRAOkADwFDAX8ByAEWAnoC+wJ3A/gDkQQgBaMFJQarBhYHbge+B9cHmgcuB40G
+gwVcBGIDbgK9AWABJgHdAI8AWAA2ABsABwD3/+X/1P/D/7b/qP+a/5D/iP9+/3T/bf9l
+/17/W/9W/1D/TP9K/0n/RP9C/z7/O/85/zb/Nf81/zT/M/8t/yr/Jv8i/x//IP8d/xr/
+GP8X/xL/D/8K/wf/A/8B//3++v74/vL+7v7q/uP+4P7b/tn+1P7N/sj+x/7A/rr+tv6w
+/qr+pP6h/p3+mv6U/o3+iv6I/oX+gf5//n/+f/5//oL+g/6E/oX+h/6L/pL+mf6f/qf+
+sf66/sP+zP7Z/ub+9f4E/xL/I/81/0T/U/9h/2//fv+N/5j/pP+w/7n/v//H/87/0v/U
+/9f/3P/d/+D/4v/i/+H/4P/h/9//3//f/9//3//e/9z/3P/e/9v/2v/c/9v/2//c/9z/
+2//b/9r/2f/a/9n/2//c/9z/3P/d/93/2//b/9z/3P/d/9//3v/c/9z/3P/c/93/3P/e
+/9//3//g/97/3P/Z/9r/2v/b/9n/2v/b/9r/2f/a/9r/2v/Y/9n/2P/Y/9n/2f/Y/9f/
+1//W/9b/1f/W/9X/1//V/9L/0f/T/9L/0f/T/9P/0f/R/8//zv/Q/9H/zv/O/8//zv/O
+/9H/0f/Q/9H/0P/P/9D/0f/Q/9L/0f/Q/8//z//Q/87/z//P/8//zv/P/87/zP/N/87/
+zP/L/8z/zP/M/83/zP/L/8r/zP/L/8n/yv/M/83/zv/P/9D/z//O/9L/1f/X/9X/1f/X
+/9X/0v/W/9r/2//b/9z/3v/g/+P/4v/h/97/2//a/9z/3//i/+P/4v/j/+X/6f/y//r/
+AwAPABcAHgAjACcAMQA6AEEAQQBCAEYARgBJAFEAXABuAHsAigCXAKIArQC9ANQA9gAo
+AWUBqQH7AWQC7wJ0A/YDkAQjBa0FMgaxBhwHbQe5B9YHmQclB4sGmgVzBHgDiwLNAWsB
+MwHpAJ0AZwA+AB8ACAD3/+P/0v/A/7D/pP+Y/4z/g/95/3H/af9j/1v/Vf9U/1L/Tf9J
+/0f/Qf8//z7/Ov84/zb/NP8y/zH/Lf8r/yf/Jf8j/yD/Hv8c/xn/GP8T/w3/Cf8H/wX/
+Af8A//z++P70/u7+6P7k/uH+3f7Z/tH+zv7L/sX+wP66/rT+sP6r/qb+ov6d/pn+lf6Q
+/or+h/6D/oH+gP6A/n7+fv5+/oD+gP6D/oX+h/6M/pT+mv6h/qn+sf67/sb+z/7a/un+
++f4G/xX/Jv81/0X/Vv9l/3H/fv+O/5v/qP+w/7b/vf/E/8r/z//V/9j/2//e/9//4f/i
+/+L/4f/g/+L/4//k/+T/5v/m/+X/5f/j/+P/4v/k/+T/5v/n/+f/5v/l/+T/5P/l/+f/
+6P/n/+n/6P/n/+j/6P/m/+f/6P/p/+r/6//s/+v/6v/r/+n/6//s/+v/7P/u/+v/6f/r
+/+v/6v/r/+v/7P/r/+3/7P/s/+v/6//q/+v/6v/q/+r/7P/s/+n/6f/p/+f/5//o/+n/
+6v/o/+j/5//n/+b/5f/n/+f/5//n/+j/5v/n/+f/5f/k/+X/5P/m/+T/4v/l/+X/4//k
+/+L/4v/l/+X/5P/i/+T/5f/j/+P/4v/h/+H/5f/k/+L/4v/j/+D/3//f/93/3//e/97/
+3v/e/93/3f/d/97/3v/e/9//3//g/+D/3//f/+H/4f/g/+H/5P/q/+r/6P/o/+j/5//o
+/+r/7f/u/+3/7f/t/+3/7//v/+7/7P/q/+3/7//t//H/7//w//D/9P/8/wgAEgAgACsA
+MwA6AD8ARgBOAFcAXABfAGIAYABmAHAAfQCPAKEAtgDKANsA6wD6AA8BLwFeAZUBzwEX
+AmMCwgJAA7gDOQTGBEwFxAUlBowG+QZOB5QHpgdnB/gGUgZkBVgEcAOHAtMBdwE2AeIA
+kgBpAEkAJgANAP3/7P/a/8f/uP+q/57/k/+I/37/dv9w/2n/ZP9h/1z/Vv9R/1H/Tf9K
+/0n/RP9B/z//Pv88/zj/N/82/zH/L/8s/yn/I/8i/yH/Hf8a/xj/Ff8S/w3/Cf8E/wL/
+/v75/vX+8f7r/uj+6P7h/tn+1P7O/sr+xP7A/rv+tv6w/qr+pf6f/pv+l/6S/o7+if6G
+/oP+gf58/nr+d/51/nb+d/54/nj+fP6A/oX+i/6Q/pf+oP6o/rH+vf7H/tT+5P7z/gH/
+Ef8j/zX/Rf9V/2X/df+E/5H/nv+q/7X/v//I/87/1P/Z/93/4v/j/+b/6P/r/+v/6//s
+/+z/6//r/+v/6//t/+z/6P/p/+n/6f/m/+b/5v/n/+f/6P/n/+X/5f/n/+f/6P/o/+j/
+6P/p/+j/6P/p/+r/6P/p/+j/5v/n/+j/5//o/+b/5f/k/+b/5//l/+b/5//l/+b/5v/j
+/+T/5P/m/+X/4//i/+P/4v/h/+D/4P/g/97/4P/f/+H/4f/h/97/3P/d/97/3//g/+D/
+4f/f/93/3v/g/97/3P/Y/9b/1f/W/9j/1//X/9n/1//Y/9n/1//W/9j/1v/W/9j/1v/V
+/9X/1//X/9b/0//U/9P/1f/W/9X/1f/W/9f/1v/U/9T/1P/U/9T/1P/U/9T/1P/V/9X/
+1P/T/9L/0f/R/9H/0//R/9H/0//T/9L/1P/T/9L/0P/R/9H/0f/Q/9L/0v/P/9D/0P/S
+/9P/z//N/87/z//N/87/0P/P/87/z//P/9D/0P/R/9H/0P/Q/9P/1f/Z/9n/2P/Y/9n/
+1//Y/97/3//g/+H/4P/g/+T/5P/j/+H/4f/g/97/4v/l/+T/4//k/+T/6f/y//v/BgAS
+AB0AJgAtADQAOQBAAEoAUABSAFUAWABbAGcAcwCDAJQApgC5AMwA3ADtAAMBJgFRAYUB
+uwH8AUoCsAIqA5oDIwS6BD8FtwUeBowG+AZSB5gHmwdWB+gGPgY6BScENgNHAqMBVgEX
+AcAAeQBRADMAEwD+/+v/2//K/7//tf+l/47/ev9v/2r/Y/9d/1r/V/9T/0v/Q/9C/0D/
+PP83/zj/Nf8y/y//Lf8s/yn/Kv8q/yT/H/8e/xv/Gf8U/w7/Dv8O/wv/Bv8D///+/f74
+/vX+8v7w/u3+6v7l/uD+2/7V/tH+zv7I/sP+wP66/rH+rP6o/qL+n/6c/pf+kv6L/oX+
+fv59/nv+ef52/nP+bv5v/nP+dP5y/nT+ef57/nz+gv6J/pP+mv6f/qf+s/6+/sv+2P7q
+/vj+B/8X/yn/Ov9L/1r/av94/4r/lv+j/6//uv/B/8j/z//Y/9v/3v/f/+P/6P/q/+r/
+6f/n/+n/6f/p/+j/6P/p/+n/5//l/+X/5//m/+b/5v/s/+7/6P/j/+X/5P/j/+X/6P/q
+/+n/6P/n/+b/6P/m/+f/5//m/+f/6P/r/+v/6P/o/+b/5v/q/+3/7f/q/+f/5//l/+f/
+5//m/+b/6P/p/+f/5//l/+T/5f/l/+P/4f/h/+L/5P/n/+f/4//h/+D/4P/i/+L/4f/i
+/+L/4f/f/+D/3//g/+L/4P/d/93/3v/e/+H/4v/h/93/3f/d/9z/3f/g/+D/3P/e/97/
+3v/h/+T/4f/d/9z/2//c/97/3v/c/9z/3//f/+H/4//i/97/3P/c/97/3//b/9v/3v/d
+/93/2//d/93/3P/d/9z/3v/f/+H/4v/g/+H/4f/l/+f/5//l/+j/6f/r/+v/7v/v/+7/
+7v/u/+//8//0//P/8P/v/+3/7v/w//H/7//w//L/9f/5/wQADQAaACUALwA4AD4ARQBL
+AFUAXQBgAGQAZgBnAG0AfACOAKEAsgDFANYA5gDzAAgBJgFMAYIBuQH7AUACjwIBA3MD
+6gN/BAsFhgXxBVgGxQYgB3cHpgeHBzEHqAbHBaEEowOwAt0BcQE1AeIAiABYADwAIAAH
+APf/4v/P/7//sP+e/5b/iv9//3T/bv9m/17/Wf9W/1H/Tv9K/0j/RP9C/z7/O/83/zT/
+Mf8y/zH/MP8t/yr/Jf8j/x3/HP8Z/xn/Ff8T/w//DP8H/wT//f78/vv+9v7z/vL+7P7m
+/uD+2/7V/tH+zf7I/sP+vv65/rT+q/6p/qP+nv6Z/pT+j/6J/oX+gP56/nb+c/5w/m7+
+a/5q/mv+a/5s/mr+bf5w/nP+d/5//oT+i/6R/pr+o/6v/rz+x/7U/uj++P4H/xf/Kf84
+/0n/Wv9p/3n/if+V/6H/rP+1/7r/wf/J/8//0//W/9z/3v/e/9//4f/h/9//4P/h/+L/
+4v/i/+P/4v/h/97/3v/g/+H/4v/g/+D/4f/j/+P/4v/i/+T/4//j/+X/5v/l/+f/5v/k
+/+P/5P/k/+X/5P/l/+X/4//i/+P/5P/k/+X/5//p/+f/4v/k/+T/4//h/+H/4v/i/+P/
+4//i/+L/4f/i/+T/4v/h/+L/4v/h/+D/4v/g/97/3//e/97/3v/f/93/3v/e/9z/2//b
+/9r/2//d/9z/2v/a/9v/2v/a/9r/2//a/9v/3f/c/9z/2f/Y/9r/2//a/9r/2f/Z/9r/
+2v/b/9r/1//X/9j/1//Y/9j/1//Y/9n/1//W/9f/1v/X/9j/2P/W/9j/2v/X/9P/1P/Y
+/9f/1//X/9X/1f/W/9b/1f/X/9f/1v/Z/9f/1v/V/9b/1//W/9X/0//R/9X/1f/T/9X/
+1f/S/9P/1P/R/9P/1f/W/9f/1v/Y/9f/1//a/9v/2//g/+L/3//g/+T/4P/e/+P/5f/m
+/+j/6f/p/+z/7f/r/+f/5v/m/+b/6v/s/+//7P/s/+v/8P/2//7/CQAWACEAKgAyADcA
+PABFAEwAVgBYAFwAXwBgAGoAdwCGAJcAqAC7AMsA2wDpAP0AGQFBAXUBrgHuATcCjwIG
+A3UD9AONBBkFlgUJBnkG3AY0B4oHpwd2BxUHegZ0BVIEWgNtAr4BZgErAdcAiQBbADoA
+IAAKAPv/6f/X/8P/tf+o/5z/kP+G/3z/c/9t/2n/Xf9X/1f/Uv9L/0r/Sf9F/0L/QP89
+/zr/Ov83/zT/Mv8v/yv/KP8o/yT/If8d/xz/Gf8W/xP/Ef8M/wf/Bv8B///++/73/vL+
+7P7p/uX+4P7c/tb+0v7N/sj+xP69/rn+tP6s/qX+of6c/pf+kv6P/ov+g/5//nz+ef52
+/nT+cv5y/nD+cf5y/nL+dv54/nr+f/6G/ov+kv6b/qP+rv64/sT+0v7i/vL+Af8S/yP/
+M/9D/1T/Zf91/4b/k/+g/6v/s/+9/8b/zv/T/9n/3f/h/+P/5v/n/+b/5v/m/+f/5//m
+/+f/5//k/+T/5v/l/+X/4//h/+L/5P/j/+P/4//k/+H/4v/i/+L/4//j/+T/4//j/+P/
+4v/j/+P/4//i/+T/5P/k/+P/4f/i/+P/4f/j/+H/4v/i/+H/4v/h/+D/4f/g/+D/4P/g
+/9//3v/d/93/3P/d/97/3f/c/9v/2f/Y/9r/2f/Z/9b/1v/W/9f/1v/W/9f/1f/V/9T/
+1P/T/9P/1f/W/9T/1P/V/9T/0v/Q/9L/0f/S/9H/0v/S/9L/0f/S/9P/0f/R/9L/0P/T
+/9L/0v/T/9X/1v/X/9f/2P/Z/9v/3v/h/9//3f/e/97/3//g/+T/5v/m/+n/6P/p/+n/
+6v/r/+f/5v/l/+b/6v/r/+v/6f/n/+r/7v/3/wIADQAaACMALAAzADcAPwBLAFMAVwBa
+AFwAXQBiAG8AfQCTAKgAuwDNAN0A7QD+ABgBOwFsAaQB4wEsAncC3gJUA8UDUgTlBGMF
+0gU+BqwGCAdiB6IHkgdNB9wGEwbqBNsD6QIHAn4BPwH0AJUAXwA+ACQACwD6/+b/1v/F
+/7X/pv+Z/4z/g/96/3L/aP9i/1z/Vv9R/03/SP9I/0T/Qv89/zr/OP83/zT/Mv8t/yn/
+Kv8r/yX/If8d/xr/F/8V/xL/D/8O/wz/Bf8C/wH/+f70/vP+7/7r/un+5f7f/tn+0/7N
+/sj+w/6+/rv+tf6x/qr+pP6d/pj+kv6O/on+g/5//nz+dv5y/m3+av5n/mf+ZP5j/mT+
+Zv5l/mj+af5s/nH+d/59/oT+j/6X/p7+qf60/sH+zv7d/u7+AP8R/yP/M/9G/1j/Z/9z
+/4T/kv+e/6j/sv+4/8H/xf/L/8//1//b/97/4P/h/+H/4v/j/+P/4//j/+X/5P/l/+X/
+5v/m/+L/4v/k/+f/5v/n/+n/6v/n/+j/6f/o/+j/6v/r/+v/7f/u/+7/7P/t/+3/7P/u
+/+3/7f/t//D/7v/v/+3/7v/v//D/8P/u/+//7//t/+z/7P/s/+z/7f/t/+v/6//r/+v/
+6v/o/+j/6P/p/+r/5//m/+X/5f/l/+X/5f/j/+P/4v/i/+L/4//h/+H/4v/h/9//4P/g
+/9//4P/g/97/3v/f/9//3//f/97/3//e/97/3f/g/97/3//d/93/3f/e/9z/3//f/97/
+3P/d/93/3v/e/97/3f/d/97/4v/i/+L/4f/k/+j/6v/n/+X/5f/o/+f/6f/s/+3/7v/w
+//D/8P/x//T/8f/w/+3/6//s//D/8//z/+//7//x//b/AAALABYAIQAsADYAOwBBAEoA
+UwBbAGEAZgBpAGkAcAB8AIsAngCxAMUA2QDrAPoADQEoAUoBewGxAe8BNQJ7AtsCSgO9
+A0sE2QRcBc4FNQahBgIHXwemB50HWwfrBigG/wTqA/ICEAKFAUYB+wCdAGIAQwAoABAA
+AADu/9z/yf+6/6v/nv+R/4f/f/93/27/aP9h/1v/Vv9S/0//Sf9H/0P/P/88/zv/N/8z
+/zP/L/8s/yz/Kv8l/yP/H/8b/xn/Gf8U/xH/Dv8L/wb/AP/+/vr+9/70/vD+6/7m/uP+
+3v7Z/tT+0P7K/sT+vv66/rT+rv6q/qT+nv6V/pD+i/6F/oH+ff54/nX+cP5s/mn+Zv5k
+/mP+Yv5j/mT+Zf5o/mr+bv5z/nn+gP6G/o/+mf6i/q3+uf7H/tX+5f71/gb/Gf8q/zz/
+T/9f/2//ff+L/5r/pf+v/7n/wv/I/8//0//Y/97/4f/i/+T/5v/k/+b/5f/m/+f/5v/m
+/+X/5P/l/+X/5f/l/+X/4v/l/+X/5v/k/+P/5f/l/+T/5v/m/+b/5//o/+j/5//m/+b/
+5v/n/+n/6P/n/+n/6f/o/+n/6f/o/+n/6f/r/+n/6f/o/+f/6P/n/+f/5//m/+X/4//k
+/+P/5P/j/+T/4//i/+T/4//g/9//3//g/97/3//e/+H/4f/f/+H/3//d/93/3f/e/9z/
+3f/b/9z/3f/b/9r/2//b/9z/2//c/93/2//c/9v/2//b/9v/2v/a/9n/2f/Z/9r/2v/a
+/9n/2v/Z/9j/1v/W/9f/1v/U/9X/1v/V/9X/1v/T/9L/1P/U/9P/0v/T/9P/0//R/9H/
+0P/R/9L/0//T/9L/0v/S/9T/0//T/9P/0//U/9T/0v/S/9P/0//V/9X/1P/W/9z/4f/g
+/+D/4P/h/+L/4f/m/+r/6v/r/+r/7P/s//H/8v/v/+z/6v/q/+3/8f/w/+3/7f/u/+7/
+9f///wcAEQAdACcALQA0ADkAQgBNAFYAWgBfAGMAYwBpAHcAhgCaAKwAvwDPAN0A6AD6
+ABQBOgFqAaMB5gEuAnwC7AJaA9UDbAT6BHkF7gVoBtQGMQeSB8IHnwdGB70GyQWaBJgD
+pALeAXMBOQHoAJYAYgA9ACQAEAABAO3/2//I/7f/qv+f/4//hv9+/3j/bf9n/2D/Wv9U
+/1H/S/9K/0j/Rv9A/zv/Of83/zL/Mv8u/y7/K/8p/yb/Iv8f/x//Gv8X/xT/Ev8Q/w3/
+CP8E/wH//P74/vb+8P7u/ur+6f7h/tn+1P7Q/sv+x/7A/rz+uP6v/qn+o/6d/pf+k/6P
+/on+h/6C/n7+eP51/nH+bf5q/mr+av5q/mn+bP5t/m/+cP50/nn+gP6I/o/+l/6h/qr+
+t/7E/tD+4P7y/gL/Ff8m/zf/SP9Y/2r/ev+J/5f/o/+u/7j/wv/I/8//1v/Y/93/4v/k
+/+X/5v/o/+j/5//o/+j/6P/o/+j/6P/o/+n/6P/o/+b/5f/l/+b/5//o/+b/6f/n/+j/
+5v/n/+f/6f/n/+n/6f/q/+n/6f/o/+b/5//p/+j/6P/n/+j/6P/n/+b/5//m/+b/5f/k
+/+X/5f/i/+L/5P/j/+L/4P/f/+L/4P/g/97/3f/a/9z/3f/d/9v/2//b/9z/2//Z/9j/
+2f/Y/9r/2f/Y/9n/2f/X/9f/1v/X/9X/1f/V/9f/1v/Z/9j/1v/V/9X/1v/W/9X/1v/X
+/9f/1f/V/9T/1v/W/9b/2P/X/9f/1v/V/9X/1f/W/9X/1//X/9j/2P/Y/9v/2//c/97/
+4//l/+f/5v/l/+n/6P/q/+v/7v/w//H/8f/y//X/+P/3//b/8v/v//D/9f/3//j/9v/1
+//T/9f/9/wcAEAAaACcALQAyADkAQgBLAFIAWQBbAF8AYABgAGgAeACHAJcApgC3AMUA
+0QDfAPAACwEzAWcBowHuAUQCsAI3A7ADOgTWBF8F4AVdBtgGPgeWB+AH4AeSBx8HcwZf
+BT8ERwNVAqoBXQEgAc4AjwBhAD4AJQASAAAA7f/f/8v/vP+v/5//lv+M/4H/e/9y/2z/
+Zv9h/1//Wv9V/1H/Tf9J/0b/Qv9A/0D/P/87/zf/Nf8y/y7/LP8p/yb/I/8h/x7/HP8Y
+/xL/Dv8N/wr/B/8A//7++f71/vD+6v7l/uH+3f7X/tL+z/7K/sX+vv63/rL+rf6n/qL+
+nf6X/pX+j/6J/oT+gP59/nv+eP51/nX+df50/nT+dP52/nv+fv6A/ob+jv6U/pv+o/6s
+/rf+wv7P/tz+6/77/gz/HP8s/zv/Sv9b/2z/e/+J/5j/pf+t/7b/v//G/8r/0P/V/9n/
+3v/g/+D/4v/h/+H/4//j/+H/4f/j/+L/4v/j/+L/3//h/+H/4P/h/+L/4f/j/+T/4//f
+/+D/4v/i/+P/5f/k/+X/5P/l/+T/5P/l/+X/4//i/+L/5P/j/+L/4f/i/+P/4v/j/+T/
+5f/k/+L/4v/i/+D/4P/g/9//4P/i/+H/3v/f/97/3//d/93/2//b/9v/2v/Y/9n/2f/Z
+/9j/2P/X/9b/1//Y/9b/1//V/9f/2P/V/9X/1v/X/9b/1v/V/9X/1v/Y/9b/1f/U/9T/
+1v/X/9b/1f/V/9T/0//V/9X/1f/W/9f/1//W/9T/1P/V/9b/1f/U/9f/1v/V/9P/0v/U
+/9T/0v/T/9P/0//R/9L/0f/R/9D/0v/U/9b/1f/X/9j/2//a/9j/2P/V/9X/1//a/9v/
+3P/d/9v/2v/d/97/3//a/9n/2P/Z/9//4f/g/9//4f/g/+X/7v/6/wUAEAAZACMAKgAt
+ADUAPwBGAEwATgBQAFEAVgBjAHQAhwCbAK4AvwDPAOAA8wANATIBZgGdAdwBJwJ2AuUC
+YQPVA18E5gRiBcwFKwaXBvQGQgd3B2AHCAeGBsQFuAS/A9wCAgKCAT8B9QCaAGIARAAj
+AAYA8//h/9D/v/+u/5//lP+H/3z/dv9t/2L/W/9V/0//S/9H/0T/Qv9A/z3/OP80/zP/
+L/8t/yv/Kv8m/yX/I/8f/xv/Gv8W/xL/Ef8O/wz/Cf8G//7++v73/vT+7v7s/uj+4/7g
+/t3+1/7U/s7+x/7B/r7+uv61/rD+qf6h/pz+l/6P/or+if6C/n3+e/51/nD+bv5s/mf+
+Zf5k/mP+Y/5m/mb+Z/5q/m7+cv54/oH+h/6P/pr+pf6t/rn+xv7V/uT+9/4I/xn/LP8/
+/1D/YP9v/37/jf+d/6j/sf+8/8P/yf/P/9L/1v/a/9//4v/j/+X/5f/l/+T/4//k/+X/
+4//k/+T/5f/l/+T/4//k/+T/5P/m/+f/5v/l/+b/5v/n/+b/5P/m/+j/5//p/+v/6f/n
+/+j/5//o/+f/5//n/+j/5//p/+n/6f/o/+j/5v/o/+j/5//n/+f/5//m/+T/5P/m/+b/
+5f/l/+X/5v/k/+T/5P/k/+P/5P/l/+b/5f/k/+P/4//i/+L/4v/j/+P/5P/j/+P/4//i
+/+H/4f/i/+L/4v/j/+T/5P/i/+D/3//g/+H/4v/g/+P/4//i/+H/4//h/+L/4P/h/+L/
+4//i/+L/4f/h/+P/4v/i/+L/4v/i/+P/4//j/+H/3//i/+H/4P/g/+L/4v/i/+H/3//e
+/+D/4P/f/+D/4v/f/97/3//e/97/3f/e/97/3//d/97/3f/c/97/3P/c/9z/3f/e/93/
+3f/e/93/3P/d/9z/2//c/9z/2//c/9v/2v/c/9z/2//a/9v/3f/d/97/4f/f/9//4f/h
+/+L/4v/i/+T/5f/m/+L/4f/h/+H/4f/j/+H/4//m/+j/5v/n/+f/4//j/+f/6v/t/+7/
+6//q/+//9//+/wgAFAAgACkAMQA6AEAASgBWAGAAbQByAHUAegCEAJQApAC2AM4A4wD1
+AAQBEQEmAT0BXAGLAcAB/QE6An8C1wJMA8cDRgTHBEYFtQUWBoIG2AYXB0kHZAc3B7MG
+/AX4BPAD/AIbAowBQQH5AKQAdABUADIAEwD//+7/3f/K/7r/q/+d/5H/h/99/3T/a/9k
+/17/Wf9U/1H/Tf9J/0T/Qv89/zz/Ov82/zP/Mf8t/yz/Kv8p/yL/IP8c/xn/F/8V/xD/
+D/8K/w==
+         </WaveFormData>
+      </LeadData>
+      <LeadData>
+         <LeadByteCountTotal>10000</LeadByteCountTotal>
+         <LeadTimeOffset>0</LeadTimeOffset>
+         <LeadSampleCountTotal>5000</LeadSampleCountTotal>
+         <LeadAmplitudeUnitsPerBit>4.88</LeadAmplitudeUnitsPerBit>
+         <LeadAmplitudeUnits>MICROVOLTS</LeadAmplitudeUnits>
+         <LeadHighLimit>32767</LeadHighLimit>
+         <LeadLowLimit>-32768</LeadLowLimit>
+         <LeadID>V6</LeadID>
+         <LeadOffsetFirstSample>0</LeadOffsetFirstSample>
+         <FirstSampleBaseline>0</FirstSampleBaseline>
+         <LeadSampleSize>2</LeadSampleSize>
+         <LeadOff>FALSE</LeadOff>
+         <BaselineSway>FALSE</BaselineSway>
+         <LeadDataCRC32>2167164228</LeadDataCRC32>
+         <WaveFormData>
+6v/s/+z/7P/s/+r/6v/p/+j/6P/p/+r/6P/p/+n/6f/m/+n/6v/n/+f/6P/o/+j/6f/o
+/+b/5//m/+X/4//l/+b/5f/n/+f/5P/m/+f/5f/l/+f/5v/m/+j/5//m/+f/5v/k/+X/
+5//m/+b/5f/l/+T/5f/m/+b/5v/o/+b/5v/m/+b/5f/k/+X/5v/o/+f/5f/m/+f/5//m
+/+b/5v/n/+b/5//l/+X/5v/n/+X/5P/m/+f/5P/i/+b/6f/o/+j/6f/q/+j/5f/o/+n/
+6f/p/+n/6v/m/+f/6v/n/+f/5v/o/+j/6v/o/+j/5//m/+f/6P/n/+b/6P/o/+b/5v/m
+/+f/6P/n/+b/5//n/+f/5//m/+b/5//l/+b/5v/n/+X/5v/l/+f/6P/p/+b/5v/m/+T/
+5P/l/+f/5//l/+T/5v/l/+T/5//o/+j/6P/p/+v/6//r/+3/7f/t/+3/7f/v/+7/7P/s
+/+7/8f/z//H/8//3//f/9//0//L/8v/z//b/9v/5//j/9v/3//z/AgAIABEAGgAjACwA
+MwA4AD0ARABKAE8AVwBeAF8AYgBrAHQAfQCJAJoApwCwALsAxwDUAOUA9wARATIBWAGB
+AbQB8AFAApwCAANsA9cDNgSMBOYEMwVrBZ0FwQWwBWQF8gROBJsD+AJZAtcBggExAdUA
+lQBkADMAEgAFAPr/7f/e/9D/w/+4/7D/pv+e/5j/k/+L/4b/gP97/3j/eP9z/2//b/9t
+/2r/af9l/2T/Yf9h/2D/X/9c/1v/Wf9W/1X/U/9R/0//Tv9N/0v/R/9D/0L/Pv86/zr/
+OP82/zH/Lf8r/yf/Iv8f/xz/Gf8Y/xP/Ef8M/wX/Av///vj+9f7y/u3+6f7n/uT+3v7c
+/tv+1v7T/tD+0f7R/tL+0P7Q/tH+0/7X/tn+3v7j/uf+7/74/v7+BP8M/xX/Hv8p/zX/
+Qv9P/17/bf95/4X/k/+g/6v/tf/A/8j/0f/X/9z/4P/k/+n/7f/w//H/8f/0//T/8f/z
+//P/8v/z//L/8f/x//L/8f/v/+7/8f/v/+7/7P/s/+r/7f/t/+3/6//s/+z/7P/s/+3/
+7P/s/+7/7v/u/+7/7P/q/+r/7v/t/+7/7v/s/+v/7P/s/+v/6//s/+v/7P/u/+z/6f/r
+/+v/6//r/+r/6//s/+v/7P/q/+r/6//p/+n/5//m/+j/5//n/+b/5v/m/+b/5f/l/+b/
+5//n/+b/5v/n/+X/5v/k/+X/5P/k/+T/5v/m/+X/5P/k/+b/5//o/+b/5f/k/+P/5f/k
+/+P/5f/k/+b/5v/l/+T/5P/m/+b/5//k/+T/5f/n/+f/5v/n/+f/5P/j/+T/5v/m/+X/
+5v/l/+X/4//j/+X/5v/m/+T/4//l/+X/5f/k/+P/4//i/+P/5P/l/+T/4//i/+P/4//k
+/+T/5P/j/+P/4//l/+T/5v/j/+L/5P/l/+T/5v/n/+b/5//k/+T/5//q/+z/7f/u/+z/
+7P/t/+//8v/z//T/9P/0//T/+P/5//n/9//z//H/9P/1//n/+P/3//f/+v/+/wMACwAX
+ACEAJwAtADMANwA3ADsAQgBEAEcARgBEAEcATgBVAGEAbAB4AIUAkgCdAKkAuwDUAPUA
+HAFEAXEBpQHnAToCkwL/AnYD5ANIBKAE+QRGBYgFtQW1BYIFJQWbBOgDQwOmAgsCogFc
+AQwBsQBrAD0AGQACAPj/7P/e/9D/xv+6/7D/p/+e/5b/kP+I/4P/f/97/3f/df9v/2//
+bf9q/2b/Z/9j/2H/Xv9f/1z/Wv9Z/1n/Vv9U/1H/Uf9Q/03/R/9I/0f/R/9C/z//Pf87
+/zn/OP80/zD/Lv8r/yn/Jf8f/xv/Hv8a/xT/Ev8P/wz/CP8C//7++P70/vD+6/7s/ub+
+4v7f/t7+3P7Y/tb+1/7V/tT+0P7R/tL+1P7Y/tn+2v7h/uX+6/70/vn+AP8K/xL/Gv8i
+/zD/PP9I/1X/Y/9w/3v/h/+U/6L/rP+3/8L/yf/O/9P/2P/e/+P/5v/n/+j/7P/t/+//
+7v/w//D/8f/w//D/7//x//H/8P/v/+//7f/v/+3/7f/u/+7/7f/u/+z/6//s/+z/6//t
+//D/7f/t/+z/7f/v/+//7f/t/+//7//v/+//8f/v//D/7//u//D/7//u/+3/7v/w/+7/
+7v/t/+z/7P/u/+z/7f/s/+z/7P/u/+3/7f/u//D/7f/s/+r/6v/p/+n/6f/p/+r/7P/q
+/+r/6//s/+r/6//p/+r/6f/s/+z/7P/r/+v/6//p/+r/7P/p/+b/6f/o/+j/6P/o/+n/
+6f/p/+n/6f/p/+n/6f/o/+f/6P/n/+f/5v/n/+b/6P/n/+f/5v/n/+P/5P/n/+X/4//l
+/+T/5P/k/+b/5f/l/+X/5v/m/+b/5f/k/+P/4v/h/+P/5P/k/+T/5f/n/+b/4f/i/+X/
+5f/j/+L/4v/j/+P/4//k/+X/5f/k/+X/5v/m/+f/5f/k/+T/4//k/+T/5f/o/+j/5f/l
+/+f/6//u/+//7v/v/+3/6//v//H/8P/w//L/8//2//j/+//6//f/8v/0//f/+v/5//j/
+9//5//v/AQALABMAGgAjACoALQAvADIAMwA5AD4APwA+ADoAOwA9AEEASwBVAF0AZwBy
+AHkAgwCMAJ0AuADbAAQBNAFrAa4BBQJhAsYCPQOyAyIEigTxBEwFlQXSBegFwgVxBfsE
+WQSsAwwDZgLnAZABQwHrAJkAXAAwABQABQD8/+//4v/U/8n/vf+y/6j/ov+b/5T/jf+H
+/4H/gP98/3f/df9y/3L/bv9s/2r/Z/9l/2T/Y/9i/2H/YP9c/1n/Vv9V/1L/Uv9Q/0//
+Tf9N/0n/Rf9C/0D/Pf88/zr/Of83/zP/Lv8s/yX/I/8g/x7/HP8X/xL/Ef8L/wj/Bf//
+/vr+9/70/vL+8P7q/ub+5P7j/t/+2/7a/tr+2v7b/t7+3/7f/t/+4f7m/ur+7/73/v7+
+Bv8N/xP/G/8l/zH/Pf9K/1f/Y/9y/37/iv+U/53/qf+2/73/xv/P/9b/2v/g/+T/6P/q
+/+3/8P/w//H/8//0//P/8f/y//P/8v/x//L/8f/v/+7/7//v/+3/7v/u/+3/7f/v/+//
+7v/v/+7/7f/u/+z/7f/v/+//7v/s/+7/7v/s/+v/7P/t/+//7v/t/+z/7f/t/+v/7P/s
+/+z/7f/t/+v/6//q/+j/6f/q/+r/6v/r/+r/6P/o/+r/6P/l/+b/5v/n/+f/5//l/+T/
+5P/k/+P/4//k/+P/5f/k/+L/4//i/+H/4f/i/+P/4f/h/+D/4P/h/+H/3//f/+H/4P/f
+/+H/4f/g/9//3//e/9//3//g/+D/4f/h/+D/3v/f/97/3//g/+D/4f/i/+L/3//f/+D/
+4P/d/97/4P/f/+H/4P/g/97/3//e/97/3f/f/9//4f/g/+H/4f/i/+X/6P/p/+n/6f/p
+/+f/5v/p/+v/7f/u/+7/7//w//P/8//x/+//7P/u/+//8f/x//L/8//0//b/+/8CAAwA
+EwAcACEAJgAqACwALwAyADYANQA0ADIAMAAuADIAOgBFAEwAVABdAGUAbgB6AIkAnwDA
+AOgAEgFGAY0B5QFDAqgCHgOUAwYEcwTZBDMFewW7Bd0FxwWBBRUFfQTRAzUDkQICAqcB
+WAH4AKMAZQA1ABUAAwD4/+r/3v/R/8T/uv+x/6b/oP+X/5D/if+F/37/ev96/3j/c/9x
+/3D/a/9n/2b/Y/9i/1//X/9e/13/Wv9Z/1X/VP9T/1L/T/9M/0r/Sf9H/0T/Qf8//z3/
+Ov85/zf/Nf8y/y7/Kv8l/yP/If8d/xf/Ff8U/xH/Df8I/wL/AP/8/vj+9f7x/u/+7P7o
+/uT+4f7f/tz+3P7d/tz+2/7d/t7+3v7f/uH+5P7q/u7+8/74/gD/Bv8M/xj/H/8p/zb/
+Qf9N/1n/Zv9y/33/i/+V/53/qP+0/73/yP/N/9D/1f/Z/93/3//l/+b/6f/q/+3/7f/u
+/+z/6//q/+v/6//s/+3/7v/t/+z/6//q/+j/6P/p/+n/6v/q/+r/6v/q/+r/6f/p/+v/
+7P/r/+3/7P/s/+v/6v/p/+n/6P/r/+v/6v/r/+v/6v/q/+j/6v/p/+n/6v/r/+j/5//o
+/+j/5//o/+f/6P/o/+n/5//m/+b/5//m/+f/5v/n/+f/6P/o/+f/5//m/+T/5f/l/+X/
+5v/k/+T/5f/k/+X/4//k/+T/5v/k/+X/5P/k/+T/5P/i/+H/4v/k/+T/4v/j/+L/4f/j
+/+L/4f/k/+T/5P/j/+T/5f/l/+T/4//j/+P/5f/l/+T/4v/k/+D/3//h/+H/4P/g/+D/
+4f/h/+L/4f/h/+L/4//i/+P/5P/k/+T/4//i/+T/5f/k/+T/5v/r/+v/6//s/+v/6v/s
+/+z/7f/w//H/8//y//T/9v/3//b/9P/x//P/9P/z//X/9P/z//X/+P///wkAFAAeACYA
+LAAvADMANgA4ADsAPgBBAEAAPAA8AEAASgBVAGAAbQB5AIYAkQCbAKkAwADgAAIBJQFS
+AYgBzAEgAngC3AJJA7kDHwRwBMMEGgViBZkFsgWUBU4F3QREBKEDEQN0Au4BmQFNAe8A
+lwBjADoAFQABAPj/7P/f/9H/xP+6/7H/qP+g/5n/kf+M/4b/g/9//3z/eP91/3P/cf9u
+/23/a/9o/2T/ZP9j/2D/X/9d/1z/Wf9Z/1b/U/9R/1H/Tv9N/0v/SP9H/0T/Qf8+/zv/
+Of81/zL/MP8u/yv/Kf8k/x//G/8X/xP/EP8O/wv/Bv8B//z++v72/vL+7v7s/un+5P7j
+/uL+4P7b/tr+1/7V/tf+2f7a/tv+3/7j/uf+6/7w/vf+/f4G/w3/Fv8f/yn/Nf9C/07/
+XP9p/3f/gv+P/5v/p/+y/7z/xf/O/9X/2//h/+X/6f/t/+//8v/x//X/9v/2//b/9v/2
+//X/9f/0//X/8//1//b/8v/z//T/8v/x//D/8P/x//H/8f/w//D/8P/w//D/8P/w//H/
+8P/x//D/8P/x//L/8f/w/+//7v/v/+//7//v/+//7f/r/+3/7v/s/+z/7P/s/+z/6//q
+/+v/6f/q/+r/6f/o/+n/6P/m/+b/5v/m/+X/5f/l/+b/5//m/+P/4//k/+T/5f/n/+j/
+6P/n/+P/5P/l/+X/4v/f/93/3P/e/9//4P/g/+D/3//d/97/3//e/97/3v/f/9//4P/e
+/97/4P/g/+D/3f/d/93/3v/f/93/3P/d/97/3v/d/9z/3P/d/9z/3f/b/9z/3f/d/97/
+3f/d/9v/2f/b/9v/3P/b/9z/3P/c/9v/3P/c/9z/2v/b/9v/2v/b/97/3f/a/9v/3P/b
+/93/2v/Z/9v/2//Z/9v/3P/b/9z/3P/c/93/3f/e/9//3f/c/9//4f/j/+T/5P/k/+X/
+5f/m/+n/6//r/+z/6//s/+//8f/w/+3/7f/t/+z/7v/x/+//7//v//L/9v/9/wYADwAY
+ACAAJgArAC4ALwAxADcAOwA6ADkAOgA5AD8ARwBRAFsAZgBzAIMAjwCaAKoAxgDkAAQB
+JgFPAYkBzwEiAncC3wJXA8cDKwR9BNYELgV0BaIFpwV5BScFrgQLBGgD1QIzArwBcQEi
+AcYAfABMACUABQD3/+z/4f/X/87/yP+9/6j/kv+L/4r/hP9+/3z/e/93/3L/bf9r/2n/
+Z/9j/2P/Yf9e/13/W/9a/1n/XP9b/1b/Uf9R/1D/Tv9K/0b/SP9H/0T/Qf9B/zz/Ov83
+/zb/M/8y/zD/L/8q/yj/I/8e/xz/G/8V/xD/D/8M/wb/Af/+/vr++f74/vT+7/7o/uP+
+3/7f/t3+3P7a/tj+1P7V/tn+2v7W/tn+3v7i/uH+5/7t/vb+/f4B/wf/EP8a/yb/Mf8+
+/0v/Vv9i/3D/fP+L/5f/oP+q/7f/wP/J/9H/2P/c/+H/6P/s/+3/7v/u//H/9f/3//b/
+8//x//L/8v/y//H/8f/x//L/7//v/+7/8P/w/+//7v/1//T/8P/s/+3/7f/t/+3/8P/y
+//H/7//v/+7/7//s/+3/7P/t/+3/7v/w/+//7P/s/+z/7P/u//P/8v/u/+v/6//q/+v/
+7P/t/+z/7P/u/+v/6v/r/+n/6//q/+j/5v/n/+j/6P/r/+z/6P/n/+b/5v/n/+j/6P/o
+/+j/5//k/+f/5v/n/+j/5//m/+X/5v/m/+f/6f/p/+f/5P/l/+T/4//m/+f/4//m/+f/
+5f/o/+z/6P/j/+P/4//j/+X/5v/k/+X/5v/l/+f/6v/p/+X/5P/l/+b/5f/j/+P/5f/m
+/+b/5P/k/+X/5f/l/+b/5//o/+n/6v/o/+r/7P/u/+//8P/t/+//8f/y//P/9v/3//f/
+9v/1//X/+//9//v/+v/4//f/9//3//n/+P/4//v//f8CAAsAEwAeACcALQAxADcAOQA7
+AD8ARQBHAEcARgBDAEUATwBaAGYAcgB/AIwAlgCeAK0AxADiAAYBKQFUAYQBvwEMAmIC
+wQIzA6cDDgRjBLcEDQVTBY0FqwWXBVQF6wRUBKMDCwNtAt8BiAFBAecAjgBWADEADwD9
+//P/5f/W/8r/vv+y/6v/o/+Z/5H/i/+G/4D/e/95/3b/dP9x/2//bP9r/2j/Zv9g/17/
+Xf9e/17/W/9Z/1j/Vf9R/03/Tv9L/0z/Sf9J/0f/Q/9A/zz/Of85/zj/M/8w/zD/LP8o
+/yP/H/8c/xr/F/8U/xD/Df8J/wX/AP/9/vj+9v7z/u7+6/7m/uP+4f7c/tn+1v7U/tP+
+0/7S/tT+0/7U/tP+1f7Y/tv+3/7m/uz+8v73/v/+CP8Q/xr/JP8x/z//S/9X/2b/cf96
+/4j/lP+e/6v/tv++/8f/z//T/9f/2//f/+T/5v/n/+v/7f/s/+3/7v/u/+z/7f/t/+3/
+7v/t/+3/7f/t/+r/6f/r/+z/7P/r/+n/6v/r/+r/6v/s/+3/7P/r/+v/7P/r/+3/6//q
+/+r/6v/p/+v/6v/q/+v/6//p/+n/6f/o/+r/6v/s/+v/5//n/+f/5v/l/+X/5v/m/+f/
+5v/m/+X/5P/m/+b/5f/k/+X/5v/l/+T/5f/k/+L/4//j/+P/4v/i/+L/4//j/9//3//h
+/+H/4v/j/+P/4f/i/+H/3//g/+D/4f/f/+D/4v/i/+H/4P/d/9//4f/g/+D/4P/g/+D/
+4f/h/+D/3f/e/+D/3//f/9//3v/f/+D/4P/d/93/3v/g/+D/3//f/9//4P/f/9z/3P/g
+/+D/3//f/93/3//e/93/3v/f/9//3v/g/97/3v/d/97/3//f/97/2//a/93/3P/d/97/
+3v/d/9z/3f/d/93/3//d/97/3v/g/+D/4P/i/+P/4//o/+r/5v/n/+v/5//m/+n/7P/t
+//D/8P/w//P/9f/0//L/7//v/+//8v/z//T/8v/x//L/+P/8/wMADgAZACIAKAAsAC4A
+MAAzADYAPAA+AD4APQA7AEAASQBVAF4AaAB1AIIAkACaAKgAvADZAP0AIwFPAYIBwQEU
+AmkCywJCA7UDHgR5BNIEIwVlBZ0FrwWMBT0FxwQiBHQD2gI8AsIBdAEqAdAAgwBNACYA
+CwD8//L/5v/X/8r/wP+3/6z/pP+b/5P/jP+K/4X/fP94/3j/dP9w/27/bf9p/2f/Zv9j
+/2D/Yv9f/17/Xv9c/1f/U/9S/1L/UP9P/03/TP9J/0n/Rv9C/z//Pv87/zn/Nv80/zL/
+Lf8p/yf/JP8h/xz/G/8X/xL/EP8M/wn/Bv8A//v++f72/vD+7P7q/uf+4v7g/t3+2v7Y
+/tj+1/7X/tX+1/7Y/tr+3f7f/uD+5v7r/vH++P7//gX/D/8X/yP/Lf86/0X/U/9g/2z/
+ef+F/5L/nf+p/7X/vv/I/83/0v/Z/+D/4//n/+v/7f/w//L/8//y//D/8f/y//H/8f/x
+/+//7//u/+3/7//u/+3/7P/r/+3/7f/t/+z/7P/r/+r/6//s/+v/7P/t/+z/6v/q/+r/
+6f/q/+v/6//q/+r/6f/q/+n/5//p/+n/5v/n/+n/5//n/+b/5//m/+X/5P/m/+X/5f/k
+/+P/4//i/+H/4f/i/+T/4v/j/+D/3v/f/+H/3//f/9z/3f/c/97/3f/d/97/3f/d/93/
+3f/c/9z/3f/e/9v/3P/c/9v/2//a/9z/2//d/9z/3f/c/97/2//c/9v/2v/a/93/2v/c
+/93/3P/b/93/3//f/+D/4f/h/+P/5v/n/+X/5P/m/+b/5//p/+z/7v/v//H/8P/y//L/
+8//0//L/8P/v//H/9P/0//T/9f/z//b/+/8CAAoAFQAhACcALQAwADIANgA+AEIAQwBC
+AEIAPwBBAEgAUABgAG4AewCIAJQAoQCtAL8A2AD8ACEBTAF+AbYB/QFSAqkCFQONA/gD
+UwSqBAEFRwWHBa4FoQVqBQ0FgATNAy8DkwL8AZcBUQH7AJ4AYAA4ABYAAADz/+n/3P/O
+/8D/t/+u/6X/nP+W/4//if+D/37/ef92/3L/cf9w/23/bP9o/2X/ZP9j/2H/YP9d/1j/
+WP9Z/1b/U/9Q/07/TP9K/0n/R/9F/0T/P/8+/zz/N/8z/zP/MP8t/yz/Kv8k/x//Hv8Z
+/xX/EP8O/wv/CP8F///++v71/vH+7f7p/uf+4/7g/t3+2P7W/tP+0v7Q/s/+zv7O/s/+
+0P7Q/tP+1P7Y/tz+4f7o/u/++P7//gb/Dv8X/yD/LP84/0f/VP9j/3D/fP+J/5b/n/+p
+/7P/vf/E/8v/0//W/9v/3//g/+T/6f/s/+3/7//v/+3/7//v/+7/7//w//D/7v/v/+//
+7//w/+z/7P/u//H/7//v//D/8P/u//D/8P/v/+//8P/v//D/8v/w//D/8f/x//H/8f/y
+//H/8f/x//D/7//x//H/8f/y//L/8f/x//H/8P/v/+//7f/u/+3/8P/v/+7/7v/u/+3/
+7v/s/+v/6v/r/+z/6//q/+j/6P/q/+r/6f/o/+j/6P/o/+j/6P/o/+f/5//n/+b/5v/m
+/+f/5//m/+T/5f/m/+T/5f/n/+T/5f/m/+X/4//l/+T/5f/j/+L/4//k/+P/5f/l/+P/
+4//j/+T/4//k/+P/4//j/+X/6f/n/+f/5v/o/+v/7v/t/+z/7f/w/+7/7//y//T/9f/2
+//f/+P/4//n/+P/2//T/9P/0//f/+f/6//f/9//6////BwARABkAIwAtADMANgA4ADwA
+QQBFAEgASgBKAEgASQBQAFkAZgBzAIEAkACeAKkAtwDLAOYACAEtAVcBhQG7Af8BUAKs
+AhkDjQP7A1gErAQDBU4FjAWzBagFbwUSBYQE0AMqA40C9gGTAU8B/AChAGAAOAAYAAMA
++f/t/+D/0f/F/7r/sf+l/57/mP+S/4z/h/+B/3z/eP91/3L/b/9s/2n/Zv9l/2T/Yf9e
+/1//XP9a/1n/V/9U/1T/UP9N/0v/Sv9I/0f/RP9B/z3/O/85/zj/Nf8y/zD/Lv8o/yb/
+I/8f/xv/Gv8U/xD/Df8J/wX///79/vr+9f7u/ur+6P7j/uD+3/7b/tn+1f7S/tD+zv7M
+/sv+zP7O/s/+0P7T/tX+2f7d/uL+6f7v/vb+//4G/xH/HP8o/zL/QP9M/1n/aP91/4D/
+j/+b/6b/r/+4/8L/yv/R/9X/2v/g/+T/5v/o/+z/7//w//D/8f/u//D/7v/v/+//7//t
+/+7/7f/u/+3/7f/t/+z/6f/r/+r/7P/q/+n/6//r/+n/6v/q/+r/6v/r/+v/6v/p/+r/
+6P/o/+n/6v/p/+n/6v/q/+v/7P/p/+r/6f/r/+j/6P/q/+n/6f/n/+j/6f/n/+f/5v/l
+/+b/5v/l/+b/5f/k/+T/5P/i/+L/4f/i/+H/4v/h/+H/4//i/+L/4f/g/9//3//g/9//
+3v/f/+D/3//e/97/4P/d/93/3v/g/9//3v/e/97/3f/e/97/3f/c/93/3f/d/9z/2//c
+/9v/3P/c/9v/2//c/9z/2v/a/9v/3P/d/9v/2//Z/9r/3f/b/9v/2//b/9r/2v/Z/9n/
+2v/Z/9n/2//Z/9r/2v/b/9z/3P/d/9v/3P/b/9z/3P/c/93/3f/e/9//3P/f/+L/5f/m
+/+b/5//l/+X/5v/q/+7/7v/v/+//7//x//P/8//y//D/7//v//H/9P/0//L/8f/1//b/
++v8EAAwAEwAdACUAKQAtADEANAA7AEEAQQBBAEIAPwBCAEwAVQBhAGwAeACEAI8AmACk
+ALkA1wD3AB4BSwF+AbUBAgJWArYCKwOfAwkEaATHBB4FZgWkBb8FpQVcBe0ETgSaA/8C
+XALVAX4BNgHcAIsAUgAmAAsA/f/0/+f/2f/M/7//tf+r/6D/mf+S/43/hv+B/3z/ef92
+/3P/bv9u/27/av9m/2P/Yf9f/1v/Wv9a/1n/WP9V/1P/Uf9O/03/TP9J/0f/Rf9F/0H/
+Pv88/zn/NP8z/zH/L/8s/yv/J/8i/x3/Gv8W/xX/Ef8L/wr/B////vv++P7z/u7+7v7q
+/uX+4/7f/tz+2P7W/tP+0f7Q/s7+0P7P/s7+0f7T/tT+1v7a/uL+5/7t/vP++v4D/wv/
+Fv8g/yr/N/9F/1H/YP9t/3n/h/+T/5//qv+2/7//xv/O/9X/2//f/+X/6f/r/+7/8P/x
+//L/9P/z//P/8v/z//P/8v/y//P/8//y//L/8f/w/+//8P/w//D/8P/w//D/8v/w//H/
+8f/u//D/8P/v//D/7//v//D/8P/v/+3/7//v/+7/7//t/+7/7v/s/+3/7P/s/+3/7P/r
+/+z/6//q/+n/7P/q/+n/5//o/+n/5//n/+f/5v/l/+X/5f/m/+P/4v/j/+T/4//j/+H/
+4v/i/+L/4v/j/+P/4f/g/+H/4f/h/+H/3//f/+D/4f/i/+L/3//g/+H/4f/h/9//4P/i
+/+H/4P/f/97/4P/h/+H/4v/h/+L/4P/g/+D/4P/i/+H/4v/i/+L/4f/i/+T/4//k/+T/
+5//r/+z/6//r/+z/7v/u/+//8f/0//X/9P/1//f/+f/5//j/9f/z//P/9//5//n/+f/5
+//n/+/8CAAsAEgAaACQAKgAtADAANQA3ADoAPQA9AD8APAA5AD8ARwBPAFkAYQBrAHYA
+fwCJAJQAqADCAOQACgE5AXIBuQEUAnMC3AJUA8cDMwSXBPsEUAWZBdYF5AW7BWoF8QRK
+BKADAQNVAtMBgAEtAc4AhgBRACgAEAAEAPb/6v/e/87/w/+7/6z/pf+f/5f/j/+K/4T/
+gP98/3v/eP90/3D/bf9q/2r/Zv9j/2H/YP9e/17/W/9Y/1b/Vf9S/0//Tf9O/0v/SP9G
+/0P/QP8+/zz/Of82/zX/MP8v/yv/KP8k/yD/Hv8a/xf/Fv8R/w3/CP8E//7+/f74/vT+
+7/7s/un+5v7j/t/+2/7Y/tf+1f7U/tb+1f7T/tT+0/7U/tn+3v7h/uX+7P7x/vj+//4I
+/xD/GP8i/y7/Ov9H/1P/Yf9t/3j/g/+Q/5z/p/+y/7z/xP/L/9L/2P/b/97/4f/k/+f/
+7P/s/+3/8P/u/+3/7v/u/+v/6v/s/+3/7P/t/+z/6//r/+v/6//u/+//7f/v/+//7f/r
+/+z/7f/u/+7/8P/u/+7/7f/t/+z/7f/u/+7/7P/t/+3/7v/u/+v/6//s/+3/7P/s/+7/
+7//u/+v/7P/q/+r/6v/o/+f/6f/q/+r/6f/o/+f/6f/n/+j/5//n/+f/5//m/+b/5f/m
+/+X/5f/k/+b/5//n/+T/4//i/+X/5//l/+X/5v/n/+X/5f/l/+b/5f/n/+f/5P/j/+T/
+5v/m/+b/5v/k/+T/5P/k/+T/5P/l/+b/5//l/+T/4//k/+X/4//j/+b/5P/i/+D/4f/j
+/+H/4f/h/+H/4v/h/+H/4f/i/+L/4v/k/+b/5f/m/+j/6v/p/+n/6f/p/+v/7f/v//D/
+8f/y//L/8P/y//T/9P/x//H/8P/w//X/9//2//X/9v/3//3/BAANABUAHgAlACwAMQAv
+ADIAOQA8AD4APQA9ADoAPQBFAE8AWwBmAHIAgACKAJUAogC0AM8A8AASATkBagGjAe8B
+RAKcAgYDdgPfAzcEhwTeBCoFaAWSBY4FWgUABX0E2QNEA64CFwKyAWgBDwGuAG4ARQAe
+AAYA+//u/+H/1f/J/7v/sf+o/6H/m/+U/4r/hv+B/3z/ef94/3T/cv9x/2//bP9p/2f/
+Y/9j/2H/Xv9d/1//XP9a/1b/Vf9U/0//Tv9L/0n/Sv9H/0P/QP8+/zr/Nv80/zH/Lv8v
+/yz/KP8k/yL/G/8Z/xb/Ev8O/wz/B/8C//7++v7z/vH+7/7q/uj+5/7i/t7+3P7a/tf+
+1v7W/tX+1f7Z/tr+2v7b/t/+4v7o/u/+9f78/gb/Dv8V/x//Kf81/0H/T/9d/2r/d/+I
+/5P/nv+q/7T/vv/I/87/1v/d/+L/4//o/+v/7P/t//D/8v/z//f/9v/2//P/8//z//P/
+8f/y//P/8v/x//D/7//x//D/7//x//L/8f/v//D/8P/w/+//7v/w//H/7v/v//H/8v/v
+//D/7//v/+3/7v/u/+//8P/w/+//7//u/+3/6v/s/+z/7P/t/+3/7v/t/+v/6//r/+z/
+6v/q/+v/6//p/+r/6f/o/+f/6P/p/+n/6f/p/+f/6P/o/+f/5v/n/+b/6P/n/+j/6f/p
+/+j/6P/m/+b/5//o/+n/6P/n/+b/5f/n/+f/5v/k/+b/5v/n/+b/6P/m/+b/5f/l/+X/
+5v/n/+j/5v/l/+X/5//m/+b/5v/n/+f/5v/m/+X/4//l/+X/5v/l/+X/5v/n/+b/5P/k
+/+T/5P/k/+b/5//m/+T/5P/n/+b/5f/l/+X/5P/l/+b/5f/l/+X/5f/l/+T/5f/m/+X/
+5v/l/+T/5f/l/+b/5f/l/+X/5v/n/+b/4//l/+T/5f/j/+P/5P/l/+b/6f/o/+j/6P/p
+/+z/7P/s/+7/7f/u/+3/7P/r/+r/6//u/+3/7//x//T/8//0//H/8f/x//P/9//6//r/
++P/3//z/AAAGABAAGgAlACoAMAA2ADcAPgBGAEsAUQBTAFQAVgBaAGQAbQB5AIgAlgCh
+AKoAtADDANUA6QAHASUBSgF2AasB6gE7ApYC+wJhA8oDKAR5BM8EFQVIBXgFlAV8BSgF
+rgQIBGADwQIpAr0BbgEZAb4AfgBNACQABwD6//D/5P/V/8j/vv+z/6r/of+Z/5P/i/+E
+/4D/fP95/3b/cv9w/23/av9n/2X/Y/9i/2D/X/9d/1r/Wv9a/1X/Uv9Q/0//Tf9L/0j/
+Rv9F/w==
+         </WaveFormData>
+      </LeadData>
+   </Waveform>
+   <PharmaData>
+      <PharmaRRinterval>718</PharmaRRinterval>
+      <PharmaPPinterval>722</PharmaPPinterval>
+   </PharmaData>
+</RestingECG>
