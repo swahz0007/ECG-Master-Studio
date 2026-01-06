@@ -1,29 +1,29 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0000843256</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>21</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>10-09-1997</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>MALE</Gender>
       <Race>UNKNOWN</Race>
       <WeightKG>0</WeightKG>
-      <PatientLastName>苏聪雄</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC80</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>16</Location>
-      <LocationName>心电检查3室</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>心血管内科门诊</RoomID>
       <AcquisitionTime>17:33:04</AcquisitionTime>
       <AcquisitionDate>06-04-2019</AcquisitionDate>
@@ -33,27 +33,27 @@
       <UserDefined>3071/5072</UserDefined>
       <EditTime>17:52:17</EditTime>
       <EditDate>06-04-2019</EditDate>
-      <OverreaderID>4277</OverreaderID>
+      <OverreaderID>0000</OverreaderID>
       <FellowID>8918</FellowID>
-      <EditorID>4277</EditorID>
+      <EditorID>0000</EditorID>
       <TestReason>1:房性心动过速 RFCA后 2:心肌病</TestReason>
-      <OrderingMDLastName>文伟明</OrderingMDLastName>
-      <OverreaderLastName>张</OverreaderLastName>
-      <OverreaderFirstName>小华</OverreaderFirstName>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
       <FellowLastName>罗</FellowLastName>
       <FellowFirstName>卿泉</FellowFirstName>
-      <EditorLastName>张</EditorLastName>
-      <EditorFirstName>小华</EditorFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>2</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>22369761_4</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>002576</OrderingMDHISID>
-      <HISOrderingMDLastName>文伟明</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>04:27:00</OrderTime>
       <AdmitDiagnosis>入院诊断</AdmitDiagnosis>
-      <HISLocation>心血管内科门诊</HISLocation>
+      <HISLocation>Department</HISLocation>
       <comments>注解</comments>
       <HISDisposition>OUTPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>

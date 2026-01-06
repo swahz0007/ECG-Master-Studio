@@ -1,30 +1,30 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0009719643</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>31</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>06-08-1993</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>FEMALE</Gender>
       <Race>UNKNOWN</Race>
       <HeightCM>0</HeightCM>
       <WeightKG>0</WeightKG>
-      <PatientLastName>黄桂蓉</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC P</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>61</Location>
-      <LocationName>产科</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>产科病区加03床</RoomID>
       <AcquisitionTime>21:41:52</AcquisitionTime>
       <AcquisitionDate>09-12-2024</AcquisitionDate>
@@ -34,23 +34,23 @@
       <UserDefined>1250/1250</UserDefined>
       <EditTime>21:52:40</EditTime>
       <EditDate>09-12-2024</EditDate>
-      <OverreaderID>3542</OverreaderID>
-      <EditorID>3542</EditorID>
+      <OverreaderID>0000</OverreaderID>
+      <EditorID>0000</EditorID>
       <TestReason>1.胎心监护异常</TestReason>
-      <OrderingMDLastName>夏秀红</OrderingMDLastName>
-      <OverreaderLastName>邓</OverreaderLastName>
-      <OverreaderFirstName>维丽</OverreaderFirstName>
-      <EditorLastName>邓</EditorLastName>
-      <EditorFirstName>维丽</EditorFirstName>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>50608904_28</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>107795</OrderingMDHISID>
-      <HISOrderingMDLastName>夏秀红</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>21:15:18</OrderTime>
-      <HISLocation>产科病区</HISLocation>
+      <HISLocation>Department</HISLocation>
       <bed>加03床</bed>
       <HISDisposition>INPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>

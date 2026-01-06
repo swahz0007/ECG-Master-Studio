@@ -1,28 +1,28 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0001883892</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>50</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>12-18-1970</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>FEMALE</Gender>
       <Race>UNKNOWN</Race>
-      <PatientLastName>杨慧萍</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC2K</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>4</Location>
-      <LocationName>心电检查1室</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>胃肠腺体外科门诊</RoomID>
       <AcquisitionTime>15:27:50</AcquisitionTime>
       <AcquisitionDate>01-13-2021</AcquisitionDate>
@@ -32,27 +32,27 @@
       <UserDefined>1801/2977</UserDefined>
       <EditTime>15:33:43</EditTime>
       <EditDate>01-13-2021</EditDate>
-      <OverreaderID>3814</OverreaderID>
+      <OverreaderID>0000</OverreaderID>
       <FellowID>1908</FellowID>
-      <EditorID>3814</EditorID>
+      <EditorID>0000</EditorID>
       <TestReason>1.乳腺癌术后</TestReason>
-      <OrderingMDLastName>苏卡</OrderingMDLastName>
-      <OverreaderLastName>龙</OverreaderLastName>
-      <OverreaderFirstName>兴江</OverreaderFirstName>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
       <FellowLastName>刘</FellowLastName>
       <FellowFirstName>人宁</FellowFirstName>
-      <EditorLastName>龙</EditorLastName>
-      <EditorFirstName>兴江</EditorFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>2</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>37024523_8</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>003905</OrderingMDHISID>
-      <HISOrderingMDLastName>苏卡</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>14:55:31</OrderTime>
       <AdmitDiagnosis>入院诊断</AdmitDiagnosis>
-      <HISLocation>胃肠腺体外科门诊</HISLocation>
+      <HISLocation>Department</HISLocation>
       <comments>注解</comments>
       <HISDisposition>OUTPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>

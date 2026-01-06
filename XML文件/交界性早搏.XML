@@ -1,30 +1,30 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0000424292</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>56</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>08-28-1965</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>MALE</Gender>
       <Race>UNKNOWN</Race>
       <HeightCM>0</HeightCM>
       <WeightKG>0</WeightKG>
-      <PatientLastName>彭朝强</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC P</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>55</Location>
-      <LocationName>结直肠肛门外科</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>结直肠肛门外科13床</RoomID>
       <AcquisitionTime>19:15:16</AcquisitionTime>
       <AcquisitionDate>09-04-2021</AcquisitionDate>
@@ -34,23 +34,23 @@
       <UserDefined>1298/1825</UserDefined>
       <EditTime>19:19:08</EditTime>
       <EditDate>09-04-2021</EditDate>
-      <OverreaderID>4297</OverreaderID>
-      <EditorID>4297</EditorID>
+      <OverreaderID>0000</OverreaderID>
+      <EditorID>0000</EditorID>
       <TestReason>1.乙状结肠恶性肿瘤,2.乙状结肠恶性肿瘤</TestReason>
-      <OrderingMDLastName>林明霖</OrderingMDLastName>
-      <OverreaderLastName>钟</OverreaderLastName>
-      <OverreaderFirstName>元利</OverreaderFirstName>
-      <EditorLastName>钟</EditorLastName>
-      <EditorFirstName>元利</EditorFirstName>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>39201452_24</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>004430</OrderingMDHISID>
-      <HISOrderingMDLastName>林明霖</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>19:03:58</OrderTime>
-      <HISLocation>结直肠肛门外科</HISLocation>
+      <HISLocation>Department</HISLocation>
       <bed>13床</bed>
       <HISDisposition>INPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>

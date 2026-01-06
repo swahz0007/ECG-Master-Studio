@@ -1,29 +1,29 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0009848594</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>19</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>05-19-2004</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>FEMALE</Gender>
       <Race>UNKNOWN</Race>
       <WeightKG>0</WeightKG>
-      <PatientLastName>杨乐妍</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC80</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>2009</Location>
-      <LocationName>急诊心电图检查间</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>急诊内科</RoomID>
       <AcquisitionTime>16:39:48</AcquisitionTime>
       <AcquisitionDate>01-01-2024</AcquisitionDate>
@@ -33,23 +33,23 @@
       <UserDefined>1225/2025</UserDefined>
       <EditTime>17:22:10</EditTime>
       <EditDate>01-01-2024</EditDate>
-      <OverreaderID>3814</OverreaderID>
-      <EditorID>3814</EditorID>
+      <OverreaderID>0000</OverreaderID>
+      <EditorID>0000</EditorID>
       <TestReason>1.发热,2.急性上呼吸道感染</TestReason>
-      <OrderingMDLastName>黄周</OrderingMDLastName>
-      <OverreaderLastName>龙</OverreaderLastName>
-      <OverreaderFirstName>兴江</OverreaderFirstName>
-      <EditorLastName>龙</EditorLastName>
-      <EditorFirstName>兴江</EditorFirstName>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>2</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>48032767_11</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>004304</OrderingMDHISID>
-      <HISOrderingMDLastName>黄周</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>17:02:49</OrderTime>
-      <HISLocation>急诊内科</HISLocation>
+      <HISLocation>Department</HISLocation>
       <HISDisposition>EMER</HISDisposition>
       <AdmitSource>EO</AdmitSource>
       <DischargeDisposition>UNK</DischargeDisposition>

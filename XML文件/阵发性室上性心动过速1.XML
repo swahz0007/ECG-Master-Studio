@@ -1,30 +1,30 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0005822072L</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>43</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>05-21-1980</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>FEMALE</Gender>
       <Race>UNKNOWN</Race>
       <HeightCM>0</HeightCM>
       <WeightKG>0</WeightKG>
-      <PatientLastName>农慧</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC P</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>1</Location>
-      <LocationName>出诊传图</LocationName>
+      <LocationName>Department</LocationName>
       <AcquisitionTime>17:33:21</AcquisitionTime>
       <AcquisitionDate>01-03-2024</AcquisitionDate>
       <CartNumber>1</CartNumber>
@@ -33,12 +33,12 @@
       <UserDefined>766/1063</UserDefined>
       <EditTime>18:35:36</EditTime>
       <EditDate>01-03-2024</EditDate>
-      <OverreaderID>4296</OverreaderID>
-      <EditorID>4296</EditorID>
-      <OverreaderLastName>李</OverreaderLastName>
-      <OverreaderFirstName>昭蓉</OverreaderFirstName>
-      <EditorLastName>李</EditorLastName>
-      <EditorFirstName>昭蓉</EditorFirstName>
+      <OverreaderID>0000</OverreaderID>
+      <EditorID>0000</EditorID>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>
    </TestDemographics>
    <RestingECGMeasurements>

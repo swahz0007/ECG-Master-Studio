@@ -1,30 +1,30 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0005753209</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>59</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>12-01-1960</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>MALE</Gender>
       <Race>UNKNOWN</Race>
       <HeightCM>0</HeightCM>
       <WeightKG>0</WeightKG>
-      <PatientLastName>李世钊</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC P</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>41</Location>
-      <LocationName>肝胆外二病区</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>肝胆外科二病区18床</RoomID>
       <AcquisitionTime>17:18:09</AcquisitionTime>
       <AcquisitionDate>12-28-2019</AcquisitionDate>
@@ -34,26 +34,26 @@
       <UserDefined>0/0</UserDefined>
       <EditTime>17:35:04</EditTime>
       <EditDate>12-28-2019</EditDate>
-      <OverreaderID>7891</OverreaderID>
+      <OverreaderID>0000</OverreaderID>
       <FellowID>1908</FellowID>
-      <EditorID>7891</EditorID>
-      <OrderingMDLastName>陆世鎏</OrderingMDLastName>
-      <OverreaderLastName>罗</OverreaderLastName>
-      <OverreaderFirstName>卿泉</OverreaderFirstName>
+      <EditorID>0000</EditorID>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
       <FellowLastName>刘</FellowLastName>
       <FellowFirstName>人宁</FellowFirstName>
-      <EditorLastName>罗</EditorLastName>
-      <EditorFirstName>卿泉</EditorFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>23461224_3822</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>107846</OrderingMDHISID>
-      <HISOrderingMDLastName>陆世鎏</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>17:23:00</OrderTime>
       <AdmitDiagnosis>入院诊断</AdmitDiagnosis>
-      <HISLocation>肝胆外科二病区</HISLocation>
+      <HISLocation>Department</HISLocation>
       <bed>18床</bed>
       <comments>注解</comments>
       <HISDisposition>INPAT</HISDisposition>

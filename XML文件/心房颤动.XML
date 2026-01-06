@@ -1,30 +1,30 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0008900912</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>63</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>06-10-1958</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>MALE</Gender>
       <Race>UNKNOWN</Race>
       <HeightCM>0</HeightCM>
       <WeightKG>0</WeightKG>
-      <PatientLastName>陈考忠</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC P</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>49</Location>
-      <LocationName>心脏外科病区</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>心脏外科病区25床</RoomID>
       <AcquisitionTime>10:08:57</AcquisitionTime>
       <AcquisitionDate>12-20-2021</AcquisitionDate>
@@ -34,26 +34,26 @@
       <UserDefined>2182/2182</UserDefined>
       <EditTime>10:24:17</EditTime>
       <EditDate>12-20-2021</EditDate>
-      <OverreaderID>7891</OverreaderID>
+      <OverreaderID>0000</OverreaderID>
       <FellowID>15243</FellowID>
-      <EditorID>7891</EditorID>
+      <EditorID>0000</EditorID>
       <TestReason>1.二尖瓣狭窄(重度)</TestReason>
-      <OrderingMDLastName>蔡雄伟</OrderingMDLastName>
-      <OverreaderLastName>罗</OverreaderLastName>
-      <OverreaderFirstName>卿泉</OverreaderFirstName>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
       <FellowLastName>农</FellowLastName>
       <FellowFirstName>建芳</FellowFirstName>
-      <EditorLastName>罗</EditorLastName>
-      <EditorFirstName>卿泉</EditorFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>40209583_39</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>107849</OrderingMDHISID>
-      <HISOrderingMDLastName>蔡雄伟</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>22:57:00</OrderTime>
-      <HISLocation>心脏外科病区</HISLocation>
+      <HISLocation>Department</HISLocation>
       <bed>25床</bed>
       <HISDisposition>INPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>

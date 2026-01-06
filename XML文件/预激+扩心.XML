@@ -1,28 +1,28 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0007906494</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>16</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>09-24-2008</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>MALE</Gender>
       <Race>UNKNOWN</Race>
-      <PatientLastName>廖秋鑫</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC2K</AcquisitionDevice>
       <Status>FELLOW</Status>
       <EditListStatus>Fellow Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>4</Location>
-      <LocationName>心电检查1室</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>儿科门诊</RoomID>
       <AcquisitionTime>10:14:59</AcquisitionTime>
       <AcquisitionDate>07-02-2025</AcquisitionDate>
@@ -33,22 +33,22 @@
       <EditTime>10:36:28</EditTime>
       <EditDate>07-02-2025</EditDate>
       <FellowID>12313</FellowID>
-      <EditorID>12313</EditorID>
+      <EditorID>0000</EditorID>
       <TestReason>1.扩张型心肌病,2.心内膜弹力纤维增生症,3.预激综合征,4.心功能Ⅱ级</TestReason>
-      <OrderingMDLastName>庞玉生</OrderingMDLastName>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
       <FellowLastName>覃</FellowLastName>
       <FellowFirstName>妙</FellowFirstName>
-      <EditorLastName>覃</EditorLastName>
-      <EditorFirstName>妙</EditorFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>0</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>53489944_3</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>003243</OrderingMDHISID>
-      <HISOrderingMDLastName>庞玉生</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>08:37:48</OrderTime>
-      <HISLocation>儿科门诊</HISLocation>
+      <HISLocation>Department</HISLocation>
       <HISDisposition>OUTPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>
       <DischargeDisposition>UNK</DischargeDisposition>

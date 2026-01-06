@@ -1,30 +1,30 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0010228432</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>11</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>10-23-2012</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>MALE</Gender>
       <Race>UNKNOWN</Race>
       <HeightCM>0</HeightCM>
       <WeightKG>0</WeightKG>
-      <PatientLastName>林广世</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC P</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>51</Location>
-      <LocationName>创伤骨手外科</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>创伤骨科手外科14床</RoomID>
       <AcquisitionTime>10:35:17</AcquisitionTime>
       <AcquisitionDate>01-01-2024</AcquisitionDate>
@@ -34,23 +34,23 @@
       <UserDefined>2255/3212</UserDefined>
       <EditTime>11:07:19</EditTime>
       <EditDate>01-01-2024</EditDate>
-      <OverreaderID>3814</OverreaderID>
-      <EditorID>3814</EditorID>
+      <OverreaderID>0000</OverreaderID>
+      <EditorID>0000</EditorID>
       <TestReason>1.开放性骨折(左前臂),2.桡骨骨折(左侧),3.尺骨骨折(左侧),4.开放性骨折</TestReason>
-      <OrderingMDLastName>张近</OrderingMDLastName>
-      <OverreaderLastName>龙</OverreaderLastName>
-      <OverreaderFirstName>兴江</OverreaderFirstName>
-      <EditorLastName>龙</EditorLastName>
-      <EditorFirstName>兴江</EditorFirstName>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>48021551_36</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>004265</OrderingMDHISID>
-      <HISOrderingMDLastName>张近</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>10:21:40</OrderTime>
-      <HISLocation>创伤骨科手外科</HISLocation>
+      <HISLocation>Department</HISLocation>
       <bed>14床</bed>
       <HISDisposition>INPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>

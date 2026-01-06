@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0010015494</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>0</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
       <Race>UNKNOWN</Race>
@@ -15,13 +15,13 @@
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC P</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>1</Location>
-      <LocationName>出诊传图</LocationName>
+      <LocationName>Department</LocationName>
       <AcquisitionTime>16:02:45</AcquisitionTime>
       <AcquisitionDate>08-22-2023</AcquisitionDate>
       <CartNumber>1</CartNumber>
@@ -30,12 +30,12 @@
       <UserDefined>1127/1903</UserDefined>
       <EditTime>18:10:14</EditTime>
       <EditDate>08-22-2023</EditDate>
-      <OverreaderID>4189</OverreaderID>
-      <EditorID>4189</EditorID>
-      <OverreaderLastName>李</OverreaderLastName>
-      <OverreaderFirstName>烁</OverreaderFirstName>
-      <EditorLastName>李</EditorLastName>
-      <EditorFirstName>烁</EditorFirstName>
+      <OverreaderID>0000</OverreaderID>
+      <EditorID>0000</EditorID>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>
    </TestDemographics>
    <RestingECGMeasurements>

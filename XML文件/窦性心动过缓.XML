@@ -1,30 +1,30 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0010219406</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>57</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>08-20-1966</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>MALE</Gender>
       <Race>UNKNOWN</Race>
       <HeightCM>0</HeightCM>
       <WeightKG>0</WeightKG>
-      <PatientLastName>付立峰</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC P</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>38</Location>
-      <LocationName>神内二病区</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>神经内科二病区12床</RoomID>
       <AcquisitionTime>10:24:38</AcquisitionTime>
       <AcquisitionDate>01-01-2024</AcquisitionDate>
@@ -34,22 +34,22 @@
       <UserDefined>2211/3172</UserDefined>
       <EditTime>10:26:03</EditTime>
       <EditDate>01-01-2024</EditDate>
-      <OverreaderID>3814</OverreaderID>
-      <EditorID>3814</EditorID>
-      <OrderingMDLastName>李劲频</OrderingMDLastName>
-      <OverreaderLastName>龙</OverreaderLastName>
-      <OverreaderFirstName>兴江</OverreaderFirstName>
-      <EditorLastName>龙</EditorLastName>
-      <EditorFirstName>兴江</EditorFirstName>
+      <OverreaderID>0000</OverreaderID>
+      <EditorID>0000</EditorID>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>48018718_35</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>000834</OrderingMDHISID>
-      <HISOrderingMDLastName>李劲频</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>17:18:07</OrderTime>
-      <HISLocation>神经内科二病区</HISLocation>
+      <HISLocation>Department</HISLocation>
       <bed>12床</bed>
       <HISDisposition>INPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>

@@ -1,30 +1,30 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0008039654</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>75</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>06-15-1945</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>MALE</Gender>
       <Race>UNKNOWN</Race>
       <HeightCM>0</HeightCM>
       <WeightKG>0</WeightKG>
-      <PatientLastName>陈治虎</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC P</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>81</Location>
-      <LocationName>消化内科二病</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>消化内镜病区33床</RoomID>
       <AcquisitionTime>20:29:05</AcquisitionTime>
       <AcquisitionDate>07-16-2020</AcquisitionDate>
@@ -34,23 +34,23 @@
       <UserDefined>1298/2977</UserDefined>
       <EditTime>20:36:31</EditTime>
       <EditDate>07-16-2020</EditDate>
-      <OverreaderID>3542</OverreaderID>
-      <EditorID>3542</EditorID>
+      <OverreaderID>0000</OverreaderID>
+      <EditorID>0000</EditorID>
       <TestReason>1.梗阻性黄疸</TestReason>
-      <OrderingMDLastName>邓甘露</OrderingMDLastName>
-      <OverreaderLastName>邓</OverreaderLastName>
-      <OverreaderFirstName>维丽</OverreaderFirstName>
-      <EditorLastName>邓</EditorLastName>
-      <EditorFirstName>维丽</EditorFirstName>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>35579037_45</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>004405</OrderingMDHISID>
-      <HISOrderingMDLastName>邓甘露</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>17:42:46</OrderTime>
-      <HISLocation>消化内镜病区</HISLocation>
+      <HISLocation>Department</HISLocation>
       <bed>33床</bed>
       <HISDisposition>INPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>

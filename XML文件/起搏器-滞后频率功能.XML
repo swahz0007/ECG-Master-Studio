@@ -1,28 +1,28 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0004345753</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>71</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>10-15-1953</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>FEMALE</Gender>
       <Race>UNKNOWN</Race>
-      <PatientLastName>潘金荣</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC2K</AcquisitionDevice>
       <Status>FELLOW</Status>
       <EditListStatus>Fellow Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>15</Location>
-      <LocationName>心电检查2室</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>心血管内科门诊</RoomID>
       <AcquisitionTime>09:46:34</AcquisitionTime>
       <AcquisitionDate>05-28-2025</AcquisitionDate>
@@ -33,22 +33,22 @@
       <EditTime>09:53:45</EditTime>
       <EditDate>05-28-2025</EditDate>
       <FellowID>7898</FellowID>
-      <EditorID>7898</EditorID>
+      <EditorID>0000</EditorID>
       <TestReason>1.高血压病,2.冠状动脉粥样硬化性心脏病,3.病窦综合征,4.起搏器安装术后调整,5.高脂血症</TestReason>
-      <OrderingMDLastName>巫相宏</OrderingMDLastName>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
       <FellowLastName>黎</FellowLastName>
       <FellowFirstName>珊珊</FellowFirstName>
-      <EditorLastName>黎</EditorLastName>
-      <EditorFirstName>珊珊</EditorFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>0</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>53261421_10</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>002632</OrderingMDHISID>
-      <HISOrderingMDLastName>巫相宏</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>08:17:41</OrderTime>
-      <HISLocation>心血管内科门诊</HISLocation>
+      <HISLocation>Department</HISLocation>
       <HISDisposition>OUTPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>
       <DischargeDisposition>UNK</DischargeDisposition>

@@ -1,30 +1,30 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0005443695</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>54</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>05-13-1964</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>MALE</Gender>
       <Race>UNKNOWN</Race>
       <HeightCM>0</HeightCM>
       <WeightKG>0</WeightKG>
-      <PatientLastName>赵之彪</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC P</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>1</Location>
-      <LocationName>出诊传图</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>神经外科一病区41床</RoomID>
       <AcquisitionTime>13:21:49</AcquisitionTime>
       <AcquisitionDate>04-14-2019</AcquisitionDate>
@@ -33,23 +33,23 @@
       <AnalysisSoftwareVersion>243</AnalysisSoftwareVersion>
       <EditTime>18:38:06</EditTime>
       <EditDate>04-14-2019</EditDate>
-      <OverreaderID>2868</OverreaderID>
-      <EditorID>2868</EditorID>
-      <OrderingMDLastName>王圣泳</OrderingMDLastName>
-      <OverreaderLastName>李</OverreaderLastName>
-      <OverreaderFirstName>海霄</OverreaderFirstName>
-      <EditorLastName>李</EditorLastName>
-      <EditorFirstName>海霄</EditorFirstName>
+      <OverreaderID>0000</OverreaderID>
+      <EditorID>0000</EditorID>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>21574656_1587</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>004287</OrderingMDHISID>
-      <HISOrderingMDLastName>王圣泳</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>12:57:00</OrderTime>
       <AdmitDiagnosis>入院诊断</AdmitDiagnosis>
-      <HISLocation>神经外科一病区</HISLocation>
+      <HISLocation>Department</HISLocation>
       <bed>41床</bed>
       <comments>注解</comments>
       <HISDisposition>INPAT</HISDisposition>

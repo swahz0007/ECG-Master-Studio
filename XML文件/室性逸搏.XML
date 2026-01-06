@@ -1,29 +1,29 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0005590977</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>67</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>11-11-1951</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>FEMALE</Gender>
       <Race>UNKNOWN</Race>
       <WeightKG>0</WeightKG>
-      <PatientLastName>王见英</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC80</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>6</Location>
-      <LocationName>心电检查4室</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>消化内科门诊</RoomID>
       <AcquisitionTime>18:28:37</AcquisitionTime>
       <AcquisitionDate>06-17-2019</AcquisitionDate>
@@ -33,24 +33,24 @@
       <UserDefined>2075/4086</UserDefined>
       <EditTime>18:35:25</EditTime>
       <EditDate>06-17-2019</EditDate>
-      <OverreaderID>4296</OverreaderID>
-      <EditorID>4296</EditorID>
+      <OverreaderID>0000</OverreaderID>
+      <EditorID>0000</EditorID>
       <TestReason>1:消化道出血 ?</TestReason>
-      <OrderingMDLastName>陶霖</OrderingMDLastName>
-      <OverreaderLastName>李</OverreaderLastName>
-      <OverreaderFirstName>昭蓉</OverreaderFirstName>
-      <EditorLastName>李</EditorLastName>
-      <EditorFirstName>昭蓉</EditorFirstName>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>2</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>22466748_2</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>003280</OrderingMDHISID>
-      <HISOrderingMDLastName>陶霖</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>17:55:00</OrderTime>
       <AdmitDiagnosis>入院诊断</AdmitDiagnosis>
-      <HISLocation>消化内科门诊</HISLocation>
+      <HISLocation>Department</HISLocation>
       <comments>注解</comments>
       <HISDisposition>OUTPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>

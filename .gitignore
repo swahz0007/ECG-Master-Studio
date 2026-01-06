@@ -5,6 +5,4 @@ dist/
 .env
 .vite/
 compress_gifs.py
-XML文件/
 参考代码/
-desktop-build/

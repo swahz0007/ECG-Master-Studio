@@ -1,30 +1,30 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RestingECG SYSTEM "restecg.dtd">
 <RestingECG>
    <MuseInfo>
       <MuseVersion>9.0.9.18167</MuseVersion>
    </MuseInfo>
    <PatientDemographics>
-      <PatientID>0000033721</PatientID>
+      <PatientID>00000000</PatientID>
       <PatientAge>75</PatientAge>
       <AgeUnits>YEARS</AgeUnits>
-      <DateofBirth>12-03-1945</DateofBirth>
+      <DateofBirth>01-01-1900</DateofBirth>
       <Gender>MALE</Gender>
       <Race>UNKNOWN</Race>
       <HeightCM>0</HeightCM>
       <WeightKG>0</WeightKG>
-      <PatientLastName>郭永运</PatientLastName>
+      <PatientLastName>Anonymous</PatientLastName>
    </PatientDemographics>
    <TestDemographics>
       <DataType>RESTING</DataType>
       <Site>1</Site>
-      <SiteName>广西医科大学第一附属医院</SiteName>
+      <SiteName>Hospital Name</SiteName>
       <AcquisitionDevice>MAC P</AcquisitionDevice>
       <Status>CONFIRMED</Status>
       <EditListStatus>Confirmed</EditListStatus>
       <Priority>NORMAL</Priority>
       <Location>87</Location>
-      <LocationName>老年综合病区</LocationName>
+      <LocationName>Department</LocationName>
       <RoomID>老年病学综合病区9楼05床</RoomID>
       <AcquisitionTime>09:37:22</AcquisitionTime>
       <AcquisitionDate>10-07-2021</AcquisitionDate>
@@ -34,22 +34,22 @@
       <UserDefined>859/1230</UserDefined>
       <EditTime>08:34:19</EditTime>
       <EditDate>10-08-2021</EditDate>
-      <OverreaderID>14091</OverreaderID>
-      <EditorID>14091</EditorID>
-      <OrderingMDLastName>阮翔</OrderingMDLastName>
-      <OverreaderLastName>覃</OverreaderLastName>
-      <OverreaderFirstName>青华</OverreaderFirstName>
-      <EditorLastName>覃</EditorLastName>
-      <EditorFirstName>青华</EditorFirstName>
+      <OverreaderID>0000</OverreaderID>
+      <EditorID>0000</EditorID>
+      <OrderingMDLastName>Doctor</OrderingMDLastName>
+      <OverreaderLastName>Doctor</OverreaderLastName>
+      <OverreaderFirstName>Name</OverreaderFirstName>
+      <EditorLastName>Doctor</EditorLastName>
+      <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>
    </TestDemographics>
    <Order>
-      <RequisitionNumber>39469894_147</RequisitionNumber>
+      <RequisitionNumber>00000000</RequisitionNumber>
       <HISTestType>310701001d</HISTestType>
-      <OrderingMDHISID>003513</OrderingMDHISID>
-      <HISOrderingMDLastName>阮翔</HISOrderingMDLastName>
+      <OrderingMDHISID>0000</OrderingMDHISID>
+      <HISOrderingMDLastName>Doctor</HISOrderingMDLastName>
       <OrderTime>09:25:49</OrderTime>
-      <HISLocation>老年病学综合病区9楼</HISLocation>
+      <HISLocation>Department</HISLocation>
       <bed>05床</bed>
       <HISDisposition>INPAT</HISDisposition>
       <AdmitSource>EO</AdmitSource>
