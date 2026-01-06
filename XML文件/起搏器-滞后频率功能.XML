@@ -23,7 +23,7 @@
       <Priority>NORMAL</Priority>
       <Location>15</Location>
       <LocationName>Department</LocationName>
-      <RoomID>心血管内科门诊</RoomID>
+      <RoomID>ECG-Lab</RoomID>
       <AcquisitionTime>09:46:34</AcquisitionTime>
       <AcquisitionDate>05-28-2025</AcquisitionDate>
       <CartNumber>1</CartNumber>
@@ -36,8 +36,8 @@
       <EditorID>0000</EditorID>
       <TestReason>1.高血压病,2.冠状动脉粥样硬化性心脏病,3.病窦综合征,4.起搏器安装术后调整,5.高脂血症</TestReason>
       <OrderingMDLastName>Doctor</OrderingMDLastName>
-      <FellowLastName>黎</FellowLastName>
-      <FellowFirstName>珊珊</FellowFirstName>
+      <FellowLastName>Doctor</FellowLastName>
+      <FellowFirstName>ECG</FellowFirstName>
       <EditorLastName>Doctor</EditorLastName>
       <EditorFirstName>Name</EditorFirstName>
       <HISStatus>0</HISStatus>

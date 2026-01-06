@@ -25,7 +25,7 @@
       <Priority>NORMAL</Priority>
       <Location>41</Location>
       <LocationName>Department</LocationName>
-      <RoomID>肝胆外科二病区18床</RoomID>
+      <RoomID>ECG-Lab</RoomID>
       <AcquisitionTime>17:18:09</AcquisitionTime>
       <AcquisitionDate>12-28-2019</AcquisitionDate>
       <CartNumber>1</CartNumber>
@@ -40,8 +40,8 @@
       <OrderingMDLastName>Doctor</OrderingMDLastName>
       <OverreaderLastName>Doctor</OverreaderLastName>
       <OverreaderFirstName>Name</OverreaderFirstName>
-      <FellowLastName>刘</FellowLastName>
-      <FellowFirstName>人宁</FellowFirstName>
+      <FellowLastName>Doctor</FellowLastName>
+      <FellowFirstName>ECG</FellowFirstName>
       <EditorLastName>Doctor</EditorLastName>
       <EditorFirstName>Name</EditorFirstName>
       <HISStatus>255</HISStatus>

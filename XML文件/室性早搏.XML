@@ -23,7 +23,7 @@
       <Priority>NORMAL</Priority>
       <Location>6</Location>
       <LocationName>Department</LocationName>
-      <RoomID>心血管内科门诊</RoomID>
+      <RoomID>ECG-Lab</RoomID>
       <AcquisitionTime>09:12:02</AcquisitionTime>
       <AcquisitionDate>01-02-2024</AcquisitionDate>
       <CartNumber>6</CartNumber>
@@ -39,8 +39,8 @@
       <OrderingMDLastName>Doctor</OrderingMDLastName>
       <OverreaderLastName>Doctor</OverreaderLastName>
       <OverreaderFirstName>Name</OverreaderFirstName>
-      <FellowLastName>黎</FellowLastName>
-      <FellowFirstName>珊珊</FellowFirstName>
+      <FellowLastName>Doctor</FellowLastName>
+      <FellowFirstName>ECG</FellowFirstName>
       <EditorLastName>Doctor</EditorLastName>
       <EditorFirstName>Name</EditorFirstName>
       <HISStatus>2</HISStatus>

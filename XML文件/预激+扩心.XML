@@ -23,7 +23,7 @@
       <Priority>NORMAL</Priority>
       <Location>4</Location>
       <LocationName>Department</LocationName>
-      <RoomID>儿科门诊</RoomID>
+      <RoomID>ECG-Lab</RoomID>
       <AcquisitionTime>10:14:59</AcquisitionTime>
       <AcquisitionDate>07-02-2025</AcquisitionDate>
       <CartNumber>4</CartNumber>
@@ -36,8 +36,8 @@
       <EditorID>0000</EditorID>
       <TestReason>1.扩张型心肌病,2.心内膜弹力纤维增生症,3.预激综合征,4.心功能Ⅱ级</TestReason>
       <OrderingMDLastName>Doctor</OrderingMDLastName>
-      <FellowLastName>覃</FellowLastName>
-      <FellowFirstName>妙</FellowFirstName>
+      <FellowLastName>Doctor</FellowLastName>
+      <FellowFirstName>ECG</FellowFirstName>
       <EditorLastName>Doctor</EditorLastName>
       <EditorFirstName>Name</EditorFirstName>
       <HISStatus>0</HISStatus>

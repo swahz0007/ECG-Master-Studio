@@ -23,7 +23,7 @@
       <Priority>NORMAL</Priority>
       <Location>4</Location>
       <LocationName>Department</LocationName>
-      <RoomID>胃肠腺体外科门诊</RoomID>
+      <RoomID>ECG-Lab</RoomID>
       <AcquisitionTime>15:27:50</AcquisitionTime>
       <AcquisitionDate>01-13-2021</AcquisitionDate>
       <CartNumber>3</CartNumber>
@@ -39,8 +39,8 @@
       <OrderingMDLastName>Doctor</OrderingMDLastName>
       <OverreaderLastName>Doctor</OverreaderLastName>
       <OverreaderFirstName>Name</OverreaderFirstName>
-      <FellowLastName>刘</FellowLastName>
-      <FellowFirstName>人宁</FellowFirstName>
+      <FellowLastName>Doctor</FellowLastName>
+      <FellowFirstName>ECG</FellowFirstName>
       <EditorLastName>Doctor</EditorLastName>
       <EditorFirstName>Name</EditorFirstName>
       <HISStatus>2</HISStatus>
