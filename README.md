@@ -58,27 +58,67 @@
 
 ## 技术实现
 
-本项目使用纯前端技术实现，无需服务器支持，可在浏览器中直接运行：
+本项目采用现代 Web 技术构建，支持浏览器直接运行和桌面端应用：
 
-- **HTML5**：提供基础页面结构
+### Web 端
+- **HTML5**：提供语义化的基础页面结构
 - **CSS3/Tailwind CSS**：实现响应式布局和精美样式
-- **JavaScript**：核心功能实现
-- **Chart.js**：心电图波形绘制
-- **自定义渲染插件**：实现专业ECG网格背景和标记功能
+- **JavaScript (ES6+)**：采用模块化开发，实现核心业务逻辑
+- **Chart.js**：高性能的心电图波形绘制
+- **自定义插件**：实现专业 ECG 网格背景和标记功能
+
+### 桌面端
+- **Electron**：提供跨平台桌面应用支持
+- **Electron Builder**：用于应用程序的打包与分发
 
 ## 文件结构
 
-```
+```text
 ECG_Master_Studio/
-├── index.html        # 主应用页面和JavaScript代码
-├── css/              # 样式文件
-│   ├── tailwind.min.css  # Tailwind CSS框架
-│   └── inter.css     # 字体样式
-├── js/               # JavaScript库
-│   └── chart.min.js  # Chart.js图表库
-├── fonts/            # 字体文件
-└── README.md         # 项目说明文档
+├── index.html            # Web 端入口文件
+├── desktop-build/        # Electron 桌面版工程目录
+│   ├── src/              # 桌面版源码镜像
+│   ├── main.js           # Electron 主进程
+│   ├── preload.js        # 预加载脚本
+│   └── build.js          # 构建与代码混淆脚本
+├── css/                  # 样式资源目录
+├── js/                   # 核心业务逻辑模块
+│   ├── app.js            # 应用主入口
+│   ├── chartBindings.js  # 图表数据绑定
+│   ├── xmlParser.js      # XML 数据解析
+│   ├── vectorSystem.js   # 3D 向量系统
+│   ├── wpwTool.js        # WPW 定位工具
+│   ├── reentryTool.js    # 折返机制演示
+│   ├── i18n.js           # 国际化支持
+│   └── ...               # 其他功能模块
+├── fonts/                # 字体资源
+└── README.md             # 项目说明文档
 ```
+
+## 桌面版开发与构建
+
+如需运行或构建桌面版应用程序，请按以下步骤操作：
+
+1. **进入构建目录**：
+   ```bash
+   cd desktop-build
+   ```
+
+2. **安装依赖**：
+   ```bash
+   npm install
+   ```
+
+3. **启动开发模式**：
+   ```bash
+   npm start
+   ```
+
+4. **构建安装包**：
+   ```bash
+   npm run build
+   ```
+   构建完成后，安装包将生成在 `desktop-build/dist` 目录下。
 
 ## 在教学中的应用
 
