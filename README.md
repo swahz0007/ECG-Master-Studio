@@ -82,6 +82,7 @@ ECG_Master_Studio/
 │   ├── preload.js        # 预加载脚本
 │   └── build.js          # 构建与代码混淆脚本
 ├── css/                  # 样式资源目录
+├── XML文件/              # 包含脱敏后的教学用示例心电图数据
 ├── js/                   # 核心业务逻辑模块
 │   ├── app.js            # 应用主入口
 │   ├── chartBindings.js  # 图表数据绑定
