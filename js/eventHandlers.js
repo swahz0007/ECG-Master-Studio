@@ -19,8 +19,55 @@ ECGViewer.EventHandlers = {
         var ViewController = ECGViewer.ViewController;
         var Charts = ECGViewer.Charts;
 
-        // 文件输入监听
+        // 文件输入监听 - 支持 Electron 自定义对话框
         if (Elements.fileInputElement) {
+            // 获取文件选择标签（label）
+            var fileInputLabel = document.querySelector('.file-input-label');
+
+            if (fileInputLabel) {
+                fileInputLabel.addEventListener('click', async function (e) {
+                    // 检测是否在 Electron 环境中
+                    if (window.electronAPI && window.electronAPI.isElectron) {
+                        e.preventDefault(); // 阻止默认的 file input 行为
+
+                        ECGViewer.Utils.showLoader(true);
+                        ECGViewer.Utils.hideMessage('errorMessage');
+                        ECGViewer.Utils.hideMessage('infoMessage');
+
+                        try {
+                            var result = await window.electronAPI.openXMLDialog();
+
+                            if (!result.canceled && result.files.length > 0) {
+                                State.loadedXmlFiles = [];
+                                State.unshownXmlFiles = [];
+                                State.currentFileIndex = -1;
+
+                                // 直接使用主进程读取的文件内容
+                                result.files.forEach(function (file, index) {
+                                    State.loadedXmlFiles.push({
+                                        name: file.name,
+                                        content: file.content
+                                    });
+                                    State.unshownXmlFiles.push(index);
+                                });
+
+                                FileHandler.updateFileNameDisplay();
+                                if (State.loadedXmlFiles.length > 0 && State.currentFileIndex === -1) {
+                                    FileHandler.loadRandomFile();
+                                }
+                            } else {
+                                ECGViewer.Utils.showLoader(false);
+                            }
+                        } catch (err) {
+                            console.error('Electron dialog error:', err);
+                            ECGViewer.Utils.showLoader(false);
+                        }
+                    }
+                    // 如果不是 Electron 环境，让默认的 file input 行为继续
+                });
+            }
+
+            // 保留原生 file input 的 change 事件监听（用于浏览器环境）
             Elements.fileInputElement.addEventListener('change', function (event) {
                 var files = event.target.files;
                 if (!files || files.length === 0) return;
@@ -36,6 +83,7 @@ ECGViewer.EventHandlers = {
                 FileHandler.processFiles(files, 0);
             });
         }
+
 
         // 随机选择按钮
         if (Elements.randomSelectButton) {
