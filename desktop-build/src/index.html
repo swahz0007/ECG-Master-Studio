@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate-key="pageTitle">心电图教学工具合集</title>
+    <meta name="description" content="ECG Master Studio - 心电图教学工具合集">
+    <meta name="author" content="六脉神剑真厉害">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/tailwind.min.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <style>
+        #initial-loader-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #FFF0F5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease-out;
+        }
+
+        .loader-spinner {
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid #ff6600;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        .loader-text {
+            margin-top: 20px;
+            font-family: 'Inter', sans-serif;
+            font-weight: bold;
+            color: #374151;
+            font-size: 1.2rem;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+    <div id="initial-loader-overlay">
+        <div class="loader-spinner"></div>
+        <div class="loader-text" data-translate-key="loading">加载中...</div>
+    </div>
+    <div class="container">
+        <h1 class="page-title font-bold text-gray-800 mb-2 text-center" data-translate-key="mainTitle">心电图教学工具合集</h1>
+
+
+        <div id="ecg-info-container" class="hidden"></div>
+
+        <div class="controls">
+            <div class="controls-row">
+                <div class="flex items-center space-x-3">
+                    <label for="fileInput" class="file-input-label main-action-btn"
+                        data-translate-key="selectXMLFile">选择 XML 文件</label>
+                    <input type="file" id="fileInput" accept=".xml" multiple>
+
+                    <button id="vector3d-toggle-btn" class="main-action-btn" onclick="toggleVectorWindow()"
+                        data-translate-key="vector3DSystem">3D向量</button>
+                    <button id="wpw-toggle-btn" class="main-action-btn" onclick="WPWTool.toggle()"
+                        data-translate-key="wpwTool">SMART-WPW</button>
+                    <button id="reentry-toggle-btn" class="main-action-btn" onclick="ReentryTool.toggle()"
+                        data-translate-key="reentryTool">心律失常机制</button>
+                </div>
+                <button id="toggleMedianViewButton" class="control-button btn-secondary hide-when-no-xml" disabled
+                    data-translate-key="toggleMedianECG_rhythm">节律心电图</button>
+                <div id="rhythmControls" class="rhythm-controls-group">
+                    <button id="startPauseButton" class="control-button btn-action hide-when-no-xml" disabled
+                        data-translate-key="startAnimation">开始动画</button>
+                    <button id="stopButton" class="control-button btn-danger hide-when-no-xml" disabled
+                        data-translate-key="stopAnimation">停止动画</button>
+                    <div class="direction-controls">
+                        <span class="text-sm font-medium text-gray-700 mr-2 font-bold"
+                            data-translate-key="modeLabel">模式:</span>
+                        <input type="radio" id="dir_rtl" name="animationDirection" value="rtl" checked>
+                        <label for="dir_rtl" class="font-bold" data-translate-key="monitorMode">监护仪模式</label>
+                        <input type="radio" id="dir_ltr" name="animationDirection" value="ltr">
+                        <label for="dir_ltr" class="font-bold" data-translate-key="paperFeedMode">走纸模式</label>
+                        <span id="fileNameDisplay" style="display:none"></span>
+                    </div>
+
+                    <!-- ECG振幅显示比例选择 -->
+                    <div class="direction-controls mt-2">
+                        <span class="text-sm font-medium text-gray-700 mr-2 font-bold"
+                            data-translate-key="amplitudeScaleLabel">振幅比例:</span>
+                        <input type="radio" id="scale_standard" name="amplitudeScale" value="standard" checked>
+                        <label for="scale_standard" class="font-bold"
+                            data-translate-key="standardScale">标准(10mm/mV)</label>
+                        <input type="radio" id="scale_compact" name="amplitudeScale" value="compact">
+                        <label for="scale_compact" class="font-bold"
+                            data-translate-key="compactScale">紧凑(5mm/mV)</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="leadSelectionContainer" class="lead-selection-container hidden">
+            <div class="lead-selection-header">
+                <h3 class="font-bold" data-translate-key="selectLeadsRhythm">选择要显示的导联 (节律):</h3>
+                <div class="lead-selection-actions">
+                    <button id="defaultLeadsButton" class="action-button btn-primary font-bold"
+                        data-translate-key="defaultLeads">默认</button>
+                    <button id="selectAllLeadsButton" class="action-button btn-select-all font-bold"
+                        data-translate-key="selectAll">全选</button>
+                    <button id="clearAllLeadsButton" class="action-button btn-clear-all font-bold"
+                        data-translate-key="clearAll">清除</button>
+                </div>
+            </div>
+            <div id="leadCheckboxGroup" class="lead-checkbox-group"></div>
+        </div>
+
+        <div id="colorPresetTabsContainer" class="color-preset-tabs-container hidden mt-4"></div>
+
+        <div id="medianGridContainer" class="hidden">
+            <div id="medianLeadDetailContainer"></div>
+        </div>
+        <div id="matrixParametersContainer" style="display:none;"></div>
+
+        <div id="loader" class="hidden">
+            <div class="loader"></div>
+        </div>
+        <div id="errorMessage" class="message error hidden" data-translate-message-key="infoNoXmlLoaded"></div>
+        <div id="infoMessage" class="message info hidden"></div>
+
+        <div id="ecg-grid-container"></div>
+        <div id="medianDetailedTooltip" class="tooltip hidden"></div>
+
+        <p class="text-xs text-gray-500 mt-3 text-center font-bold" data-translate-key="copyright"
+            style="line-height:1.5; font-size:1em;">
+            版权归"广西医科大学第一附属医院心电诊断科"<br><span style="color:#FF6600; font-weight:bold;">作者：六脉神剑真厉害</span>
+        </p>
+    </div>
+
+    <!-- JavaScript - 按依赖顺序加载 -->
+    <script src="./js/chart.min.js"></script>
+
+    <!-- Three.js 用于3D向量系统 (本地化版本，支持离线运行) -->
+    <script src="./js/three.min.js"></script>
+    <script src="./js/OrbitControls.js"></script>
+    <script src="./js/CSS2DRenderer.js"></script>
+
+    <!-- 核心模块 -->
+    <script src="./js/config.js"></script>
+    <script src="./js/i18n.js"></script>
+    <script src="./js/utils.js"></script>
+    <script src="./js/ecgScale.js"></script>
+
+    <!-- Chart.js 插件 -->
+    <script src="./js/plugins/ecgGridPlugin.js"></script>
+    <script src="./js/plugins/ecgLoopMarkerPlugin.js"></script>
+
+    <!-- 功能模块 -->
+    <script src="./js/chartBindings.js"></script>
+    <script src="./js/medianCharts.js"></script>
+    <script src="./js/animation.js"></script>
+    <script src="./js/viewController.js"></script>
+    <script src="./js/matrixParameters.js"></script>
+    <script src="./js/xmlParser.js"></script>
+    <script src="./js/fileHandler.js"></script>
+    <script src="./js/eventHandlers.js"></script>
+
+    <!-- 3D向量系统模块 -->
+    <script src="./js/vectorSystem.js"></script>
+
+    <!-- WPW 定位工具模块 -->
+    <script src="./js/wpwTool.js"></script>
+
+    <!-- 折返机制教学模块 -->
+    <script src="./js/reentryTool.js"></script>
+
+    <!-- 设置模块 -->
+    <script src="./js/settings.js"></script>
+
+    <!-- 应用入口 -->
+    <script src="./js/app.js"></script>
+    <script>
+        // 初始化工具模块
+        document.addEventListener('DOMContentLoaded', function () {
+            if (typeof WPWTool !== 'undefined') {
+                WPWTool.init();
+            }
+            if (typeof ReentryTool !== 'undefined') {
+                ReentryTool.init();
+            }
+        });
+    </script>
+    <script>
+        // 幕布逻辑：所有脚本加载执行完成后隐藏加载遮罩
+        (function () {
+            function hideLoader() {
+                const overlay = document.getElementById('initial-loader-overlay');
+                if (overlay) {
+                    overlay.style.opacity = '0';
+                    setTimeout(() => {
+                        overlay.style.display = 'none';
+                    }, 500); // 等待淡出动画结束
+                }
+            }
+
+            // 使用 window.load 确保所有资源（图片、脚本等）加载完毕
+            // 且混淆脚本已经开始执行
+            window.addEventListener('load', () => {
+                // 稍微延迟一下确保混淆脚本的初始化逻辑已经跑出第一个渲染帧
+                setTimeout(hideLoader, 300);
+            });
+        })();
+    </script>
+</body>
+
+</html>
