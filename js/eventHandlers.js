@@ -41,6 +41,12 @@ ECGViewer.EventHandlers = {
                                 State.loadedXmlFiles = [];
                                 State.unshownXmlFiles = [];
                                 State.currentFileIndex = -1;
+                                if (Elements.randomSelectButton) {
+                                    Elements.randomSelectButton.disabled = true;
+                                }
+                                if (Elements.competitionDemoButton) {
+                                    Elements.competitionDemoButton.disabled = true;
+                                }
 
                                 // 直接使用主进程读取的文件内容
                                 result.files.forEach(function (file, index) {
@@ -79,6 +85,12 @@ ECGViewer.EventHandlers = {
                 State.loadedXmlFiles = [];
                 State.unshownXmlFiles = [];
                 State.currentFileIndex = -1;
+                if (Elements.randomSelectButton) {
+                    Elements.randomSelectButton.disabled = true;
+                }
+                if (Elements.competitionDemoButton) {
+                    Elements.competitionDemoButton.disabled = true;
+                }
 
                 FileHandler.processFiles(files, 0);
             });
@@ -91,6 +103,16 @@ ECGViewer.EventHandlers = {
                 e.preventDefault();
                 if (State.loadedXmlFiles.length > 0) {
                     FileHandler.loadRandomFile();
+                }
+            });
+        }
+
+        // 一键复赛演示准备按钮
+        if (Elements.competitionDemoButton) {
+            Elements.competitionDemoButton.addEventListener('click', function (e) {
+                e.preventDefault();
+                if (ECGViewer.DemoAssistant && ECGViewer.DemoAssistant.prepareCompetitionDemo) {
+                    ECGViewer.DemoAssistant.prepareCompetitionDemo();
                 }
             });
         }

@@ -124,6 +124,7 @@ ECGViewer.initElements = function () {
         infoMsgDiv: document.getElementById('infoMessage'),
         leadCheckboxGroup: document.getElementById('leadCheckboxGroup'),
         languageSwitcher: document.getElementById('languageSwitcher'),
-        randomSelectButton: document.getElementById('randomSelectButton')
+        randomSelectButton: document.getElementById('randomSelectButton'),
+        competitionDemoButton: document.getElementById('competitionDemoButton')
     };
 };

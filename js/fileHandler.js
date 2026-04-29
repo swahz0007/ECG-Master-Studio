@@ -140,6 +140,15 @@ ECGViewer.FileHandler = {
         var State = ECGViewer.State;
         var Elements = ECGViewer.Elements;
         var I18n = ECGViewer.I18n;
+        var randomSelectButton = Elements.randomSelectButton;
+        var competitionDemoButton = Elements.competitionDemoButton;
+
+        if (randomSelectButton) {
+            randomSelectButton.disabled = State.loadedXmlFiles.length === 0;
+        }
+        if (competitionDemoButton) {
+            competitionDemoButton.disabled = State.loadedXmlFiles.length === 0;
+        }
 
         var displaySpan = Elements.fileNameDisplay;
         if (!displaySpan) return;

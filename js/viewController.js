@@ -41,6 +41,7 @@ ECGViewer.ViewController = {
 
         var fileInputLabel = document.querySelector('label[for="fileInput"]');
         var randomSelectButton = Elements.randomSelectButton;
+        var competitionDemoButton = Elements.competitionDemoButton;
 
         if (State.isMedianViewActive) {
             if (!hasMedianData) {
@@ -59,6 +60,7 @@ ECGViewer.ViewController = {
 
             if (fileInputLabel) fileInputLabel.style.display = 'none';
             if (randomSelectButton) randomSelectButton.style.display = 'none';
+            if (competitionDemoButton) competitionDemoButton.style.display = 'none';
 
             ECGViewer.MedianCharts.addMedianLeadSelectionControls();
             ECGViewer.MedianCharts.initializeMedianCharts();
@@ -83,6 +85,7 @@ ECGViewer.ViewController = {
 
             if (fileInputLabel) fileInputLabel.style.display = '';
             if (randomSelectButton) randomSelectButton.style.display = '';
+            if (competitionDemoButton) competitionDemoButton.style.display = '';
 
             var anyLeadSelected = hasRhythmData && document.querySelectorAll('input[name="selectedLeads"]:checked').length > 0;
             Elements.startPauseButton.disabled = !anyLeadSelected;

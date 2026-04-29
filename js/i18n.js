@@ -108,7 +108,12 @@ ECGViewer.I18n = {
         defaultLeads: { zh: "默认", en: "Default" },
         vector3DSystem: { zh: "3D向量", en: "3D Vector" },
         wpwTool: { zh: "SMART-WPW", en: "SMART-WPW" },
-        reentryTool: { zh: "心律失常机制", en: "Arrhythmia Mechanism" }
+        reentryTool: { zh: "心律失常机制", en: "Arrhythmia Mechanism" },
+        competitionDemoPrepare: { zh: "复赛演示准备", en: "Competition Demo Prep" },
+        infoDemoNeedFile: { zh: "请先加载至少 1 份 XML 文件，再执行复赛演示准备。", en: "Load at least one XML file before running demo preparation." },
+        infoDemoPrepared: { zh: "复赛演示准备完成：已切换到节律视图、默认导联、走纸模式与标准振幅比例。", en: "Demo prep complete: rhythm view, default leads, paper-feed mode, and standard amplitude are ready." },
+        errorRuntimeFallback: { zh: "出现运行异常，已进入兜底模式。请继续按主链路演示。", en: "A runtime issue occurred. Fallback mode is active. Continue with the core demo flow." },
+        infoRuntimeFallbackNext: { zh: "建议操作：先切回“节律 -> 中值 -> 总结”主链路。技术信息：${detail}", en: "Suggested action: return to the core flow (Rhythm -> Median -> Summary). Technical detail: ${detail}" }
     },
 
     /**

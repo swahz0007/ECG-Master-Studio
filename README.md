@@ -51,75 +51,73 @@
 
 ### 高级功能
 - **随机选择**：加载多个文件后，点击"随机选择"按钮随机展示其中一个文件
+- **复赛演示准备**：点击"复赛演示准备"按钮，一键切到稳定演示起点（节律视图、默认导联、走纸模式、标准振幅比例）
 - **详细分析**：在中值心电图视图中，点击各导联图可查看详细波形分析
 - **配置设置**：点击右下角齿轮图标打开配置面板，可以：
   - 切换考试/开发模式
   - 切换中英文界面
 
+## 快速开始（Web）
+
+本仓库当前主线为 Web 端应用，推荐用 Vite 启动：
+
+1. 安装依赖：
+   ```bash
+   npm install
+   ```
+2. 本地开发：
+   ```bash
+   npm run dev
+   ```
+3. 生产构建：
+   ```bash
+   npm run build
+   ```
+4. 预览构建产物：
+   ```bash
+   npm run preview
+   ```
+
 ## 技术实现
 
-本项目采用现代 Web 技术构建，支持浏览器直接运行和桌面端应用：
+本项目采用现代 Web 技术构建，支持浏览器直接运行：
 
 ### Web 端
 - **HTML5**：提供语义化的基础页面结构
 - **CSS3/Tailwind CSS**：实现响应式布局和精美样式
-- **JavaScript (ES6+)**：采用模块化开发，实现核心业务逻辑
+- **JavaScript (ES6+)**：按功能模块拆分（解析、图表、动画、教学子工具）
 - **Chart.js**：高性能的心电图波形绘制
+- **Three.js**：3D 向量系统可视化
 - **自定义插件**：实现专业 ECG 网格背景和标记功能
-
-### 桌面端
-- **Electron**：提供跨平台桌面应用支持
-- **Electron Builder**：用于应用程序的打包与分发
 
 ## 文件结构
 
 ```text
 ECG_Master_Studio/
-├── index.html            # Web 端入口文件
-├── desktop-build/        # Electron 桌面版工程目录
-│   ├── src/              # 桌面版源码镜像
-│   ├── main.js           # Electron 主进程
-│   ├── preload.js        # 预加载脚本
-│   └── build.js          # 构建与代码混淆脚本
-├── css/                  # 样式资源目录
-├── XML文件/              # 包含脱敏后的教学用示例心电图数据
-├── js/                   # 核心业务逻辑模块
-│   ├── app.js            # 应用主入口
-│   ├── chartBindings.js  # 图表数据绑定
-│   ├── xmlParser.js      # XML 数据解析
-│   ├── vectorSystem.js   # 3D 向量系统
-│   ├── wpwTool.js        # WPW 定位工具
-│   ├── reentryTool.js    # 折返机制演示
-│   ├── i18n.js           # 国际化支持
-│   └── ...               # 其他功能模块
-├── fonts/                # 字体资源
-└── README.md             # 项目说明文档
+├── index.html                 # Web 端入口
+├── js/                        # 核心业务逻辑模块
+├── css/                       # 样式资源
+├── XML文件/                   # 脱敏教学示例 ECG XML（当前 25 例）
+├── screenshots/               # README 演示动图和预览图
+├── desktop-build/
+│   └── src/                   # 桌面端历史源码镜像（非完整 Electron 工程）
+├── 参考代码/                  # 参考页面与实验版本
+├── package.json               # Vite 启动/构建脚本
+├── vite.config.js             # Vite 配置
+└── README.md
 ```
 
-## 桌面版开发与构建
+## desktop-build 说明
 
-如需运行或构建桌面版应用程序，请按以下步骤操作：
+当前仓库中的 `desktop-build` 仅包含 `src` 目录（HTML 与部分本地 JS 资源镜像），用于历史对照与离线资源保留。
 
-1. **进入构建目录**：
-   ```bash
-   cd desktop-build
-   ```
+说明：
+- 当前分支未包含完整 Electron 主进程脚本与打包配置。
+- 如需恢复桌面打包流程，请在独立分支补齐 `main.js / preload.js / package.json / builder 配置` 后再启用。
 
-2. **安装依赖**：
-   ```bash
-   npm install
-   ```
+## 复赛冲刺文档
 
-3. **启动开发模式**：
-   ```bash
-   npm start
-   ```
-
-4. **构建安装包**：
-   ```bash
-   npm run build
-   ```
-   构建完成后，安装包将生成在 `desktop-build/dist` 目录下。
+- 复赛演示路径与回归检查清单见：`docs/competition-readiness-checklist.md`
 
 ## 在教学中的应用
 

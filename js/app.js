@@ -27,6 +27,11 @@ ECGViewer.App = {
             ECGViewer.Settings.init();
         }
 
+        // 初始化复赛辅助与全局异常兜底
+        if (ECGViewer.DemoAssistant) {
+            ECGViewer.DemoAssistant.bindGlobalSafetyHandlers();
+        }
+
         // 禁用控件直到加载数据
         var Elements = ECGViewer.Elements;
         Elements.startPauseButton.disabled = true;
@@ -34,6 +39,12 @@ ECGViewer.App = {
         Elements.toggleMedianViewButton.disabled = true;
         Elements.selectAllLeadsButton.disabled = true;
         Elements.clearAllLeadsButton.disabled = true;
+        if (Elements.randomSelectButton) {
+            Elements.randomSelectButton.disabled = true;
+        }
+        if (Elements.competitionDemoButton) {
+            Elements.competitionDemoButton.disabled = true;
+        }
         Elements.directionRadioButtons.forEach(function (radio) { radio.disabled = true; });
 
         console.log('ECGViewer 初始化完成');

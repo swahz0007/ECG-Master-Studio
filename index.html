@@ -73,6 +73,10 @@
                     <label for="fileInput" class="file-input-label main-action-btn"
                         data-translate-key="selectXMLFile">选择 XML 文件</label>
                     <input type="file" id="fileInput" accept=".xml" multiple>
+                    <button id="randomSelectButton" class="main-action-btn" disabled
+                        data-translate-key="randomSelect">随机选择</button>
+                    <button id="competitionDemoButton" class="main-action-btn" disabled
+                        data-translate-key="competitionDemoPrepare">复赛演示准备</button>
 
                     <button id="vector3d-toggle-btn" class="main-action-btn" onclick="toggleVectorWindow()"
                         data-translate-key="vector3DSystem">3D向量</button>
@@ -176,6 +180,7 @@
     <script src="./js/matrixParameters.js"></script>
     <script src="./js/xmlParser.js"></script>
     <script src="./js/fileHandler.js"></script>
+    <script src="./js/demoAssistant.js"></script>
     <script src="./js/eventHandlers.js"></script>
 
     <!-- 3D向量系统模块 -->
